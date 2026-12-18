@@ -1,12 +1,12 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "file": "VoffGo-1.4.apk",
-  "size": 271956,
-  "sha256": "dcd8186a3a974cb0e0cc5858ef106f76220fdcba5999ba8b4b663d3453bdb4fa",
+  "code": 6,
+  "name": "1.5",
+  "file": "VoffGo-1.5.apk",
+  "size": 280148,
+  "sha256": "37824ebe2f7168f1077b9ff40a45008ae4be88bd21f06b5f5da8d0dac6097a26",
   "notes": {
-    "pl": "Czytelniejszy cel miesięczny i czas w statystykach rocznych.",
-    "en": "Clearer monthly goal and yearly time in stats.",
-    "is": "Skýrara mánaðarmarkmið og árstími í tölfræði."
+    "pl": "Zdjęcie psa z trasą do udostępnienia. Głos co kilometr w biegu i canicrossie.",
+    "en": "Share a photo of your dog with the route. Spoken splits for runs and canicross.",
+    "is": "Deildu mynd af hundinum með leiðinni. Lesnir millitímar í hlaupi og canicross."
   }
 }
