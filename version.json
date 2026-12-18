@@ -1,12 +1,12 @@
 {
-  "code": 11,
-  "name": "1.10",
-  "file": "VoffGo-1.10.apk",
-  "size": 292502,
-  "sha256": "ed1ae8724981279f77c690fe9d1a6e64180e68cacb7f79aa159d2c3ba82eb43b",
+  "code": 12,
+  "name": "1.11",
+  "file": "VoffGo-1.11.apk",
+  "size": 304855,
+  "sha256": "76136100fa49f44ad7bb368533df25182a9fed091c70aafbc673dd775f344d79",
   "notes": {
-    "pl": "Cel dzienny w minutach, obok celu w km. Pierścień wokół zdjęcia psa pokazuje, ile jeszcze dziś zostało. Węszenie na spacerze też się liczy.",
-    "en": "A daily goal in minutes beside the km goal. The ring around your dog's photo shows what is left today. Sniffing on a walk counts too.",
-    "is": "Dagsmarkmið í mínútum við hlið kílómetramarkmiðs. Hringurinn um mynd hundsins sýnir hvað er eftir í dag. Þefur á göngu telst líka með."
+    "pl": "Czas rusza dopiero, gdy GPS jest gotowy i klikniesz start. Nowość: konto z kopią w chmurze.",
+    "en": "The clock starts only when GPS is ready and you press start. New: an account with a cloud copy.",
+    "is": "Tíminn byrjar þegar GPS er tilbúið og þú ýtir á byrja. Nýtt: aðgangur með afriti í skýi."
   }
 }
