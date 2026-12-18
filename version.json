@@ -1,12 +1,12 @@
 {
-  "code": 15,
-  "name": "2.1",
-  "file": "VoffGo-2.1.apk",
-  "size": 321370,
-  "sha256": "4a5305e3af26271e6f79b9a1e1b0dd1f56e245631bc9ad07b15a70aa80a7a459",
+  "code": 16,
+  "name": "2.2",
+  "file": "VoffGo-2.2.apk",
+  "size": 333788,
+  "sha256": "b6539c8cb61f76775dfeb4eefcbfdf452033b2f5a22514b8742a6dc9398558d0",
   "notes": {
-    "pl": "Lokalizacja na żywo dla wybranych znajomych. Domyślnie wyłączona, włączysz ją w zakładce Znajomi pod zębatką.",
-    "en": "Live location for friends you choose. Off by default, turn it on under the gear in Friends.",
-    "is": "Staðsetning í beinni fyrir vini sem þú velur. Sjálfgefið slökkt, kveiktu undir tannhjólinu í Vinum."
+    "pl": "Wspólny pies dla domowników: jedna historia i jeden cel. Do tego powiadomienia o zaproszeniach, łapkach i wyjściach.",
+    "en": "Share a dog with people at home: one history, one goal. Plus notifications about invitations, paws and outings.",
+    "is": "Deildu hundi með heimilisfólki: ein saga, eitt markmið. Einnig tilkynningar um boð, loppur og ferðir."
   }
 }
