@@ -1,12 +1,12 @@
 {
-  "code": 22,
-  "name": "2.8",
-  "file": "VoffGo-2.8.apk",
+  "code": 23,
+  "name": "2.9",
+  "file": "VoffGo-2.9.apk",
   "size": 1292562,
-  "sha256": "7caf166edf821f09394c463191e1c33d6ba84eb20e102018cf3e8124b9b53cb9",
+  "sha256": "64b7c73595ac717a912cb86a9170e9ba022734cadd2511d464190e702da28e90",
   "notes": {
-    "pl": "Zabawa: ruch bez mapy, liczony w minutach. Aktywności można też dodać ręcznie, plusem na liście.",
-    "en": "Play: activity without a map, counted in minutes. You can also add activities by hand with the plus in the list.",
-    "is": "Leikur: hreyfing án korts, talin í mínútum. Einnig má bæta ferðum við handvirkt með plúsnum í listanum."
+    "pl": "Pozycja przed startem ustala się szybciej, także w domu (Android 12 i nowsze).",
+    "en": "Your position before a start is found faster, also indoors (Android 12 and later).",
+    "is": "Staðsetning fyrir ferð finnst hraðar, líka innandyra (Android 12 og nýrra)."
   }
 }
