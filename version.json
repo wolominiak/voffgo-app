@@ -1,12 +1,12 @@
 {
-  "code": 7,
-  "name": "1.6",
-  "file": "VoffGo-1.6.apk",
+  "code": 8,
+  "name": "1.7",
+  "file": "VoffGo-1.7.apk",
   "size": 284244,
-  "sha256": "a91a3aa1c7dc89577d6afd22836870ad93b6beb084e4630fb44daf94aad44899",
+  "sha256": "71b36372770f1100fee1f14d751c8c0970c70f0ec3c54741ece2eb88b08a56e0",
   "notes": {
-    "pl": "Pogoda przed wyjściem: wiatr, opady, zachód słońca i ostrzeżenia o śliskiej drodze, mrozie i upale.",
-    "en": "Weather before you head out: wind, rain, sunset and warnings about ice, frost and heat.",
-    "is": "Veður áður en þið farið út: vindur, úrkoma, sólsetur og viðvaranir um hálku, frost og hita."
+    "pl": "Pogoda odświeża się przy otwartej apce i pokazuje, z której godziny są dane.",
+    "en": "Weather refreshes while the app is open and shows how old the data is.",
+    "is": "Veðrið uppfærist á meðan forritið er opið og sýnir hvenær gögnin voru sótt."
   }
 }
