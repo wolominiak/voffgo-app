@@ -1,12 +1,12 @@
 {
-  "code": 6,
-  "name": "1.5",
-  "file": "VoffGo-1.5.apk",
-  "size": 280148,
-  "sha256": "37824ebe2f7168f1077b9ff40a45008ae4be88bd21f06b5f5da8d0dac6097a26",
+  "code": 7,
+  "name": "1.6",
+  "file": "VoffGo-1.6.apk",
+  "size": 284244,
+  "sha256": "a91a3aa1c7dc89577d6afd22836870ad93b6beb084e4630fb44daf94aad44899",
   "notes": {
-    "pl": "Zdjęcie psa z trasą do udostępnienia. Głos co kilometr w biegu i canicrossie.",
-    "en": "Share a photo of your dog with the route. Spoken splits for runs and canicross.",
-    "is": "Deildu mynd af hundinum með leiðinni. Lesnir millitímar í hlaupi og canicross."
+    "pl": "Pogoda przed wyjściem: wiatr, opady, zachód słońca i ostrzeżenia o śliskiej drodze, mrozie i upale.",
+    "en": "Weather before you head out: wind, rain, sunset and warnings about ice, frost and heat.",
+    "is": "Veður áður en þið farið út: vindur, úrkoma, sólsetur og viðvaranir um hálku, frost og hita."
   }
 }
