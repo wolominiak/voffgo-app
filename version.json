@@ -1,12 +1,12 @@
 {
-  "code": 16,
-  "name": "2.2",
-  "file": "VoffGo-2.2.apk",
+  "code": 17,
+  "name": "2.3",
+  "file": "VoffGo-2.3.apk",
   "size": 333788,
-  "sha256": "b6539c8cb61f76775dfeb4eefcbfdf452033b2f5a22514b8742a6dc9398558d0",
+  "sha256": "0894254c14d4de5e908d78b7947346fbf04a0106a3192694d29c13e8545c3617",
   "notes": {
-    "pl": "Wspólny pies dla domowników: jedna historia i jeden cel. Do tego powiadomienia o zaproszeniach, łapkach i wyjściach.",
-    "en": "Share a dog with people at home: one history, one goal. Plus notifications about invitations, paws and outings.",
-    "is": "Deildu hundi með heimilisfólki: ein saga, eitt markmið. Einnig tilkynningar um boð, loppur og ferðir."
+    "pl": "Krótsze ustawienia, podzielone na osobne ekrany. Prywatność opisana w punktach.",
+    "en": "Shorter settings, split into separate screens. Privacy explained point by point.",
+    "is": "Styttri stillingar á aðskildum skjám. Persónuvernd útskýrð lið fyrir lið."
   }
 }
