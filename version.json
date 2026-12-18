@@ -1,12 +1,12 @@
 {
-  "code": 9,
-  "name": "1.8",
-  "file": "VoffGo-1.8.apk",
-  "size": 284244,
-  "sha256": "c89af5a7f95422035add38eefc3498353a0d9632acc5344c38c254fbe144fd1a",
+  "code": 10,
+  "name": "1.9",
+  "file": "VoffGo-1.9.apk",
+  "size": 292502,
+  "sha256": "dcfb6924671b5aa8f531e888288c9fad49e4e3d97e9ae30031ff2d86d7a23dd9",
   "notes": {
-    "pl": "Cel miesięczny naprawdę zależy od wieku, rasy i wagi, i pokazuje, skąd się wziął. Świeższa pogoda.",
-    "en": "The monthly goal now really depends on age, breed and weight, and shows why. Fresher weather.",
-    "is": "Mánaðarmarkmiðið fer nú í raun eftir aldri, tegund og þyngd og sýnir hvers vegna. Nýrra veður."
+    "pl": "Lista 187 ras z wyszukiwarką. Cel miesięczny z rasy, wagi, wieku i tego, ile naprawdę chodzicie.",
+    "en": "A searchable list of 187 breeds. Monthly goal from breed, weight, age and how much you really walk.",
+    "is": "Listi yfir 187 tegundir með leit. Mánaðarmarkmið eftir tegund, þyngd, aldri og því hve mikið þið gangið."
   }
 }
