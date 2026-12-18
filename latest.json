@@ -1,12 +1,12 @@
 {
-  "code": 20,
-  "name": "2.6",
-  "file": "VoffGo-2.6.apk",
-  "size": 333788,
-  "sha256": "6ec23d839f3b1272aa31d31d955c5c230a4cf07c4a7120c80254b77b88067876",
+  "code": 21,
+  "name": "2.7",
+  "file": "VoffGo-2.7.apk",
+  "size": 1288402,
+  "sha256": "509b7b7a99726668515b580ff65e3a33ded43a03cb99d5a48e5702c9ad86f7b5",
   "notes": {
-    "pl": "Bieg i canicross to teraz jeden typ: Bieg. Starsze aktywności canicross widać jako biegi, rekordy bez zmian.",
-    "en": "Run and canicross are now one type: Run. Older canicross activities show as runs, records stay the same.",
-    "is": "Hlaup og canicross eru nú ein tegund: Hlaup. Eldri canicross-ferðir birtast sem hlaup og metin haldast óbreytt."
+    "pl": "Nowy typ: Rower, z prędkością zamiast tempa. Wędrówki widać teraz jako spacery.",
+    "en": "New type: Ride, with speed instead of pace. Hikes now show as walks.",
+    "is": "Ný tegund: Hjól, með hraða í km/klst. Fjallgöngur birtast nú sem göngur."
   }
 }
