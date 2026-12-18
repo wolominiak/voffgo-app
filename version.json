@@ -1,12 +1,12 @@
 {
-  "code": 14,
-  "name": "2.0",
-  "file": "VoffGo-2.0.apk",
-  "size": 313114,
-  "sha256": "7a9e1eaaf85949b6ad2386a77b6a9fbbdfb1811d7729ee7f566042acac15c600",
+  "code": 15,
+  "name": "2.1",
+  "file": "VoffGo-2.1.apk",
+  "size": 321370,
+  "sha256": "4a5305e3af26271e6f79b9a1e1b0dd1f56e245631bc9ad07b15a70aa80a7a459",
   "notes": {
-    "pl": "Znajomi: dodawaj po nazwie, oglądaj ich wyjścia i dawaj łapki. Trasa i godzina domyślnie ukryte.",
-    "en": "Friends: add by username, see their outings and give paws. Route and time are hidden by default.",
-    "is": "Vinir: bættu við með notandanafni, sjáðu ferðir þeirra og gefðu loppur. Leið og tími eru falin sjálfgefið."
+    "pl": "Lokalizacja na żywo dla wybranych znajomych. Domyślnie wyłączona, włączysz ją w zakładce Znajomi pod zębatką.",
+    "en": "Live location for friends you choose. Off by default, turn it on under the gear in Friends.",
+    "is": "Staðsetning í beinni fyrir vini sem þú velur. Sjálfgefið slökkt, kveiktu undir tannhjólinu í Vinum."
   }
 }
