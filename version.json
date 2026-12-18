@@ -1,12 +1,12 @@
 {
-  "code": 8,
-  "name": "1.7",
-  "file": "VoffGo-1.7.apk",
+  "code": 9,
+  "name": "1.8",
+  "file": "VoffGo-1.8.apk",
   "size": 284244,
-  "sha256": "71b36372770f1100fee1f14d751c8c0970c70f0ec3c54741ece2eb88b08a56e0",
+  "sha256": "c89af5a7f95422035add38eefc3498353a0d9632acc5344c38c254fbe144fd1a",
   "notes": {
-    "pl": "Pogoda odświeża się przy otwartej apce i pokazuje, z której godziny są dane.",
-    "en": "Weather refreshes while the app is open and shows how old the data is.",
-    "is": "Veðrið uppfærist á meðan forritið er opið og sýnir hvenær gögnin voru sótt."
+    "pl": "Cel miesięczny naprawdę zależy od wieku, rasy i wagi, i pokazuje, skąd się wziął. Świeższa pogoda.",
+    "en": "The monthly goal now really depends on age, breed and weight, and shows why. Fresher weather.",
+    "is": "Mánaðarmarkmiðið fer nú í raun eftir aldri, tegund og þyngd og sýnir hvers vegna. Nýrra veður."
   }
 }
