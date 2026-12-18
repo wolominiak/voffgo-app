@@ -1,12 +1,12 @@
 {
-  "code": 23,
-  "name": "2.9",
-  "file": "VoffGo-2.9.apk",
-  "size": 1292562,
-  "sha256": "64b7c73595ac717a912cb86a9170e9ba022734cadd2511d464190e702da28e90",
+  "code": 24,
+  "name": "2.10",
+  "file": "VoffGo-2.10.apk",
+  "size": 1296658,
+  "sha256": "9d7ab5bdeeaa90fa03c305e3a9edac80f6d0714e2eb2cf95908152de0da28b7a",
   "notes": {
-    "pl": "Pozycja przed startem ustala się szybciej, także w domu (Android 12 i nowsze).",
-    "en": "Your position before a start is found faster, also indoors (Android 12 and later).",
-    "is": "Staðsetning fyrir ferð finnst hraðar, líka innandyra (Android 12 og nýrra)."
+    "pl": "Nowe ikony na ekranie Dziś: teraz z psem.",
+    "en": "New icons on the Today screen, now with a dog.",
+    "is": "Ný tákn á skjánum Í dag, nú með hundi."
   }
 }
