@@ -1,12 +1,12 @@
 {
-  "code": 19,
-  "name": "2.5",
-  "file": "VoffGo-2.5.apk",
+  "code": 20,
+  "name": "2.6",
+  "file": "VoffGo-2.6.apk",
   "size": 333788,
-  "sha256": "4a96e6ed2ca9a1e255a771c153ab9313a85f79f5a8935484748b79ff8696ed0f",
+  "sha256": "6ec23d839f3b1272aa31d31d955c5c230a4cf07c4a7120c80254b77b88067876",
   "notes": {
-    "pl": "Ekran powiadomień zawsze pokazuje, czego brakuje, żeby je włączyć.",
-    "en": "The notifications screen now always says what is missing to turn them on.",
-    "is": "Tilkynningaskjárinn sýnir nú alltaf hvað vantar til að kveikja á þeim."
+    "pl": "Bieg i canicross to teraz jeden typ: Bieg. Starsze aktywności canicross widać jako biegi, rekordy bez zmian.",
+    "en": "Run and canicross are now one type: Run. Older canicross activities show as runs, records stay the same.",
+    "is": "Hlaup og canicross eru nú ein tegund: Hlaup. Eldri canicross-ferðir birtast sem hlaup og metin haldast óbreytt."
   }
 }
