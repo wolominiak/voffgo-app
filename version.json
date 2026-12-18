@@ -1,12 +1,12 @@
 {
-  "code": 13,
-  "name": "1.12",
-  "file": "VoffGo-1.12.apk",
-  "size": 304855,
-  "sha256": "92cd33040662b5277f4b9d5cbcf5fc21e039daef087df372d176fc7c393988c7",
+  "code": 14,
+  "name": "2.0",
+  "file": "VoffGo-2.0.apk",
+  "size": 313114,
+  "sha256": "7a9e1eaaf85949b6ad2386a77b6a9fbbdfb1811d7729ee7f566042acac15c600",
   "notes": {
-    "pl": "Aktywności mają nazwy i godziny, jak Poranny spacer, i możesz je zmieniać. Godzina także na obrazku.",
-    "en": "Activities have names and times, like Morning walk, and you can rename them. The time is on the picture too.",
-    "is": "Ferðir hafa heiti og tíma, eins og Morgunganga, og þú getur breytt þeim. Tíminn er líka á myndinni."
+    "pl": "Znajomi: dodawaj po nazwie, oglądaj ich wyjścia i dawaj łapki. Trasa i godzina domyślnie ukryte.",
+    "en": "Friends: add by username, see their outings and give paws. Route and time are hidden by default.",
+    "is": "Vinir: bættu við með notandanafni, sjáðu ferðir þeirra og gefðu loppur. Leið og tími eru falin sjálfgefið."
   }
 }
