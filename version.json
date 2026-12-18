@@ -1,12 +1,12 @@
 {
-  "code": 10,
-  "name": "1.9",
-  "file": "VoffGo-1.9.apk",
+  "code": 11,
+  "name": "1.10",
+  "file": "VoffGo-1.10.apk",
   "size": 292502,
-  "sha256": "dcfb6924671b5aa8f531e888288c9fad49e4e3d97e9ae30031ff2d86d7a23dd9",
+  "sha256": "ed1ae8724981279f77c690fe9d1a6e64180e68cacb7f79aa159d2c3ba82eb43b",
   "notes": {
-    "pl": "Lista 187 ras z wyszukiwarką. Cel miesięczny z rasy, wagi, wieku i tego, ile naprawdę chodzicie.",
-    "en": "A searchable list of 187 breeds. Monthly goal from breed, weight, age and how much you really walk.",
-    "is": "Listi yfir 187 tegundir með leit. Mánaðarmarkmið eftir tegund, þyngd, aldri og því hve mikið þið gangið."
+    "pl": "Cel dzienny w minutach, obok celu w km. Pierścień wokół zdjęcia psa pokazuje, ile jeszcze dziś zostało. Węszenie na spacerze też się liczy.",
+    "en": "A daily goal in minutes beside the km goal. The ring around your dog's photo shows what is left today. Sniffing on a walk counts too.",
+    "is": "Dagsmarkmið í mínútum við hlið kílómetramarkmiðs. Hringurinn um mynd hundsins sýnir hvað er eftir í dag. Þefur á göngu telst líka með."
   }
 }
