@@ -1,12 +1,12 @@
 {
-  "code": 18,
-  "name": "2.4",
-  "file": "VoffGo-2.4.apk",
+  "code": 19,
+  "name": "2.5",
+  "file": "VoffGo-2.5.apk",
   "size": 333788,
-  "sha256": "4618e94259d8f06f9572e77f25eefcc6381d31c95d3550d0690a6a152ca13625",
+  "sha256": "4a96e6ed2ca9a1e255a771c153ab9313a85f79f5a8935484748b79ff8696ed0f",
   "notes": {
-    "pl": "Nowy adres aplikacji przed premierą w Google Play. Kopię danych wczytasz już na pierwszym ekranie.",
-    "en": "New app address before the Google Play launch. A backup can now be loaded on the first screen.",
-    "is": "Nýtt auðkenni forritsins fyrir útgáfu á Google Play. Hægt er að sækja afrit strax á fyrsta skjánum."
+    "pl": "Ekran powiadomień zawsze pokazuje, czego brakuje, żeby je włączyć.",
+    "en": "The notifications screen now always says what is missing to turn them on.",
+    "is": "Tilkynningaskjárinn sýnir nú alltaf hvað vantar til að kveikja á þeim."
   }
 }
