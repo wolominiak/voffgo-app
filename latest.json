@@ -1,12 +1,12 @@
 {
-  "code": 21,
-  "name": "2.7",
-  "file": "VoffGo-2.7.apk",
-  "size": 1288402,
-  "sha256": "509b7b7a99726668515b580ff65e3a33ded43a03cb99d5a48e5702c9ad86f7b5",
+  "code": 22,
+  "name": "2.8",
+  "file": "VoffGo-2.8.apk",
+  "size": 1292562,
+  "sha256": "7caf166edf821f09394c463191e1c33d6ba84eb20e102018cf3e8124b9b53cb9",
   "notes": {
-    "pl": "Nowy typ: Rower, z prędkością zamiast tempa. Wędrówki widać teraz jako spacery.",
-    "en": "New type: Ride, with speed instead of pace. Hikes now show as walks.",
-    "is": "Ný tegund: Hjól, með hraða í km/klst. Fjallgöngur birtast nú sem göngur."
+    "pl": "Zabawa: ruch bez mapy, liczony w minutach. Aktywności można też dodać ręcznie, plusem na liście.",
+    "en": "Play: activity without a map, counted in minutes. You can also add activities by hand with the plus in the list.",
+    "is": "Leikur: hreyfing án korts, talin í mínútum. Einnig má bæta ferðum við handvirkt með plúsnum í listanum."
   }
 }
