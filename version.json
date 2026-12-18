@@ -1,12 +1,12 @@
 {
-  "code": 4,
-  "name": "1.3",
-  "file": "VoffGo-1.3.apk",
+  "code": 5,
+  "name": "1.4",
+  "file": "VoffGo-1.4.apk",
   "size": 271956,
-  "sha256": "6fc14570f5cbee5c6c6dd7555cbb050828b3e2bf88504033c61fdc4fb45a2c90",
+  "sha256": "dcd8186a3a974cb0e0cc5858ef106f76220fdcba5999ba8b4b663d3453bdb4fa",
   "notes": {
-    "pl": "Aktualizacje prosto w aplikacji.",
-    "en": "Updates right inside the app.",
-    "is": "Uppfærslur beint í forritinu."
+    "pl": "Czytelniejszy cel miesięczny i czas w statystykach rocznych.",
+    "en": "Clearer monthly goal and yearly time in stats.",
+    "is": "Skýrara mánaðarmarkmið og árstími í tölfræði."
   }
 }
