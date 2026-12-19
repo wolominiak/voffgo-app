@@ -1,17 +1,17 @@
 {
-  "code": 42,
-  "name": "2.28",
-  "file": "VoffGo-2.28.apk",
+  "code": 43,
+  "name": "2.29",
+  "file": "VoffGo-2.29.apk",
   "size": 888472,
-  "sha256": "c976773b3edd40b22c9afeea774ac2b9b12fbaa570b02589a39a580ac76981af",
+  "sha256": "8ce1e9029bf9d38034104cea19220396f5f925545de1303efc8691996de54b97",
   "notes": {
-    "pl": "Plusik działa tak samo w Dziś i w Aktywnościach. Znajomych dodajesz ikoną osoby.",
-    "en": "The plus now works the same in Today and Activities. Add friends with the person icon.",
-    "is": "Plúsinn virkar nú eins í Í dag og Ferðum. Bættu við vinum með persónutákninu.",
-    "de": "Das Plus funktioniert jetzt in Heute und Aktivitäten gleich. Freunde fügst du mit dem Personensymbol hinzu.",
-    "fr": "Le plus fonctionne pareil dans Aujourd’hui et Activités. Ajoute des amis avec l’icône de personne.",
-    "es": "El más funciona igual en Hoy y en Actividades. Añade amigos con el icono de persona.",
-    "nb": "Plusstegnet virker nå likt i I dag og Aktiviteter. Legg til venner med personikonet.",
-    "sv": "Plustecknet fungerar nu likadant i I dag och Aktiviteter. Lägg till vänner med personikonen."
+    "pl": "Mapa 3D ma nowe, dokładniejsze wysokości terenu. Znikają urwiska przy brzegu morza.",
+    "en": "The 3D map has new, more accurate terrain heights. The cliffs along the seashore are gone.",
+    "is": "Þrívíddarkortið er með ný og nákvæmari hæðargögn. Klettarnir við sjávarströndina eru horfnir.",
+    "de": "Die 3D-Karte hat neue, genauere Geländehöhen. Die Klippen am Meeresufer sind weg.",
+    "fr": "La carte 3D a un relief nouveau et plus précis. Les fausses falaises du bord de mer ont disparu.",
+    "es": "El mapa 3D tiene un relieve nuevo y más preciso. Ya no hay acantilados falsos junto al mar.",
+    "nb": "3D-kartet har nye og mer nøyaktige terrenghøyder. Klippene langs sjøen er borte.",
+    "sv": "3D-kartan har nya och mer exakta terränghöjder. Klipporna längs havet är borta."
   }
 }
