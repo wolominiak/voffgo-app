@@ -1,12 +1,17 @@
 {
-  "code": 31,
-  "name": "2.17",
-  "file": "VoffGo-2.17.apk",
-  "size": 797566,
-  "sha256": "b764b5bf085eb318c77a2ef7719bb5b832775a74aae3827caab6883023b01ea7",
+  "code": 32,
+  "name": "2.18",
+  "file": "VoffGo-2.18.apk",
+  "size": 859535,
+  "sha256": "3bf16ccf3df922b5198e655074e2400eadb11b5dd4e7c31e5a2f5e570e7d5173",
   "notes": {
-    "pl": "Nowe mapy w jasnej i ciemnej wersji, z wyraźnymi ścieżkami, działające też bez zasięgu tam, gdzie już byliście. Język można ustawić jak w telefonie.",
-    "en": "New maps in light and dark, with clear paths, also working without a network where you have already been. The language can follow your phone.",
-    "is": "Ný kort, ljós og dökk, með skýrum stígum. Þau virka líka án nettengingar þar sem þið hafið þegar verið. Tungumálið getur fylgt símanum."
+    "pl": "Zdrowie psa: waga, szczepienia i wizyty z przypomnieniami. Nowość: VoffGo Plus z raportem PDF dla weterynarza i mapami offline, przez rok za darmo.",
+    "en": "Dog health: weight, vaccinations and visits with reminders. New: VoffGo Plus with a PDF report for the vet and offline maps, free for a year.",
+    "is": "Heilsa hundsins: þyngd, bólusetningar og heimsóknir með áminningum. Nýtt: VoffGo Plus með PDF-skýrslu og kortum án nettengingar, frítt í eitt ár.",
+    "de": "Gesundheit: Gewicht, Impfungen und Besuche mit Erinnerungen. Neu: VoffGo Plus mit PDF-Bericht und Offline-Karten, ein Jahr kostenlos.",
+    "fr": "Santé du chien : poids, vaccins et visites avec rappels. Nouveau : VoffGo Plus avec rapport PDF et cartes hors ligne, gratuit pendant un an.",
+    "es": "Salud del perro: peso, vacunas y visitas con recordatorios. Nuevo: VoffGo Plus con informe PDF y mapas sin conexión, gratis durante un año.",
+    "nb": "Hundens helse: vekt, vaksiner og besøk med påminnelser. Nytt: VoffGo Plus med PDF-rapport og kart uten nett, gratis i ett år.",
+    "sv": "Hundens hälsa: vikt, vaccinationer och besök med påminnelser. Nytt: VoffGo Plus med PDF-rapport och offlinekartor, gratis i ett år."
   }
 }
