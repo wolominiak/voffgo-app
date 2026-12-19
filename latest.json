@@ -1,17 +1,17 @@
 {
-  "code": 36,
-  "name": "2.22",
-  "file": "VoffGo-2.22.apk",
+  "code": 37,
+  "name": "2.23",
+  "file": "VoffGo-2.23.apk",
   "size": 884239,
-  "sha256": "8b12b262bd69e6816851022062d275917d3002fea4c535dd68fc52b53442d378",
+  "sha256": "c68b4201294d7868c266dbcf171360af896218128565cedbce9640fb38d26251",
   "notes": {
-    "pl": "Jaśniejsze nazwy: ruch psa w minutach, wasz dystans w kilometrach i aktywności znajomych.",
-    "en": "Clearer names for your dog’s daily exercise, your monthly distance and friends’ activities.",
-    "is": "Skýrari heiti á hreyfingu hundsins, vegalengd mánaðarins og ferðum vina.",
-    "de": "Klarere Namen für die tägliche Bewegung, die Strecke im Monat und Aktivitäten von Freunden.",
-    "fr": "Des noms plus clairs pour l’activité du chien, la distance du mois et les activités des amis.",
-    "es": "Nombres más claros para el ejercicio del perro, la distancia del mes y las actividades de amigos.",
-    "nb": "Tydeligere navn på hundens mosjon, månedens distanse og venners aktiviteter.",
-    "sv": "Tydligare namn på hundens motion, månadens distans och vänners aktiviteter."
+    "pl": "Cel ruchu psa liczy teraz cały dzień, a nadwaga już go nie obniża. Zajrzyj do celu i sprawdź nową propozycję.",
+    "en": "The exercise goal now covers the whole day, and excess weight no longer lowers it. Open your goal to see the new suggestion.",
+    "is": "Hreyfimarkmiðið nær nú yfir allan daginn og yfirþyngd lækkar það ekki lengur. Opnaðu markmiðið til að sjá nýja tillögu.",
+    "de": "Das Bewegungsziel gilt jetzt für den ganzen Tag, und Übergewicht senkt es nicht mehr. Öffne dein Ziel für den neuen Vorschlag.",
+    "fr": "L’objectif couvre maintenant toute la journée et le surpoids ne le réduit plus. Ouvre ton objectif pour voir la nouvelle suggestion.",
+    "es": "El objetivo cuenta ahora todo el día y el sobrepeso ya no lo reduce. Abre tu objetivo para ver la nueva sugerencia.",
+    "nb": "Mosjonsmålet gjelder nå hele dagen, og overvekt senker det ikke lenger. Åpne målet for å se det nye forslaget.",
+    "sv": "Motionsmålet gäller nu hela dagen och övervikt sänker det inte längre. Öppna målet för att se det nya förslaget."
   }
 }
