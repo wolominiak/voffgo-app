@@ -1,17 +1,17 @@
 {
-  "code": 33,
-  "name": "2.19",
-  "file": "VoffGo-2.19.apk",
+  "code": 34,
+  "name": "2.20",
+  "file": "VoffGo-2.20.apk",
   "size": 880079,
-  "sha256": "b89a401bee15fa4ca0b8df3a13a78bdbcfd94de778cd93a501e460875f4e69f2",
+  "sha256": "a9be4cf0d05872649a29a52c133d46d9a25d79838c93d9affc5e7adccc855577",
   "notes": {
-    "pl": "Nowy plan: zacznij biegać z psem, z głosem i interwałami. Odbierz też rok VoffGo Plus za darmo.",
-    "en": "New plan: start running with your dog, with voice cues and intervals. Claim your free year of VoffGo Plus too.",
-    "is": "Ný áætlun: byrjið að hlaupa saman, með rödd og millisprettum. Sæktu líka frítt ár af VoffGo Plus.",
-    "de": "Neuer Plan: lauf mit deinem Hund los, mit Ansagen und Intervallen. Hol dir auch ein Jahr VoffGo Plus kostenlos.",
-    "fr": "Nouveau plan : commence à courir avec ton chien, avec voix et fractionné. Obtiens aussi un an de VoffGo Plus gratuit.",
-    "es": "Nuevo plan: empieza a correr con tu perro, con voz e intervalos. Consigue también un año gratis de VoffGo Plus.",
-    "nb": "Ny plan: begynn å løpe med hunden, med stemme og intervaller. Hent også et gratis år med VoffGo Plus.",
-    "sv": "Ny plan: börja springa med hunden, med röst och intervaller. Hämta också ett gratis år med VoffGo Plus."
+    "pl": "Drobna poprawka na ekranie VoffGo Plus.",
+    "en": "A small fix on the VoffGo Plus screen.",
+    "is": "Smá lagfæring á VoffGo Plus skjánum.",
+    "de": "Kleine Korrektur auf der VoffGo-Plus-Seite.",
+    "fr": "Petite correction sur l’écran VoffGo Plus.",
+    "es": "Pequeña corrección en la pantalla de VoffGo Plus.",
+    "nb": "En liten rettelse på VoffGo Plus-skjermen.",
+    "sv": "En liten rättelse på VoffGo Plus-skärmen."
   }
 }
