@@ -1,12 +1,12 @@
 {
-  "code": 25,
-  "name": "2.11",
-  "file": "VoffGo-2.11.apk",
+  "code": 26,
+  "name": "2.12",
+  "file": "VoffGo-2.12.apk",
   "size": 1296658,
-  "sha256": "55c705da1903d1cbc01cb0c9782c87f241e03b7a698bc895c2048d00bf7d3a8e",
+  "sha256": "f566cbbed1bf19546d547427673432bc2fa39f5cce82d70c3e33c370256b43c9",
   "notes": {
-    "pl": "Krótszy komunikat przed startem i poprawiony ekran Dziś na węższych telefonach.",
-    "en": "A shorter message before the start and a tidier Today screen on narrow phones.",
-    "is": "Styttri skilaboð fyrir ferð og lagfærður skjárinn Í dag á mjóum símum."
+    "pl": "Ukrywanie okolic domu na trasach: włącz, wyłącz, wybierz obszar i zobacz podgląd.",
+    "en": "Hide the area around home on your routes: turn it on or off, pick a size and see a preview.",
+    "is": "Feldu nágrenni heimilis á leiðum: kveiktu eða slökktu, veldu stærð og sjáðu forskoðun."
   }
 }
