@@ -1,12 +1,12 @@
 {
-  "code": 29,
-  "name": "2.15",
-  "file": "VoffGo-2.15.apk",
+  "code": 30,
+  "name": "2.16",
+  "file": "VoffGo-2.16.apk",
   "size": 1342049,
-  "sha256": "6a73a6bc6e4e08c1540a3d8d5096d9b23e1fb35b872a059a73e7fd894c4ba353",
+  "sha256": "a88d7771cb0432c599f6c475c9a3ec8955f7c3ffbcc8a6931a8b56a557f90a53",
   "notes": {
-    "pl": "Pięć nowych języków: niemiecki, francuski, hiszpański, norweski i szwedzki. Aplikacja startuje w języku telefonu, a inny wybierzesz w ustawieniach.",
-    "en": "Five new languages: German, French, Spanish, Norwegian and Swedish. The app starts in your phone's language, and you can pick another in settings.",
-    "is": "Fimm ný tungumál: þýska, franska, spænska, norska og sænska. Forritið ræsist á tungumáli símans og þú getur valið annað í stillingum."
+    "pl": "Krótsza informacja o prywatności w części Twoje dane.",
+    "en": "Shorter privacy information under Your data.",
+    "is": "Styttri upplýsingar um persónuvernd undir Gögnin þín."
   }
 }
