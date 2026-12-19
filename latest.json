@@ -1,12 +1,12 @@
 {
-  "code": 30,
-  "name": "2.16",
-  "file": "VoffGo-2.16.apk",
-  "size": 1342049,
-  "sha256": "a88d7771cb0432c599f6c475c9a3ec8955f7c3ffbcc8a6931a8b56a557f90a53",
+  "code": 31,
+  "name": "2.17",
+  "file": "VoffGo-2.17.apk",
+  "size": 797566,
+  "sha256": "b764b5bf085eb318c77a2ef7719bb5b832775a74aae3827caab6883023b01ea7",
   "notes": {
-    "pl": "Krótsza informacja o prywatności w części Twoje dane.",
-    "en": "Shorter privacy information under Your data.",
-    "is": "Styttri upplýsingar um persónuvernd undir Gögnin þín."
+    "pl": "Nowe mapy w jasnej i ciemnej wersji, z wyraźnymi ścieżkami, działające też bez zasięgu tam, gdzie już byliście. Język można ustawić jak w telefonie.",
+    "en": "New maps in light and dark, with clear paths, also working without a network where you have already been. The language can follow your phone.",
+    "is": "Ný kort, ljós og dökk, með skýrum stígum. Þau virka líka án nettengingar þar sem þið hafið þegar verið. Tungumálið getur fylgt símanum."
   }
 }
