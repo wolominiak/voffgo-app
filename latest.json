@@ -1,17 +1,17 @@
 {
-  "code": 39,
-  "name": "2.25",
-  "file": "VoffGo-2.25.apk",
-  "size": 884311,
-  "sha256": "0008494355196f11c6bcc6d4aef0f76162c3cdf02f5791e812b5f5af7bf9a7ea",
+  "code": 40,
+  "name": "2.26",
+  "file": "VoffGo-2.26.apk",
+  "size": 888472,
+  "sha256": "aceac70e468fd89c8e7e7d6a092dc0a9595983b265e8e2b615ad37e7255d89ca",
   "notes": {
-    "pl": "Aplikacja uruchamia się bez czerwonego błysku: jasne tło, a w trybie ciemnym ciemne.",
-    "en": "The app opens without the red flash: a light background, or a dark one in dark mode.",
-    "is": "Appið opnast án rauða blossans: ljós bakgrunnur, eða dökkur í dökkri stillingu.",
-    "de": "Die App startet ohne rotes Aufblitzen: heller Hintergrund, im Dunkelmodus dunkel.",
-    "fr": "L’appli s’ouvre sans éclair rouge : fond clair, ou sombre en mode sombre.",
-    "es": "La app se abre sin el destello rojo: fondo claro, u oscuro en modo oscuro.",
-    "nb": "Appen åpnes uten det røde blinket: lys bakgrunn, eller mørk i mørk modus.",
-    "sv": "Appen öppnas utan den röda blixten: ljus bakgrund, eller mörk i mörkt läge."
+    "pl": "Nowe: mapa 3D z górami i budynkami. Otwórz dowolną aktywność i kliknij 3D na mapie.",
+    "en": "New: a 3D map with mountains and buildings. Open any activity and tap 3D on the map.",
+    "is": "Nýtt: þrívíddarkort með fjöllum og húsum. Opnaðu ferð og ýttu á 3D á kortinu.",
+    "de": "Neu: 3D-Karte mit Bergen und Gebäuden. Öffne eine Aktivität und tippe auf der Karte auf 3D.",
+    "fr": "Nouveau : une carte 3D avec montagnes et bâtiments. Ouvre une activité et touche 3D sur la carte.",
+    "es": "Nuevo: mapa 3D con montañas y edificios. Abre una actividad y toca 3D en el mapa.",
+    "nb": "Nytt: 3D-kart med fjell og bygninger. Åpne en aktivitet og trykk på 3D på kartet.",
+    "sv": "Nytt: 3D-karta med berg och byggnader. Öppna en aktivitet och tryck på 3D på kartan."
   }
 }
