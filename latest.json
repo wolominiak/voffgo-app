@@ -1,12 +1,12 @@
 {
-  "code": 26,
-  "name": "2.12",
-  "file": "VoffGo-2.12.apk",
+  "code": 27,
+  "name": "2.13",
+  "file": "VoffGo-2.13.apk",
   "size": 1296658,
-  "sha256": "f566cbbed1bf19546d547427673432bc2fa39f5cce82d70c3e33c370256b43c9",
+  "sha256": "3e3b58e537274e7392504d87968d652e6ac49e9bf65fa0e42abb4c12fa03cfa1",
   "notes": {
-    "pl": "Ukrywanie okolic domu na trasach: włącz, wyłącz, wybierz obszar i zobacz podgląd.",
-    "en": "Hide the area around home on your routes: turn it on or off, pick a size and see a preview.",
-    "is": "Feldu nágrenni heimilis á leiðum: kveiktu eða slökktu, veldu stærð og sjáðu forskoðun."
+    "pl": "Nowe konta pokazują znajomym trasę i godzinę od razu. Zmienisz to w zakładce Znajomi, pod zębatką.",
+    "en": "New accounts show friends the route and time from the start. Change it in Friends, under the gear.",
+    "is": "Nýir aðgangar sýna vinum leið og tíma frá byrjun. Breyttu því í Vinum, undir tannhjólinu."
   }
 }
