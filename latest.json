@@ -1,12 +1,12 @@
 {
-  "code": 24,
-  "name": "2.10",
-  "file": "VoffGo-2.10.apk",
+  "code": 25,
+  "name": "2.11",
+  "file": "VoffGo-2.11.apk",
   "size": 1296658,
-  "sha256": "9d7ab5bdeeaa90fa03c305e3a9edac80f6d0714e2eb2cf95908152de0da28b7a",
+  "sha256": "55c705da1903d1cbc01cb0c9782c87f241e03b7a698bc895c2048d00bf7d3a8e",
   "notes": {
-    "pl": "Nowe ikony na ekranie Dziś: teraz z psem.",
-    "en": "New icons on the Today screen, now with a dog.",
-    "is": "Ný tákn á skjánum Í dag, nú með hundi."
+    "pl": "Krótszy komunikat przed startem i poprawiony ekran Dziś na węższych telefonach.",
+    "en": "A shorter message before the start and a tidier Today screen on narrow phones.",
+    "is": "Styttri skilaboð fyrir ferð og lagfærður skjárinn Í dag á mjóum símum."
   }
 }
