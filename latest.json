@@ -1,12 +1,12 @@
 {
-  "code": 28,
-  "name": "2.14",
-  "file": "VoffGo-2.14.apk",
-  "size": 1296658,
-  "sha256": "409792721ce9e8b7994c8b8cdaed7bb29c64d85b7ab085fa5a722aad57d31c21",
+  "code": 29,
+  "name": "2.15",
+  "file": "VoffGo-2.15.apk",
+  "size": 1342049,
+  "sha256": "6a73a6bc6e4e08c1540a3d8d5096d9b23e1fb35b872a059a73e7fd894c4ba353",
   "notes": {
-    "pl": "Znajomi i prywatność są teraz w ustawieniach. Język, jednostki i wygląd wybierasz z list rozwijalnych.",
-    "en": "Friends and privacy has moved to settings. Language, units and appearance are now drop-down lists.",
-    "is": "Vinir og persónuvernd er nú í stillingum. Tungumál, einingar og útlit eru nú í fellilistum."
+    "pl": "Pięć nowych języków: niemiecki, francuski, hiszpański, norweski i szwedzki. Aplikacja startuje w języku telefonu, a inny wybierzesz w ustawieniach.",
+    "en": "Five new languages: German, French, Spanish, Norwegian and Swedish. The app starts in your phone's language, and you can pick another in settings.",
+    "is": "Fimm ný tungumál: þýska, franska, spænska, norska og sænska. Forritið ræsist á tungumáli símans og þú getur valið annað í stillingum."
   }
 }
