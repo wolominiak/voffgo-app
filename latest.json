@@ -1,17 +1,17 @@
 {
-  "code": 35,
-  "name": "2.21",
-  "file": "VoffGo-2.21.apk",
-  "size": 880143,
-  "sha256": "0dd665a34902302822cd1ff396048f6baa7de6acd735fadb1ed752a79b7ea034",
+  "code": 36,
+  "name": "2.22",
+  "file": "VoffGo-2.22.apk",
+  "size": 884239,
+  "sha256": "8b12b262bd69e6816851022062d275917d3002fea4c535dd68fc52b53442d378",
   "notes": {
-    "pl": "Nowy, jasny ekran Dziś z kaflami i aktywnościami znajomych. Spacer zaczynasz plusikiem.",
-    "en": "A new, light Today screen with tiles and your friends’ activities. The plus starts a walk.",
-    "is": "Nýr og bjartur skjár með flísum og ferðum vina. Plúsinn byrjar göngutúr.",
-    "de": "Neue, helle Startseite mit Kacheln und Aktivitäten deiner Freunde. Das Plus startet die Runde.",
-    "fr": "Nouvel écran d’accueil clair, avec tuiles et activités de tes amis. Le plus lance la balade.",
-    "es": "Nueva pantalla de inicio clara, con fichas y actividades de tus amigos. El más inicia el paseo.",
-    "nb": "Ny, lys startskjerm med fliser og vennenes aktiviteter. Plusstegnet starter turen.",
-    "sv": "Ny, ljus startskärm med rutor och vännernas aktiviteter. Plustecknet startar promenaden."
+    "pl": "Jaśniejsze nazwy: ruch psa w minutach, wasz dystans w kilometrach i aktywności znajomych.",
+    "en": "Clearer names for your dog’s daily exercise, your monthly distance and friends’ activities.",
+    "is": "Skýrari heiti á hreyfingu hundsins, vegalengd mánaðarins og ferðum vina.",
+    "de": "Klarere Namen für die tägliche Bewegung, die Strecke im Monat und Aktivitäten von Freunden.",
+    "fr": "Des noms plus clairs pour l’activité du chien, la distance du mois et les activités des amis.",
+    "es": "Nombres más claros para el ejercicio del perro, la distancia del mes y las actividades de amigos.",
+    "nb": "Tydeligere navn på hundens mosjon, månedens distanse og venners aktiviteter.",
+    "sv": "Tydligare namn på hundens motion, månadens distans och vänners aktiviteter."
   }
 }
