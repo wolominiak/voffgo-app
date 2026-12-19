@@ -1,17 +1,17 @@
 {
-  "code": 40,
-  "name": "2.26",
-  "file": "VoffGo-2.26.apk",
+  "code": 41,
+  "name": "2.27",
+  "file": "VoffGo-2.27.apk",
   "size": 888472,
-  "sha256": "aceac70e468fd89c8e7e7d6a092dc0a9595983b265e8e2b615ad37e7255d89ca",
+  "sha256": "1f4e3b0661387c9c2ade91f5fc1c59b9d0d671a12f7ad9a5b15227ace4bc1d16",
   "notes": {
-    "pl": "Nowe: mapa 3D z górami i budynkami. Otwórz dowolną aktywność i kliknij 3D na mapie.",
-    "en": "New: a 3D map with mountains and buildings. Open any activity and tap 3D on the map.",
-    "is": "Nýtt: þrívíddarkort með fjöllum og húsum. Opnaðu ferð og ýttu á 3D á kortinu.",
-    "de": "Neu: 3D-Karte mit Bergen und Gebäuden. Öffne eine Aktivität und tippe auf der Karte auf 3D.",
-    "fr": "Nouveau : une carte 3D avec montagnes et bâtiments. Ouvre une activité et touche 3D sur la carte.",
-    "es": "Nuevo: mapa 3D con montañas y edificios. Abre una actividad y toca 3D en el mapa.",
-    "nb": "Nytt: 3D-kart med fjell og bygninger. Åpne en aktivitet og trykk på 3D på kartet.",
-    "sv": "Nytt: 3D-karta med berg och byggnader. Öppna en aktivitet och tryck på 3D på kartan."
+    "pl": "Mapa 3D także przed startem i w czasie spaceru. Przełącznik 2D / 3D jest w rogu mapy.",
+    "en": "The 3D map now also works before the start and during a walk. The 2D / 3D switch is in the corner of the map.",
+    "is": "Þrívíddarkortið virkar nú líka fyrir brottför og í göngunni. 2D / 3D er í horni kortsins.",
+    "de": "Die 3D-Karte gibt es jetzt auch vor dem Start und unterwegs. 2D / 3D ist in der Ecke der Karte.",
+    "fr": "La carte 3D marche aussi avant le départ et pendant la balade. Le choix 2D / 3D est dans le coin de la carte.",
+    "es": "El mapa 3D también funciona antes de salir y durante el paseo. 2D / 3D está en la esquina del mapa.",
+    "nb": "3D-kartet virker nå også før start og underveis. 2D / 3D er i hjørnet av kartet.",
+    "sv": "3D-kartan fungerar nu även före start och under promenaden. 2D / 3D finns i kartans hörn."
   }
 }
