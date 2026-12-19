@@ -1,17 +1,17 @@
 {
-  "code": 37,
-  "name": "2.23",
-  "file": "VoffGo-2.23.apk",
+  "code": 38,
+  "name": "2.24",
+  "file": "VoffGo-2.24.apk",
   "size": 884239,
-  "sha256": "c68b4201294d7868c266dbcf171360af896218128565cedbce9640fb38d26251",
+  "sha256": "7cb9ab4fe0b1dcd2e96b8fdcda5e4b30f79fd64076844c59d5511564b61e28de",
   "notes": {
-    "pl": "Cel ruchu psa liczy teraz cały dzień, a nadwaga już go nie obniża. Zajrzyj do celu i sprawdź nową propozycję.",
-    "en": "The exercise goal now covers the whole day, and excess weight no longer lowers it. Open your goal to see the new suggestion.",
-    "is": "Hreyfimarkmiðið nær nú yfir allan daginn og yfirþyngd lækkar það ekki lengur. Opnaðu markmiðið til að sjá nýja tillögu.",
-    "de": "Das Bewegungsziel gilt jetzt für den ganzen Tag, und Übergewicht senkt es nicht mehr. Öffne dein Ziel für den neuen Vorschlag.",
-    "fr": "L’objectif couvre maintenant toute la journée et le surpoids ne le réduit plus. Ouvre ton objectif pour voir la nouvelle suggestion.",
-    "es": "El objetivo cuenta ahora todo el día y el sobrepeso ya no lo reduce. Abre tu objetivo para ver la nueva sugerencia.",
-    "nb": "Mosjonsmålet gjelder nå hele dagen, og overvekt senker det ikke lenger. Åpne målet for å se det nye forslaget.",
-    "sv": "Motionsmålet gäller nu hela dagen och övervikt sänker det inte längre. Öppna målet för att se det nya förslaget."
+    "pl": "Prościej na spacerze: zostały dwa przyciski, zdjęcie i notatka.",
+    "en": "Simpler on walks: two buttons are left, photo and note.",
+    "is": "Einfaldara í göngum: tveir hnappar eftir, mynd og minnispunktur.",
+    "de": "Einfacher unterwegs: Es bleiben zwei Tasten, Foto und Notiz.",
+    "fr": "Plus simple en balade : il reste deux boutons, photo et note.",
+    "es": "Más sencillo en los paseos: quedan dos botones, foto y nota.",
+    "nb": "Enklere på tur: to knapper er igjen, bilde og notat.",
+    "sv": "Enklare på promenaden: två knappar är kvar, foto och anteckning."
   }
 }
