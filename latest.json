@@ -1,17 +1,17 @@
 {
-  "code": 45,
-  "name": "2.31",
-  "file": "VoffGo-2.31.apk",
+  "code": 46,
+  "name": "2.32",
+  "file": "VoffGo-2.32.apk",
   "size": 942156,
-  "sha256": "68c4380d53c28c6095539177045203c6492a3785e3851eade329d8b3e98883d3",
+  "sha256": "cacc3281ab22daf8e2bc74484ae9d3a60d50815244ebb9694d061161aab23bee",
   "notes": {
-    "pl": "Mapa obraca się razem z telefonem - włączysz to kompasem. Strzałka przy kropce pokazuje, w którą stronę patrzysz.",
-    "en": "The map can turn with your phone: tap the compass. An arrow by the dot shows which way you are facing.",
-    "is": "Kortið getur snúist með símanum: ýttu á áttavitann. Ör við punktinn sýnir í hvaða átt þú snýrð.",
-    "de": "Die Karte dreht sich mit dem Handy: Tippe auf den Kompass. Ein Pfeil am Punkt zeigt deine Blickrichtung.",
-    "fr": "La carte tourne avec le téléphone : touche la boussole. Une flèche près du point montre où tu regardes.",
-    "es": "El mapa gira con el teléfono: toca la brújula. Una flecha junto al punto muestra hacia dónde miras.",
-    "nb": "Kartet kan følge telefonen: trykk på kompasset. En pil ved prikken viser hvilken vei du ser.",
-    "sv": "Kartan kan vridas med telefonen: tryck på kompassen. En pil vid pricken visar vart du är vänd."
+    "pl": "Wróciła temperatura odczuwalna: na ekranie Dziś i w prognozie na kolejne godziny.",
+    "en": "The feels-like temperature is back, on Today and in the hourly forecast.",
+    "is": "Hitinn eins og hann finnst er kominn aftur, á Í dag og í klukkustundaspánni.",
+    "de": "Die gefühlte Temperatur ist zurück, in Heute und in der Stundenvorhersage.",
+    "fr": "La température ressentie est de retour, dans Aujourd’hui et dans les prévisions par heure.",
+    "es": "Vuelve la sensación térmica, en Hoy y en la previsión por horas.",
+    "nb": "Følt temperatur er tilbake, i I dag og i timevarselet.",
+    "sv": "Upplevd temperatur är tillbaka, i I dag och i timprognosen."
   }
 }
