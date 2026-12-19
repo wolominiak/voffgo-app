@@ -1,17 +1,17 @@
 {
-  "code": 44,
-  "name": "2.30",
-  "file": "VoffGo-2.30.apk",
-  "size": 938060,
-  "sha256": "77974089d74779851eded0c009063f99f779f6809b8e290770629e3534c09b9b",
+  "code": 45,
+  "name": "2.31",
+  "file": "VoffGo-2.31.apk",
+  "size": 942156,
+  "sha256": "68c4380d53c28c6095539177045203c6492a3785e3851eade329d8b3e98883d3",
   "notes": {
-    "pl": "Warstwy mapy: Mapa, Teren i Stonowana, także w 3D. Przyciski mapy są teraz razem po prawej stronie.",
-    "en": "Map layers: Map, Terrain and Muted, in 3D too. The map buttons now sit together on the right.",
-    "is": "Kortalög: Kort, Landslag og Látlaust, líka í þrívídd. Korthnapparnir eru nú saman hægra megin.",
-    "de": "Kartenebenen: Karte, Gelände und Dezent, auch in 3D. Die Kartentasten liegen jetzt zusammen rechts.",
-    "fr": "Couches de carte : Carte, Relief et Sobre, aussi en 3D. Les boutons de la carte sont réunis à droite.",
-    "es": "Capas del mapa: Mapa, Terreno y Suave, también en 3D. Los botones del mapa están juntos a la derecha.",
-    "nb": "Kartlag: Kart, Terreng og Dempet, også i 3D. Kartknappene ligger nå samlet til høyre.",
-    "sv": "Kartlager: Karta, Terräng och Dämpad, även i 3D. Kartknapparna sitter nu samlade till höger."
+    "pl": "Mapa obraca się razem z telefonem - włączysz to kompasem. Strzałka przy kropce pokazuje, w którą stronę patrzysz.",
+    "en": "The map can turn with your phone: tap the compass. An arrow by the dot shows which way you are facing.",
+    "is": "Kortið getur snúist með símanum: ýttu á áttavitann. Ör við punktinn sýnir í hvaða átt þú snýrð.",
+    "de": "Die Karte dreht sich mit dem Handy: Tippe auf den Kompass. Ein Pfeil am Punkt zeigt deine Blickrichtung.",
+    "fr": "La carte tourne avec le téléphone : touche la boussole. Une flèche près du point montre où tu regardes.",
+    "es": "El mapa gira con el teléfono: toca la brújula. Una flecha junto al punto muestra hacia dónde miras.",
+    "nb": "Kartet kan følge telefonen: trykk på kompasset. En pil ved prikken viser hvilken vei du ser.",
+    "sv": "Kartan kan vridas med telefonen: tryck på kompassen. En pil vid pricken visar vart du är vänd."
   }
 }
