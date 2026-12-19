@@ -1,17 +1,17 @@
 {
-  "code": 38,
-  "name": "2.24",
-  "file": "VoffGo-2.24.apk",
-  "size": 884239,
-  "sha256": "7cb9ab4fe0b1dcd2e96b8fdcda5e4b30f79fd64076844c59d5511564b61e28de",
+  "code": 39,
+  "name": "2.25",
+  "file": "VoffGo-2.25.apk",
+  "size": 884311,
+  "sha256": "0008494355196f11c6bcc6d4aef0f76162c3cdf02f5791e812b5f5af7bf9a7ea",
   "notes": {
-    "pl": "Prościej na spacerze: zostały dwa przyciski, zdjęcie i notatka.",
-    "en": "Simpler on walks: two buttons are left, photo and note.",
-    "is": "Einfaldara í göngum: tveir hnappar eftir, mynd og minnispunktur.",
-    "de": "Einfacher unterwegs: Es bleiben zwei Tasten, Foto und Notiz.",
-    "fr": "Plus simple en balade : il reste deux boutons, photo et note.",
-    "es": "Más sencillo en los paseos: quedan dos botones, foto y nota.",
-    "nb": "Enklere på tur: to knapper er igjen, bilde og notat.",
-    "sv": "Enklare på promenaden: två knappar är kvar, foto och anteckning."
+    "pl": "Aplikacja uruchamia się bez czerwonego błysku: jasne tło, a w trybie ciemnym ciemne.",
+    "en": "The app opens without the red flash: a light background, or a dark one in dark mode.",
+    "is": "Appið opnast án rauða blossans: ljós bakgrunnur, eða dökkur í dökkri stillingu.",
+    "de": "Die App startet ohne rotes Aufblitzen: heller Hintergrund, im Dunkelmodus dunkel.",
+    "fr": "L’appli s’ouvre sans éclair rouge : fond clair, ou sombre en mode sombre.",
+    "es": "La app se abre sin el destello rojo: fondo claro, u oscuro en modo oscuro.",
+    "nb": "Appen åpnes uten det røde blinket: lys bakgrunn, eller mørk i mørk modus.",
+    "sv": "Appen öppnas utan den röda blixten: ljus bakgrund, eller mörk i mörkt läge."
   }
 }
