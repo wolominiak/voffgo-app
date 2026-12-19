@@ -1,17 +1,17 @@
 {
-  "code": 32,
-  "name": "2.18",
-  "file": "VoffGo-2.18.apk",
-  "size": 859535,
-  "sha256": "3bf16ccf3df922b5198e655074e2400eadb11b5dd4e7c31e5a2f5e570e7d5173",
+  "code": 33,
+  "name": "2.19",
+  "file": "VoffGo-2.19.apk",
+  "size": 880079,
+  "sha256": "b89a401bee15fa4ca0b8df3a13a78bdbcfd94de778cd93a501e460875f4e69f2",
   "notes": {
-    "pl": "Zdrowie psa: waga, szczepienia i wizyty z przypomnieniami. Nowość: VoffGo Plus z raportem PDF dla weterynarza i mapami offline, przez rok za darmo.",
-    "en": "Dog health: weight, vaccinations and visits with reminders. New: VoffGo Plus with a PDF report for the vet and offline maps, free for a year.",
-    "is": "Heilsa hundsins: þyngd, bólusetningar og heimsóknir með áminningum. Nýtt: VoffGo Plus með PDF-skýrslu og kortum án nettengingar, frítt í eitt ár.",
-    "de": "Gesundheit: Gewicht, Impfungen und Besuche mit Erinnerungen. Neu: VoffGo Plus mit PDF-Bericht und Offline-Karten, ein Jahr kostenlos.",
-    "fr": "Santé du chien : poids, vaccins et visites avec rappels. Nouveau : VoffGo Plus avec rapport PDF et cartes hors ligne, gratuit pendant un an.",
-    "es": "Salud del perro: peso, vacunas y visitas con recordatorios. Nuevo: VoffGo Plus con informe PDF y mapas sin conexión, gratis durante un año.",
-    "nb": "Hundens helse: vekt, vaksiner og besøk med påminnelser. Nytt: VoffGo Plus med PDF-rapport og kart uten nett, gratis i ett år.",
-    "sv": "Hundens hälsa: vikt, vaccinationer och besök med påminnelser. Nytt: VoffGo Plus med PDF-rapport och offlinekartor, gratis i ett år."
+    "pl": "Nowy plan: zacznij biegać z psem, z głosem i interwałami. Odbierz też rok VoffGo Plus za darmo.",
+    "en": "New plan: start running with your dog, with voice cues and intervals. Claim your free year of VoffGo Plus too.",
+    "is": "Ný áætlun: byrjið að hlaupa saman, með rödd og millisprettum. Sæktu líka frítt ár af VoffGo Plus.",
+    "de": "Neuer Plan: lauf mit deinem Hund los, mit Ansagen und Intervallen. Hol dir auch ein Jahr VoffGo Plus kostenlos.",
+    "fr": "Nouveau plan : commence à courir avec ton chien, avec voix et fractionné. Obtiens aussi un an de VoffGo Plus gratuit.",
+    "es": "Nuevo plan: empieza a correr con tu perro, con voz e intervalos. Consigue también un año gratis de VoffGo Plus.",
+    "nb": "Ny plan: begynn å løpe med hunden, med stemme og intervaller. Hent også et gratis år med VoffGo Plus.",
+    "sv": "Ny plan: börja springa med hunden, med röst och intervaller. Hämta också ett gratis år med VoffGo Plus."
   }
 }
