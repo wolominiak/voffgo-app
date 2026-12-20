@@ -1,17 +1,17 @@
 {
-  "code": 52,
-  "name": "2.38",
-  "file": "VoffGo-2.38.apk",
-  "size": 962768,
-  "sha256": "28190f60151563403f26650181e7ffa7fd03be5654b35a90ec0fc62fabd0dbb9",
+  "code": 53,
+  "name": "2.39",
+  "file": "VoffGo-2.39.apk",
+  "size": 966864,
+  "sha256": "dbd9a7af9385f1f9dc0d874c232a3b22927dc96efd1d8a2447cfddc6d5fc5220",
   "notes": {
-    "pl": "Zdjęcia satelitarne już się wyświetlają, na mapach i w Przelocie.",
-    "en": "Satellite pictures now show up, on maps and in Fly over.",
-    "is": "Gervihnattamyndir birtast nú, á kortum og í Flugi yfir.",
-    "de": "Satellitenbilder werden jetzt angezeigt, auf Karten und im Überflug.",
-    "fr": "Les images satellite s’affichent maintenant, sur les cartes et dans le survol.",
-    "es": "Las imágenes de satélite ya se muestran, en los mapas y en el sobrevuelo.",
-    "nb": "Satellittbilder vises nå, på kart og i Flytur.",
-    "sv": "Satellitbilder visas nu, på kartor och i Flygtur."
+    "pl": "Ostrzejsze zdjęcia satelitarne, a kamera w Przelocie omija góry.",
+    "en": "Sharper satellite pictures, and the Fly over camera now keeps clear of hills.",
+    "is": "Skarpari gervihnattamyndir og myndavélin í Flugi yfir forðast nú fjöllin.",
+    "de": "Schärfere Satellitenbilder, und die Kamera im Überflug weicht Bergen aus.",
+    "fr": "Images satellite plus nettes, et la caméra du survol évite les montagnes.",
+    "es": "Imágenes de satélite más nítidas, y la cámara del sobrevuelo esquiva las montañas.",
+    "nb": "Skarpere satellittbilder, og kameraet i Flytur holder seg unna fjell.",
+    "sv": "Skarpare satellitbilder, och kameran i Flygtur undviker berg."
   }
 }
