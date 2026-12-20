@@ -1,17 +1,17 @@
 {
-  "code": 65,
-  "name": "2.51",
-  "file": "VoffGo-2.51.apk",
-  "size": 1176017,
-  "sha256": "b1a405ed71ebaf1be5700a2b0aef45ef76473e88c16ea364481817924db9dd00",
+  "code": 66,
+  "name": "2.52",
+  "file": "VoffGo-2.52.apk",
+  "size": 1315509,
+  "sha256": "ce6620ae4d4cb469e5c7aa0258afdcd012d2fa9f47de645c2f77dffec0627090",
   "notes": {
-    "pl": "Nowość: wyzwania. Dołącz do 50 km w miesiąc, 20 dni na dworze i innych, zdobywaj medale i zobacz, jak idzie znajomym.",
-    "en": "New: challenges. Join 50 km in a month, 20 days outside and more, earn medals and see how your friends are doing.",
-    "is": "Nýtt: áskoranir. Taktu þátt í 50 km á mánuði, 20 dögum úti og fleiru, fáðu verðlaunapeninga og sjáðu hvernig vinum gengur.",
-    "de": "Neu: Challenges. Mach mit bei 50 km im Monat, 20 Tagen draußen und mehr, sammle Medaillen und sieh, wie es bei Freunden läuft.",
-    "fr": "Nouveau : les défis. Participe à 50 km en un mois, 20 jours dehors et d’autres, gagne des médailles et vois où en sont tes amis.",
-    "es": "Novedad: retos. Únete a 50 km en un mes, 20 días al aire libre y más, gana medallas y mira cómo van tus amigos.",
-    "nb": "Nytt: utfordringer. Bli med på 50 km på en måned, 20 dager ute og mer, få medaljer og se hvordan det går med vennene.",
-    "sv": "Nytt: utmaningar. Gå med i 50 km på en månad, 20 dagar ute och mer, samla medaljer och se hur det går för vännerna."
+    "pl": "Po pierwszej aktywności potrzebne jest teraz darmowe konto, żeby Twoja historia nie przepadła razem z telefonem. Bez internetu nadal możesz nagrywać.",
+    "en": "After the first activity a free account is now needed, so your history is not lost with your phone. You can still record without internet.",
+    "is": "Eftir fyrstu ferðina þarf nú ókeypis aðgang svo sagan þín tapist ekki með símanum. Þú getur áfram skráð ferðir án nets.",
+    "de": "Nach der ersten Aktivität brauchst du jetzt ein kostenloses Konto, damit deine Aktivitäten nicht mit dem Handy verloren gehen. Aufzeichnen geht weiter auch ohne Internet.",
+    "fr": "Après la première activité, un compte gratuit est maintenant nécessaire pour ne pas perdre ton historique avec ton téléphone. Tu peux toujours enregistrer sans internet.",
+    "es": "Tras la primera actividad ahora hace falta una cuenta gratuita, para que tu historial no se pierda con el teléfono. Puedes seguir grabando sin internet.",
+    "nb": "Etter den første aktiviteten trengs det nå en gratis konto, så historikken ikke forsvinner med telefonen. Du kan fortsatt ta opp uten internett.",
+    "sv": "Efter den första aktiviteten behövs nu ett gratis konto, så att din historik inte försvinner med telefonen. Du kan fortfarande spela in utan internet."
   }
 }
