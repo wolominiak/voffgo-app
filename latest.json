@@ -1,17 +1,17 @@
 {
-  "code": 47,
-  "name": "2.33",
-  "file": "VoffGo-2.33.apk",
-  "size": 942156,
-  "sha256": "b378cf9eaaa20abe34f58bc9135ec7e2f5669b9fae877e6940d2aeaa9fe93670",
+  "code": 48,
+  "name": "2.34",
+  "file": "VoffGo-2.34.apk",
+  "size": 946315,
+  "sha256": "71cd3e840bb808afbe04d6eda9d318f0e7b3953ee9f794ba1275e3c6050f519f",
   "notes": {
-    "pl": "Nazwy ulic są teraz nad trasą, a strzałki pokazują kierunek. Góry w warstwie Teren są wyraźniejsze.",
-    "en": "Street names now sit above the route, and arrows show its direction. Hills in the Terrain layer are clearer.",
-    "is": "Götunöfn eru nú ofan á leiðinni og örvar sýna stefnuna. Fjöllin í laginu Landslag eru skýrari.",
-    "de": "Straßennamen liegen jetzt über der Route, Pfeile zeigen die Richtung. Berge in der Ebene Gelände sind deutlicher.",
-    "fr": "Les noms de rue passent au-dessus du parcours et des flèches montrent le sens. Le relief est plus net dans la couche Relief.",
-    "es": "Los nombres de las calles van sobre la ruta y unas flechas muestran el sentido. Las montañas se ven mejor en la capa Terreno.",
-    "nb": "Gatenavn ligger nå over ruten, og piler viser retningen. Fjellene i laget Terreng er tydeligere.",
-    "sv": "Gatunamn ligger nu ovanpå rutten och pilar visar riktningen. Bergen i lagret Terräng syns tydligare."
+    "pl": "Nowość: Przelot. Otwórz zakończoną aktywność i zobacz z lotu ptaka, którędy szliście.",
+    "en": "New: Fly over. Open a finished activity and see your route from the air.",
+    "is": "Nýtt: Flug yfir. Opnaðu lokna æfingu og sjáðu leiðina úr lofti.",
+    "de": "Neu: Überflug. Öffne eine beendete Aktivität und sieh dir eure Route aus der Luft an.",
+    "fr": "Nouveau : le survol. Ouvre une activité terminée et revois ton parcours vu du ciel.",
+    "es": "Nuevo: sobrevuelo. Abre una actividad terminada y mira la ruta desde el aire.",
+    "nb": "Nytt: Flytur. Åpne en fullført aktivitet og se ruten fra luften.",
+    "sv": "Nytt: Flygtur. Öppna en avslutad aktivitet och se rutten från luften."
   }
 }
