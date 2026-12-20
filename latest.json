@@ -1,17 +1,17 @@
 {
-  "code": 61,
-  "name": "2.47",
-  "file": "VoffGo-2.47.apk",
+  "code": 62,
+  "name": "2.48",
+  "file": "VoffGo-2.48.apk",
   "size": 995729,
-  "sha256": "decaee065b5637bc736c111a2d41bf130ffb12c0e008a76d4f8d5f3cf6df4971",
+  "sha256": "57f11566cf2800a158c90b9b384180e686083e596e0321687ccf9982efc865f1",
   "notes": {
-    "pl": "Nowość: mapa znajomych. Zobacz, kto jest teraz na dworze z psem, i zaproponuj wspólny spacer. Ciebie widać tylko wtedy, gdy sam to włączysz.",
-    "en": "New: friends map. See who is out with their dog right now and suggest a walk together. You can be seen only if you turn it on.",
-    "is": "Nýtt: vinakort. Sjáðu hverjir eru úti með hundinn núna og stingdu upp á sameiginlegri göngu. Þú sést aðeins ef þú kveikir á því.",
-    "de": "Neu: Freundeskarte. Sieh, wer gerade mit dem Hund draußen ist, und schlag einen gemeinsamen Spaziergang vor. Du bist nur sichtbar, wenn du es einschaltest.",
-    "fr": "Nouveau : la carte des amis. Vois qui est dehors avec son chien et propose une balade ensemble. Tu n’es visible que si tu l’actives.",
-    "es": "Novedad: mapa de amigos. Mira quién está fuera con su perro y propón un paseo juntos. Solo te ven si lo activas.",
-    "nb": "Nytt: vennekart. Se hvem som er ute med hunden nå, og foreslå en felles tur. Du synes bare hvis du slår det på.",
-    "sv": "Nytt: vänkarta. Se vem som är ute med hunden just nu och föreslå en gemensam promenad. Du syns bara om du slår på det."
+    "pl": "Mapa znajomych jest widoczna od razu, także bez znajomych. Widzisz na niej swojego psa i możesz wysłać zaproszenie.",
+    "en": "The friends map is there from the start, even without friends. You see your own dog on it and can send an invitation.",
+    "is": "Vinakortið sést strax, líka án vina. Þú sérð hundinn þinn á því og getur sent boð.",
+    "de": "Die Freundeskarte ist sofort da, auch ohne Freunde. Du siehst darauf deinen Hund und kannst eine Einladung senden.",
+    "fr": "La carte des amis est visible tout de suite, même sans amis. Tu y vois ton chien et tu peux envoyer une invitation.",
+    "es": "El mapa de amigos se ve desde el principio, también sin amigos. Ves a tu perro y puedes enviar una invitación.",
+    "nb": "Vennekartet er synlig med en gang, også uten venner. Du ser din egen hund på det og kan sende en invitasjon.",
+    "sv": "Vänkartan syns direkt, även utan vänner. Du ser din egen hund på den och kan skicka en inbjudan."
   }
 }
