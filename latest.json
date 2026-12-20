@@ -1,17 +1,17 @@
 {
-  "code": 60,
-  "name": "2.46",
-  "file": "VoffGo-2.46.apk",
-  "size": 983377,
-  "sha256": "87f6dbc04c3cc4304343883b10be803f779bf5743b69746f99d1e95d1010b16f",
+  "code": 61,
+  "name": "2.47",
+  "file": "VoffGo-2.47.apk",
+  "size": 995729,
+  "sha256": "decaee065b5637bc736c111a2d41bf130ffb12c0e008a76d4f8d5f3cf6df4971",
   "notes": {
-    "pl": "Film: źródła mapy widać tylko na końcu, małym drukiem w rogu.",
-    "en": "Film: the map sources appear only at the end, small, in the corner.",
-    "is": "Myndband: heimildir kortsins sjást aðeins í lokin, smáar, í horninu.",
-    "de": "Film: Die Kartenquellen erscheinen nur am Ende, klein in der Ecke.",
-    "fr": "Film : les sources de la carte n’apparaissent qu’à la fin, en petit, dans le coin.",
-    "es": "Vídeo: las fuentes del mapa solo aparecen al final, en pequeño, en la esquina.",
-    "nb": "Film: kartkildene vises bare på slutten, smått i hjørnet.",
-    "sv": "Film: kartkällorna visas bara i slutet, smått i hörnet."
+    "pl": "Nowość: mapa znajomych. Zobacz, kto jest teraz na dworze z psem, i zaproponuj wspólny spacer. Ciebie widać tylko wtedy, gdy sam to włączysz.",
+    "en": "New: friends map. See who is out with their dog right now and suggest a walk together. You can be seen only if you turn it on.",
+    "is": "Nýtt: vinakort. Sjáðu hverjir eru úti með hundinn núna og stingdu upp á sameiginlegri göngu. Þú sést aðeins ef þú kveikir á því.",
+    "de": "Neu: Freundeskarte. Sieh, wer gerade mit dem Hund draußen ist, und schlag einen gemeinsamen Spaziergang vor. Du bist nur sichtbar, wenn du es einschaltest.",
+    "fr": "Nouveau : la carte des amis. Vois qui est dehors avec son chien et propose une balade ensemble. Tu n’es visible que si tu l’actives.",
+    "es": "Novedad: mapa de amigos. Mira quién está fuera con su perro y propón un paseo juntos. Solo te ven si lo activas.",
+    "nb": "Nytt: vennekart. Se hvem som er ute med hunden nå, og foreslå en felles tur. Du synes bare hvis du slår det på.",
+    "sv": "Nytt: vänkarta. Se vem som är ute med hunden just nu och föreslå en gemensam promenad. Du syns bara om du slår på det."
   }
 }
