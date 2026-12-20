@@ -1,17 +1,17 @@
 {
-  "code": 46,
-  "name": "2.32",
-  "file": "VoffGo-2.32.apk",
+  "code": 47,
+  "name": "2.33",
+  "file": "VoffGo-2.33.apk",
   "size": 942156,
-  "sha256": "cacc3281ab22daf8e2bc74484ae9d3a60d50815244ebb9694d061161aab23bee",
+  "sha256": "b378cf9eaaa20abe34f58bc9135ec7e2f5669b9fae877e6940d2aeaa9fe93670",
   "notes": {
-    "pl": "Wróciła temperatura odczuwalna: na ekranie Dziś i w prognozie na kolejne godziny.",
-    "en": "The feels-like temperature is back, on Today and in the hourly forecast.",
-    "is": "Hitinn eins og hann finnst er kominn aftur, á Í dag og í klukkustundaspánni.",
-    "de": "Die gefühlte Temperatur ist zurück, in Heute und in der Stundenvorhersage.",
-    "fr": "La température ressentie est de retour, dans Aujourd’hui et dans les prévisions par heure.",
-    "es": "Vuelve la sensación térmica, en Hoy y en la previsión por horas.",
-    "nb": "Følt temperatur er tilbake, i I dag og i timevarselet.",
-    "sv": "Upplevd temperatur är tillbaka, i I dag och i timprognosen."
+    "pl": "Nazwy ulic są teraz nad trasą, a strzałki pokazują kierunek. Góry w warstwie Teren są wyraźniejsze.",
+    "en": "Street names now sit above the route, and arrows show its direction. Hills in the Terrain layer are clearer.",
+    "is": "Götunöfn eru nú ofan á leiðinni og örvar sýna stefnuna. Fjöllin í laginu Landslag eru skýrari.",
+    "de": "Straßennamen liegen jetzt über der Route, Pfeile zeigen die Richtung. Berge in der Ebene Gelände sind deutlicher.",
+    "fr": "Les noms de rue passent au-dessus du parcours et des flèches montrent le sens. Le relief est plus net dans la couche Relief.",
+    "es": "Los nombres de las calles van sobre la ruta y unas flechas muestran el sentido. Las montañas se ven mejor en la capa Terreno.",
+    "nb": "Gatenavn ligger nå over ruten, og piler viser retningen. Fjellene i laget Terreng er tydeligere.",
+    "sv": "Gatunamn ligger nu ovanpå rutten och pilar visar riktningen. Bergen i lagret Terräng syns tydligare."
   }
 }
