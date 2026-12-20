@@ -1,17 +1,17 @@
 {
-  "code": 48,
-  "name": "2.34",
-  "file": "VoffGo-2.34.apk",
-  "size": 946315,
-  "sha256": "71cd3e840bb808afbe04d6eda9d318f0e7b3953ee9f794ba1275e3c6050f519f",
+  "code": 49,
+  "name": "2.35",
+  "file": "VoffGo-2.35.apk",
+  "size": 950411,
+  "sha256": "c397bacfe4b27babac2dac552b4b5193fc2d3ffb6a67a4f031a5a0844939b571",
   "notes": {
-    "pl": "Nowość: Przelot. Otwórz zakończoną aktywność i zobacz z lotu ptaka, którędy szliście.",
-    "en": "New: Fly over. Open a finished activity and see your route from the air.",
-    "is": "Nýtt: Flug yfir. Opnaðu lokna æfingu og sjáðu leiðina úr lofti.",
-    "de": "Neu: Überflug. Öffne eine beendete Aktivität und sieh dir eure Route aus der Luft an.",
-    "fr": "Nouveau : le survol. Ouvre une activité terminée et revois ton parcours vu du ciel.",
-    "es": "Nuevo: sobrevuelo. Abre una actividad terminada y mira la ruta desde el aire.",
-    "nb": "Nytt: Flytur. Åpne en fullført aktivitet og se ruten fra luften.",
-    "sv": "Nytt: Flygtur. Öppna en avslutad aktivitet och se rutten från luften."
+    "pl": "Przelot, czyli film z lotu ptaka z waszej trasy, jest teraz w VoffGo Plus.",
+    "en": "Fly over, a film of your route from the air, is now part of VoffGo Plus.",
+    "is": "Flug yfir, mynd úr lofti af leiðinni ykkar, er nú hluti af VoffGo Plus.",
+    "de": "Der Überflug, ein Film eurer Route aus der Luft, gehört jetzt zu VoffGo Plus.",
+    "fr": "Le survol, un film de votre parcours vu du ciel, fait maintenant partie de VoffGo Plus.",
+    "es": "El sobrevuelo, una película de vuestra ruta desde el aire, ahora forma parte de VoffGo Plus.",
+    "nb": "Flytur, en film av ruten deres fra luften, er nå en del av VoffGo Plus.",
+    "sv": "Flygturen, en film av er rutt från luften, ingår nu i VoffGo Plus."
   }
 }
