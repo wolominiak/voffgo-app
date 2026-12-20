@@ -1,17 +1,17 @@
 {
-  "code": 62,
-  "name": "2.48",
-  "file": "VoffGo-2.48.apk",
+  "code": 63,
+  "name": "2.49",
+  "file": "VoffGo-2.49.apk",
   "size": 995729,
-  "sha256": "57f11566cf2800a158c90b9b384180e686083e596e0321687ccf9982efc865f1",
+  "sha256": "80b93b902ac071ee626ea0a370a874b156ee8eb88e714bb354c8382250fc7044",
   "notes": {
-    "pl": "Mapa znajomych jest widoczna od razu, także bez znajomych. Widzisz na niej swojego psa i możesz wysłać zaproszenie.",
-    "en": "The friends map is there from the start, even without friends. You see your own dog on it and can send an invitation.",
-    "is": "Vinakortið sést strax, líka án vina. Þú sérð hundinn þinn á því og getur sent boð.",
-    "de": "Die Freundeskarte ist sofort da, auch ohne Freunde. Du siehst darauf deinen Hund und kannst eine Einladung senden.",
-    "fr": "La carte des amis est visible tout de suite, même sans amis. Tu y vois ton chien et tu peux envoyer une invitation.",
-    "es": "El mapa de amigos se ve desde el principio, también sin amigos. Ves a tu perro y puedes enviar una invitación.",
-    "nb": "Vennekartet er synlig med en gang, også uten venner. Du ser din egen hund på det og kan sende en invitasjon.",
-    "sv": "Vänkartan syns direkt, även utan vänner. Du ser din egen hund på den och kan skicka en inbjudan."
+    "pl": "Poprawka: na mapie znajomych Twoje miejsce zgadza się przy każdym przybliżeniu.",
+    "en": "Fix: on the friends map your place is right at every zoom level.",
+    "is": "Lagfæring: á vinakortinu er staðurinn þinn réttur í öllum aðdrætti.",
+    "de": "Korrektur: Auf der Freundeskarte stimmt dein Ort jetzt in jeder Zoomstufe.",
+    "fr": "Correction : sur la carte des amis, ta position est juste à tous les niveaux de zoom.",
+    "es": "Corrección: en el mapa de amigos, tu lugar es correcto con cualquier nivel de zoom.",
+    "nb": "Rettelse: på vennekartet stemmer stedet ditt på alle zoomnivåer.",
+    "sv": "Rättning: på vänkartan stämmer din plats på alla zoomnivåer."
   }
 }
