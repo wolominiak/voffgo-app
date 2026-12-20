@@ -1,17 +1,17 @@
 {
-  "code": 64,
-  "name": "2.50",
-  "file": "VoffGo-2.50.apk",
-  "size": 1167761,
-  "sha256": "5cc4875f638fdf3d7bac467d38c5a921760d48ffea397a731e8a7792b3f583ec",
+  "code": 65,
+  "name": "2.51",
+  "file": "VoffGo-2.51.apk",
+  "size": 1176017,
+  "sha256": "b1a405ed71ebaf1be5700a2b0aef45ef76473e88c16ea364481817924db9dd00",
   "notes": {
-    "pl": "Powiadomienia przychodzą od razu: zaproszenia na wspólny spacer, łapki, wyjścia znajomych i domowników.",
-    "en": "Notifications now arrive right away: invitations to walk together, paws, and when friends or family head out.",
-    "is": "Tilkynningar berast nú strax: boð um að ganga saman, loppur og þegar vinir eða fjölskylda fara út.",
-    "de": "Benachrichtigungen kommen jetzt sofort: Einladungen zur gemeinsamen Runde, Pfötchen und wenn Freunde oder Familie losgehen.",
-    "fr": "Les notifications arrivent tout de suite : invitations à se balader, pattes et sorties des amis ou de la famille.",
-    "es": "Las notificaciones llegan al momento: invitaciones a pasear juntos, patitas y salidas de amigos o familia.",
-    "nb": "Varsler kommer nå med en gang: invitasjoner til felles tur, poter og når venner eller familie går ut.",
-    "sv": "Aviseringar kommer nu direkt: inbjudningar till gemensam promenad, tassar och när vänner eller familj går ut."
+    "pl": "Nowość: wyzwania. Dołącz do 50 km w miesiąc, 20 dni na dworze i innych, zdobywaj medale i zobacz, jak idzie znajomym.",
+    "en": "New: challenges. Join 50 km in a month, 20 days outside and more, earn medals and see how your friends are doing.",
+    "is": "Nýtt: áskoranir. Taktu þátt í 50 km á mánuði, 20 dögum úti og fleiru, fáðu verðlaunapeninga og sjáðu hvernig vinum gengur.",
+    "de": "Neu: Challenges. Mach mit bei 50 km im Monat, 20 Tagen draußen und mehr, sammle Medaillen und sieh, wie es bei Freunden läuft.",
+    "fr": "Nouveau : les défis. Participe à 50 km en un mois, 20 jours dehors et d’autres, gagne des médailles et vois où en sont tes amis.",
+    "es": "Novedad: retos. Únete a 50 km en un mes, 20 días al aire libre y más, gana medallas y mira cómo van tus amigos.",
+    "nb": "Nytt: utfordringer. Bli med på 50 km på en måned, 20 dager ute og mer, få medaljer og se hvordan det går med vennene.",
+    "sv": "Nytt: utmaningar. Gå med i 50 km på en månad, 20 dagar ute och mer, samla medaljer och se hur det går för vännerna."
   }
 }
