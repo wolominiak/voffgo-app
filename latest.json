@@ -1,17 +1,17 @@
 {
-  "code": 68,
-  "name": "2.54",
-  "file": "VoffGo-2.54.apk",
-  "size": 1315509,
-  "sha256": "4ee4109dfd97a5c3235cb1c4fe31a4f3057f3624862e8dc893635dd1d6b3015e",
+  "code": 69,
+  "name": "2.55",
+  "file": "VoffGo-2.55.apk",
+  "size": 1767999,
+  "sha256": "90156ef633fd67009b14ea2748673bf7ef0fc7f10c1f84403bffedceecc22637",
   "notes": {
-    "pl": "Nowość: rolki z psem. Prędkość w km/h, własne rekordy i rady na start.",
-    "en": "New: skating with your dog. Speed in km/h, its own records and tips for a safe start.",
-    "is": "Nýtt: línuskautar með hundinum. Hraði í km/klst, eigin met og ráð fyrir örugga byrjun.",
-    "de": "Neu: Inliner mit Hund. Tempo in km/h, eigene Rekorde und Tipps für einen sicheren Start.",
-    "fr": "Nouveau : le roller avec ton chien. Vitesse en km/h, records à part et conseils pour bien démarrer.",
-    "es": "Novedad: patines con tu perro. Velocidad en km/h, récords propios y consejos para empezar seguro.",
-    "nb": "Nytt: rulleskøyter med hunden. Fart i km/t, egne rekorder og råd for en trygg start.",
-    "sv": "Nytt: inlines med hunden. Fart i km/h, egna rekord och råd för en säker start."
+    "pl": "Nowość: widżet na ekran główny. Dziś, cel i przycisk startu, a w szerokim też ostatnie 7 dni i wyzwanie. Przytrzymaj palec na ekranie głównym i wybierz Widżety, VoffGo.",
+    "en": "New: a home screen widget. Today, your goal and a start button, and in the wide one the last 7 days and your challenge. Touch and hold your home screen, then choose Widgets, VoffGo.",
+    "is": "Nýtt: græja á heimaskjá. Dagurinn, markmiðið og byrjunarhnappur, og í breiðu útgáfunni síðustu 7 dagar og áskorun. Haltu fingri á heimaskjánum og veldu Græjur, VoffGo.",
+    "de": "Neu: ein Widget für den Startbildschirm. Heute, dein Ziel und ein Startknopf, im breiten auch die letzten 7 Tage und deine Challenge. Halte den Startbildschirm gedrückt und wähle Widgets, VoffGo.",
+    "fr": "Nouveau : un widget pour l’écran d’accueil. Le jour, ton objectif et un bouton pour démarrer, et dans le grand les 7 derniers jours et ton défi. Appuie longuement sur l’écran d’accueil, puis Widgets, VoffGo.",
+    "es": "Novedad: un widget para la pantalla de inicio. Hoy, tu meta y un botón para empezar, y en el ancho los últimos 7 días y tu reto. Mantén pulsada la pantalla de inicio y elige Widgets, VoffGo.",
+    "nb": "Nytt: en modul for startskjermen. I dag, målet og en startknapp, og i den brede også de siste 7 dagene og utfordringen. Hold fingeren på startskjermen og velg Moduler, VoffGo.",
+    "sv": "Nytt: en widget för startskärmen. I dag, ditt mål och en startknapp, och i den breda även de senaste 7 dagarna och din utmaning. Håll fingret på startskärmen och välj Widgetar, VoffGo."
   }
 }
