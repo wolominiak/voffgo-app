@@ -1,17 +1,17 @@
 {
-  "code": 58,
-  "name": "2.44",
-  "file": "VoffGo-2.44.apk",
-  "size": 975121,
-  "sha256": "95d535de57066df2495b360c0767e37347c385d3d635736545cfa0fe5c6b26c4",
+  "code": 59,
+  "name": "2.45",
+  "file": "VoffGo-2.45.apk",
+  "size": 983377,
+  "sha256": "7f23ede2b7a629e83a662795a73690b7369c348cf157445d4ddf00cb4896516c",
   "notes": {
-    "pl": "Mapa trasy na pełnym ekranie. Osobny przycisk wraca do całej trasy, gdy ją przesuniesz.",
-    "en": "Full-screen route map. A separate button brings the whole route back after you move the map.",
-    "is": "Leiðarkort á öllum skjánum. Sérstakur hnappur sýnir alla leiðina aftur þegar þú hefur fært kortið.",
-    "de": "Routenkarte im Vollbild. Eine eigene Taste zeigt wieder die ganze Route, wenn du die Karte verschoben hast.",
-    "fr": "Carte du parcours en plein écran. Un bouton à part réaffiche tout le parcours quand tu as déplacé la carte.",
-    "es": "Mapa de la ruta a pantalla completa. Un botón aparte vuelve a mostrar toda la ruta si has movido el mapa.",
-    "nb": "Rutekart i fullskjerm. En egen knapp viser hele ruten igjen når du har flyttet kartet.",
-    "sv": "Ruttkarta i helskärm. En egen knapp visar hela rutten igen när du har flyttat kartan."
+    "pl": "Film z przelotu do udostępniania: nowa karta Film w „Udostępnij”.",
+    "en": "A fly-over film to share: the new Film card under Share.",
+    "is": "Flugmynd til að deila: nýtt spjald, Myndband, undir Deila.",
+    "de": "Ein Überflug-Film zum Teilen: die neue Karte Film unter Teilen.",
+    "fr": "Un film du survol à partager : la nouvelle carte Film dans Partager.",
+    "es": "Un vídeo del sobrevuelo para compartir: la nueva tarjeta Vídeo en Compartir.",
+    "nb": "En flyfilm til å dele: det nye kortet Film under Del.",
+    "sv": "En flygfilm att dela: det nya kortet Film under Dela."
   }
 }
