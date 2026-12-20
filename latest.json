@@ -1,17 +1,17 @@
 {
-  "code": 55,
-  "name": "2.41",
-  "file": "VoffGo-2.41.apk",
+  "code": 56,
+  "name": "2.42",
+  "file": "VoffGo-2.42.apk",
   "size": 975121,
-  "sha256": "283e4a053d508faf43174de684db71009dada56ba7ce44cca2378b7748949f97",
+  "sha256": "d92b93a415e5dc3a07f10c8d06fef6cb134b67c85c044966a77b2af865037b36",
   "notes": {
-    "pl": "Nowe udostępnianie: mapa, zdjęcie, przezroczysta naklejka albo kolor, z liczbami do wyboru.",
-    "en": "New sharing: a map, a photo, a see-through sticker or plain colour, with the numbers you choose.",
-    "is": "Ný deiling: kort, mynd, gegnsær límmiði eða litur, með tölum að eigin vali.",
-    "de": "Neues Teilen: Karte, Foto, durchsichtiger Sticker oder Farbe, mit Zahlen nach Wahl.",
-    "fr": "Nouveau partage : carte, photo, sticker transparent ou couleur, avec les chiffres de ton choix.",
-    "es": "Nuevo modo de compartir: mapa, foto, sticker transparente o color, con los números que elijas.",
-    "nb": "Ny deling: kart, bilde, gjennomsiktig klistremerke eller farge, med tallene du velger.",
-    "sv": "Ny delning: karta, bild, genomskinligt klistermärke eller färg, med siffrorna du väljer."
+    "pl": "Ukrywanie początku i końca trasy na obrazku nie wycina już środka spaceru.",
+    "en": "Hiding the start and end on a shared picture no longer cuts out the middle of the route.",
+    "is": "Þegar upphaf og lok eru falin á mynd hverfur miðja leiðarinnar ekki lengur.",
+    "de": "Anfang und Ende auf dem Bild auszublenden schneidet nicht mehr die Mitte der Route heraus.",
+    "fr": "Masquer le début et la fin sur l'image ne coupe plus le milieu du parcours.",
+    "es": "Ocultar el inicio y el final en la imagen ya no corta la parte central de la ruta.",
+    "nb": "Å skjule start og slutt på bildet kutter ikke lenger bort midten av ruten.",
+    "sv": "Att dölja start och slut på bilden klipper inte längre bort mitten av rutten."
   }
 }
