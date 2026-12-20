@@ -1,17 +1,17 @@
 {
-  "code": 57,
-  "name": "2.43",
-  "file": "VoffGo-2.43.apk",
+  "code": 58,
+  "name": "2.44",
+  "file": "VoffGo-2.44.apk",
   "size": 975121,
-  "sha256": "8c3dad0d0cf6b371008a46d7fb5dc26bcd8b9a321de2c2ab59b1f331f823a2a5",
+  "sha256": "95d535de57066df2495b360c0767e37347c385d3d635736545cfa0fe5c6b26c4",
   "notes": {
-    "pl": "Znajomi widzą teraz cały środek Twojej trasy. Ukryte zostają tylko początek i koniec.",
-    "en": "Friends now see the whole middle of your route. Only the start and end stay hidden.",
-    "is": "Vinir sjá nú allan miðhluta leiðarinnar. Aðeins upphaf og endir eru falin.",
-    "de": "Freunde sehen jetzt die ganze Mitte deiner Route. Nur Anfang und Ende bleiben ausgeblendet.",
-    "fr": "Tes amis voient maintenant tout le milieu de ton parcours. Seuls le début et la fin restent masqués.",
-    "es": "Tus amigos ven ahora toda la parte central de tu ruta. Solo quedan ocultos el inicio y el final.",
-    "nb": "Venner ser nå hele midten av ruten din. Bare starten og slutten er skjult.",
-    "sv": "Vänner ser nu hela mitten av din rutt. Bara början och slutet är dolda."
+    "pl": "Mapa trasy na pełnym ekranie. Osobny przycisk wraca do całej trasy, gdy ją przesuniesz.",
+    "en": "Full-screen route map. A separate button brings the whole route back after you move the map.",
+    "is": "Leiðarkort á öllum skjánum. Sérstakur hnappur sýnir alla leiðina aftur þegar þú hefur fært kortið.",
+    "de": "Routenkarte im Vollbild. Eine eigene Taste zeigt wieder die ganze Route, wenn du die Karte verschoben hast.",
+    "fr": "Carte du parcours en plein écran. Un bouton à part réaffiche tout le parcours quand tu as déplacé la carte.",
+    "es": "Mapa de la ruta a pantalla completa. Un botón aparte vuelve a mostrar toda la ruta si has movido el mapa.",
+    "nb": "Rutekart i fullskjerm. En egen knapp viser hele ruten igjen når du har flyttet kartet.",
+    "sv": "Ruttkarta i helskärm. En egen knapp visar hela rutten igen när du har flyttat kartan."
   }
 }
