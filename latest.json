@@ -1,17 +1,17 @@
 {
-  "code": 59,
-  "name": "2.45",
-  "file": "VoffGo-2.45.apk",
+  "code": 60,
+  "name": "2.46",
+  "file": "VoffGo-2.46.apk",
   "size": 983377,
-  "sha256": "7f23ede2b7a629e83a662795a73690b7369c348cf157445d4ddf00cb4896516c",
+  "sha256": "87f6dbc04c3cc4304343883b10be803f779bf5743b69746f99d1e95d1010b16f",
   "notes": {
-    "pl": "Film z przelotu do udostępniania: nowa karta Film w „Udostępnij”.",
-    "en": "A fly-over film to share: the new Film card under Share.",
-    "is": "Flugmynd til að deila: nýtt spjald, Myndband, undir Deila.",
-    "de": "Ein Überflug-Film zum Teilen: die neue Karte Film unter Teilen.",
-    "fr": "Un film du survol à partager : la nouvelle carte Film dans Partager.",
-    "es": "Un vídeo del sobrevuelo para compartir: la nueva tarjeta Vídeo en Compartir.",
-    "nb": "En flyfilm til å dele: det nye kortet Film under Del.",
-    "sv": "En flygfilm att dela: det nya kortet Film under Dela."
+    "pl": "Film: źródła mapy widać tylko na końcu, małym drukiem w rogu.",
+    "en": "Film: the map sources appear only at the end, small, in the corner.",
+    "is": "Myndband: heimildir kortsins sjást aðeins í lokin, smáar, í horninu.",
+    "de": "Film: Die Kartenquellen erscheinen nur am Ende, klein in der Ecke.",
+    "fr": "Film : les sources de la carte n’apparaissent qu’à la fin, en petit, dans le coin.",
+    "es": "Vídeo: las fuentes del mapa solo aparecen al final, en pequeño, en la esquina.",
+    "nb": "Film: kartkildene vises bare på slutten, smått i hjørnet.",
+    "sv": "Film: kartkällorna visas bara i slutet, smått i hörnet."
   }
 }
