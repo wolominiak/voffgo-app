@@ -1,17 +1,17 @@
 {
-  "code": 50,
-  "name": "2.36",
-  "file": "VoffGo-2.36.apk",
+  "code": 51,
+  "name": "2.37",
+  "file": "VoffGo-2.37.apk",
   "size": 962768,
-  "sha256": "2cda28afb14cb52c3271463bec651b24e30c614f4fa40e911f39a210ed6f020e",
+  "sha256": "433966ed0fb3a66ae1cd87936970fd3da08bf086edadd053a24a84c8627224aa",
   "notes": {
-    "pl": "Nowa warstwa w Plusie: Satelita. Zdjęcia z góry na wszystkich mapach i w Przelocie.",
-    "en": "New layer in Plus: Satellite. Pictures from above on every map and in Fly over.",
-    "is": "Nýtt lag í Plus: Gervihnöttur. Myndir úr lofti á öllum kortum og í Flugi yfir.",
-    "de": "Neue Ebene in Plus: Satellit. Luftbilder auf allen Karten und im Überflug.",
-    "fr": "Nouvelle couche dans Plus : Satellite. Des images vues du ciel sur toutes les cartes et dans le survol.",
-    "es": "Nueva capa en Plus: Satélite. Imágenes desde arriba en todos los mapas y en el sobrevuelo.",
-    "nb": "Nytt lag i Plus: Satellitt. Bilder ovenfra på alle kart og i Flytur.",
-    "sv": "Nytt lager i Plus: Satellit. Bilder uppifrån på alla kartor och i Flygtur."
+    "pl": "Poprawiony Przelot: nie zatrzymuje się już na przygotowaniu. Mapy wczytują się szybciej.",
+    "en": "Fly over fixed: it no longer gets stuck while preparing. Maps load faster.",
+    "is": "Flug yfir lagað: það festist ekki lengur í undirbúningi. Kort hlaðast hraðar.",
+    "de": "Überflug repariert: Er bleibt nicht mehr bei der Vorbereitung hängen. Karten laden schneller.",
+    "fr": "Survol corrigé : il ne reste plus bloqué à la préparation. Les cartes se chargent plus vite.",
+    "es": "Sobrevuelo corregido: ya no se queda parado al prepararse. Los mapas cargan más rápido.",
+    "nb": "Flytur er rettet: den stopper ikke lenger under forberedelsen. Kart lastes raskere.",
+    "sv": "Flygturen är fixad: den fastnar inte längre i förberedelsen. Kartor laddas snabbare."
   }
 }
