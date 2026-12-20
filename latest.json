@@ -1,17 +1,17 @@
 {
-  "code": 51,
-  "name": "2.37",
-  "file": "VoffGo-2.37.apk",
+  "code": 52,
+  "name": "2.38",
+  "file": "VoffGo-2.38.apk",
   "size": 962768,
-  "sha256": "433966ed0fb3a66ae1cd87936970fd3da08bf086edadd053a24a84c8627224aa",
+  "sha256": "28190f60151563403f26650181e7ffa7fd03be5654b35a90ec0fc62fabd0dbb9",
   "notes": {
-    "pl": "Poprawiony Przelot: nie zatrzymuje się już na przygotowaniu. Mapy wczytują się szybciej.",
-    "en": "Fly over fixed: it no longer gets stuck while preparing. Maps load faster.",
-    "is": "Flug yfir lagað: það festist ekki lengur í undirbúningi. Kort hlaðast hraðar.",
-    "de": "Überflug repariert: Er bleibt nicht mehr bei der Vorbereitung hängen. Karten laden schneller.",
-    "fr": "Survol corrigé : il ne reste plus bloqué à la préparation. Les cartes se chargent plus vite.",
-    "es": "Sobrevuelo corregido: ya no se queda parado al prepararse. Los mapas cargan más rápido.",
-    "nb": "Flytur er rettet: den stopper ikke lenger under forberedelsen. Kart lastes raskere.",
-    "sv": "Flygturen är fixad: den fastnar inte längre i förberedelsen. Kartor laddas snabbare."
+    "pl": "Zdjęcia satelitarne już się wyświetlają, na mapach i w Przelocie.",
+    "en": "Satellite pictures now show up, on maps and in Fly over.",
+    "is": "Gervihnattamyndir birtast nú, á kortum og í Flugi yfir.",
+    "de": "Satellitenbilder werden jetzt angezeigt, auf Karten und im Überflug.",
+    "fr": "Les images satellite s’affichent maintenant, sur les cartes et dans le survol.",
+    "es": "Las imágenes de satélite ya se muestran, en los mapas y en el sobrevuelo.",
+    "nb": "Satellittbilder vises nå, på kart og i Flytur.",
+    "sv": "Satellitbilder visas nu, på kartor och i Flygtur."
   }
 }
