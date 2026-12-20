@@ -1,17 +1,17 @@
 {
-  "code": 56,
-  "name": "2.42",
-  "file": "VoffGo-2.42.apk",
+  "code": 57,
+  "name": "2.43",
+  "file": "VoffGo-2.43.apk",
   "size": 975121,
-  "sha256": "d92b93a415e5dc3a07f10c8d06fef6cb134b67c85c044966a77b2af865037b36",
+  "sha256": "8c3dad0d0cf6b371008a46d7fb5dc26bcd8b9a321de2c2ab59b1f331f823a2a5",
   "notes": {
-    "pl": "Ukrywanie początku i końca trasy na obrazku nie wycina już środka spaceru.",
-    "en": "Hiding the start and end on a shared picture no longer cuts out the middle of the route.",
-    "is": "Þegar upphaf og lok eru falin á mynd hverfur miðja leiðarinnar ekki lengur.",
-    "de": "Anfang und Ende auf dem Bild auszublenden schneidet nicht mehr die Mitte der Route heraus.",
-    "fr": "Masquer le début et la fin sur l'image ne coupe plus le milieu du parcours.",
-    "es": "Ocultar el inicio y el final en la imagen ya no corta la parte central de la ruta.",
-    "nb": "Å skjule start og slutt på bildet kutter ikke lenger bort midten av ruten.",
-    "sv": "Att dölja start och slut på bilden klipper inte längre bort mitten av rutten."
+    "pl": "Znajomi widzą teraz cały środek Twojej trasy. Ukryte zostają tylko początek i koniec.",
+    "en": "Friends now see the whole middle of your route. Only the start and end stay hidden.",
+    "is": "Vinir sjá nú allan miðhluta leiðarinnar. Aðeins upphaf og endir eru falin.",
+    "de": "Freunde sehen jetzt die ganze Mitte deiner Route. Nur Anfang und Ende bleiben ausgeblendet.",
+    "fr": "Tes amis voient maintenant tout le milieu de ton parcours. Seuls le début et la fin restent masqués.",
+    "es": "Tus amigos ven ahora toda la parte central de tu ruta. Solo quedan ocultos el inicio y el final.",
+    "nb": "Venner ser nå hele midten av ruten din. Bare starten og slutten er skjult.",
+    "sv": "Vänner ser nu hela mitten av din rutt. Bara början och slutet är dolda."
   }
 }
