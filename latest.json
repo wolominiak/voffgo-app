@@ -1,17 +1,17 @@
 {
-  "code": 53,
-  "name": "2.39",
-  "file": "VoffGo-2.39.apk",
+  "code": 54,
+  "name": "2.40",
+  "file": "VoffGo-2.40.apk",
   "size": 966864,
-  "sha256": "dbd9a7af9385f1f9dc0d874c232a3b22927dc96efd1d8a2447cfddc6d5fc5220",
+  "sha256": "39e9791790d8741e5453f762f4d695edfb2740bdaac8b047959a7633624859fb",
   "notes": {
-    "pl": "Ostrzejsze zdjęcia satelitarne, a kamera w Przelocie omija góry.",
-    "en": "Sharper satellite pictures, and the Fly over camera now keeps clear of hills.",
-    "is": "Skarpari gervihnattamyndir og myndavélin í Flugi yfir forðast nú fjöllin.",
-    "de": "Schärfere Satellitenbilder, und die Kamera im Überflug weicht Bergen aus.",
-    "fr": "Images satellite plus nettes, et la caméra du survol évite les montagnes.",
-    "es": "Imágenes de satélite más nítidas, y la cámara del sobrevuelo esquiva las montañas.",
-    "nb": "Skarpere satellittbilder, og kameraet i Flytur holder seg unna fjell.",
-    "sv": "Skarpare satellitbilder, och kameran i Flygtur undviker berg."
+    "pl": "Przelot jest płynniejszy, a zdjęcia zostają ostre.",
+    "en": "Fly over is smoother, and the pictures stay sharp.",
+    "is": "Flug yfir er mýkra og myndirnar haldast skarpar.",
+    "de": "Der Überflug läuft flüssiger, und die Bilder bleiben scharf.",
+    "fr": "Le survol est plus fluide, et les images restent nettes.",
+    "es": "El sobrevuelo va más fluido y las imágenes siguen nítidas.",
+    "nb": "Flytur går jevnere, og bildene er fortsatt skarpe.",
+    "sv": "Flygturen går mjukare, och bilderna är fortfarande skarpa."
   }
 }
