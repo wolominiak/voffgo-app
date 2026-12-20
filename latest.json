@@ -1,17 +1,17 @@
 {
-  "code": 67,
-  "name": "2.53",
-  "file": "VoffGo-2.53.apk",
+  "code": 68,
+  "name": "2.54",
+  "file": "VoffGo-2.54.apk",
   "size": 1315509,
-  "sha256": "a4b88f1508ca6bd2ac7ceec4540c3b82bdf0f2869e83c687388e6eb2140d1176",
+  "sha256": "4ee4109dfd97a5c3235cb1c4fe31a4f3057f3624862e8dc893635dd1d6b3015e",
   "notes": {
-    "pl": "Nowość: logowanie przez Google jednym dotknięciem.",
-    "en": "New: sign in with Google in one tap.",
-    "is": "Nýtt: innskráning með Google í einni snertingu.",
-    "de": "Neu: Anmeldung mit Google mit einem Tipp.",
-    "fr": "Nouveau : connexion avec Google en un geste.",
-    "es": "Novedad: inicia sesión con Google con un toque.",
-    "nb": "Nytt: logg inn med Google med ett trykk.",
-    "sv": "Nytt: logga in med Google med ett tryck."
+    "pl": "Nowość: rolki z psem. Prędkość w km/h, własne rekordy i rady na start.",
+    "en": "New: skating with your dog. Speed in km/h, its own records and tips for a safe start.",
+    "is": "Nýtt: línuskautar með hundinum. Hraði í km/klst, eigin met og ráð fyrir örugga byrjun.",
+    "de": "Neu: Inliner mit Hund. Tempo in km/h, eigene Rekorde und Tipps für einen sicheren Start.",
+    "fr": "Nouveau : le roller avec ton chien. Vitesse en km/h, records à part et conseils pour bien démarrer.",
+    "es": "Novedad: patines con tu perro. Velocidad en km/h, récords propios y consejos para empezar seguro.",
+    "nb": "Nytt: rulleskøyter med hunden. Fart i km/t, egne rekorder og råd for en trygg start.",
+    "sv": "Nytt: inlines med hunden. Fart i km/h, egna rekord och råd för en säker start."
   }
 }
