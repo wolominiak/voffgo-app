@@ -1,17 +1,17 @@
 {
-  "code": 54,
-  "name": "2.40",
-  "file": "VoffGo-2.40.apk",
-  "size": 966864,
-  "sha256": "39e9791790d8741e5453f762f4d695edfb2740bdaac8b047959a7633624859fb",
+  "code": 55,
+  "name": "2.41",
+  "file": "VoffGo-2.41.apk",
+  "size": 975121,
+  "sha256": "283e4a053d508faf43174de684db71009dada56ba7ce44cca2378b7748949f97",
   "notes": {
-    "pl": "Przelot jest płynniejszy, a zdjęcia zostają ostre.",
-    "en": "Fly over is smoother, and the pictures stay sharp.",
-    "is": "Flug yfir er mýkra og myndirnar haldast skarpar.",
-    "de": "Der Überflug läuft flüssiger, und die Bilder bleiben scharf.",
-    "fr": "Le survol est plus fluide, et les images restent nettes.",
-    "es": "El sobrevuelo va más fluido y las imágenes siguen nítidas.",
-    "nb": "Flytur går jevnere, og bildene er fortsatt skarpe.",
-    "sv": "Flygturen går mjukare, och bilderna är fortfarande skarpa."
+    "pl": "Nowe udostępnianie: mapa, zdjęcie, przezroczysta naklejka albo kolor, z liczbami do wyboru.",
+    "en": "New sharing: a map, a photo, a see-through sticker or plain colour, with the numbers you choose.",
+    "is": "Ný deiling: kort, mynd, gegnsær límmiði eða litur, með tölum að eigin vali.",
+    "de": "Neues Teilen: Karte, Foto, durchsichtiger Sticker oder Farbe, mit Zahlen nach Wahl.",
+    "fr": "Nouveau partage : carte, photo, sticker transparent ou couleur, avec les chiffres de ton choix.",
+    "es": "Nuevo modo de compartir: mapa, foto, sticker transparente o color, con los números que elijas.",
+    "nb": "Ny deling: kart, bilde, gjennomsiktig klistremerke eller farge, med tallene du velger.",
+    "sv": "Ny delning: karta, bild, genomskinligt klistermärke eller färg, med siffrorna du väljer."
   }
 }
