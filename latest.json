@@ -1,17 +1,17 @@
 {
-  "code": 110,
-  "name": "2.96",
-  "file": "VoffGo-2.96.apk",
+  "code": 111,
+  "name": "2.97",
+  "file": "VoffGo-2.97.apk",
   "size": 1866760,
-  "sha256": "22cf339c93b2cfedec6182bb634869ee17269cb121b761db94b99f64d09db090",
+  "sha256": "db701391f6f65c2fbfd7e78d9f534fe33d15ed54ebc5231f2091150e0a887943",
   "notes": {
-    "pl": "Przelot nad trasą jest teraz tylko jako film w Udostępnij, gotowy do zapisania i wrzucenia do sieci.",
-    "en": "The fly-over is now only the film in Share, ready to save and post.",
-    "is": "Flugið yfir leiðina er nú aðeins myndbandið í Deila, tilbúið til að vista og birta.",
-    "de": "Der Flug über die Route ist jetzt nur noch der Film unter Teilen, bereit zum Speichern und Posten.",
-    "fr": "Le survol est désormais uniquement le film dans Partager, prêt à enregistrer et publier.",
-    "es": "El vuelo sobre la ruta es ahora solo el vídeo en Compartir, listo para guardar y publicar.",
-    "nb": "Flyturen over ruten finnes nå bare som filmen i Del, klar til å lagre og legge ut.",
-    "sv": "Flygturen över rutten finns nu bara som filmen i Dela, redo att spara och lägga upp."
+    "pl": "Udostępnij ma teraz trzy opcje od razu: obrazek z trasą, film z przelotem i plik GPX.",
+    "en": "Share now offers three choices right away: route image, fly-over film and GPX file.",
+    "is": "Deila býður nú strax upp á þrennt: mynd af leið, myndband af flugi og GPX-skrá.",
+    "de": "Teilen bietet jetzt direkt drei Optionen: Routenbild, Film mit Überflug und GPX-Datei.",
+    "fr": "Partager propose maintenant trois choix : image du parcours, film du survol et fichier GPX.",
+    "es": "Compartir ofrece ahora tres opciones: imagen de la ruta, vídeo del vuelo y archivo GPX.",
+    "nb": "Del gir nå tre valg med en gang: bilde av ruten, film med flytur og GPX-fil.",
+    "sv": "Dela erbjuder nu tre val direkt: bild av rutten, film med flygtur och GPX-fil."
   }
 }
