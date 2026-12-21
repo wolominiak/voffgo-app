@@ -1,17 +1,17 @@
 {
-  "code": 72,
-  "name": "2.58",
-  "file": "VoffGo-2.58.apk",
-  "size": 1784514,
-  "sha256": "9ea111b1b428991795291c8ad8f05e47c9a8b9f08909d212c20800b37fa26b50",
+  "code": 73,
+  "name": "2.59",
+  "file": "VoffGo-2.59.apk",
+  "size": 1788610,
+  "sha256": "2e259d5a89a94f8685712a87c417cb51aab50552d7077346af1d3361845f148f",
   "notes": {
-    "pl": "Nowość w Plus: ulubione trasy. Zapisz trasę z aktywności, pokaż ją na mapie podczas spaceru i porównuj czasy na tej samej pętli. Gwiazdka na liście aktywności otwiera wszystkie trasy.",
-    "en": "New in Plus: favourite routes. Save a route from an activity, show it on the map as you go and compare your times on the same loop. The star on the activity list opens all your routes.",
-    "is": "Nýtt í Plus: uppáhaldsleiðir. Vistaðu leið úr ferð, sýndu hana á kortinu á ferðinni og berðu saman tímana á sama hring. Stjarnan á ferðalistanum opnar allar leiðirnar.",
-    "de": "Neu in Plus: Lieblingsrouten. Speichere eine Route aus einer Aktivität, zeig sie unterwegs auf der Karte und vergleiche deine Zeiten auf derselben Runde. Der Stern in der Aktivitätenliste öffnet alle Routen.",
-    "fr": "Nouveau dans Plus : les parcours favoris. Enregistre un parcours depuis une activité, affiche-le sur la carte en route et compare tes temps sur la même boucle. L’étoile de la liste des activités ouvre tous tes parcours.",
-    "es": "Novedad en Plus: rutas favoritas. Guarda una ruta desde una actividad, muéstrala en el mapa mientras vas y compara tus tiempos en la misma vuelta. La estrella de la lista de actividades abre todas tus rutas.",
-    "nb": "Nytt i Plus: favorittruter. Lagre en rute fra en aktivitet, vis den på kartet underveis og sammenlign tidene på samme runde. Stjernen i aktivitetslisten åpner alle rutene.",
-    "sv": "Nytt i Plus: favoritrutter. Spara en rutt från en aktivitet, visa den på kartan under turen och jämför dina tider på samma slinga. Stjärnan i aktivitetslistan öppnar alla rutter."
+    "pl": "Ulubione trasy ze znajomymi: trasy znajomych, ranking najlepszych czasów i porównanie także na fragmencie dłuższego spaceru, jak segmenty. Widoczne, gdy pokazujesz znajomym swoje trasy.",
+    "en": "Favourite routes with friends: friends' routes, a ranking of best times and comparison also on part of a longer walk, like segments. Shown when you show your routes to friends.",
+    "is": "Uppáhaldsleiðir með vinum: leiðir vina, röðun bestu tíma og samanburður líka á hluta lengri ferðar, eins og kaflar. Sýnilegt þegar þú sýnir vinum leiðirnar þínar.",
+    "de": "Lieblingsrouten mit Freunden: Routen von Freunden, eine Rangliste der besten Zeiten und Vergleich auch auf einem Teil einer längeren Runde, wie Segmente. Sichtbar, wenn du Freunden deine Routen zeigst.",
+    "fr": "Parcours favoris avec tes amis : leurs parcours, un classement des meilleurs temps et la comparaison aussi sur une partie d’une sortie plus longue, comme des segments. Visible quand tu montres tes parcours à tes amis.",
+    "es": "Rutas favoritas con amigos: sus rutas, una clasificación de los mejores tiempos y comparación también en parte de un paseo más largo, como segmentos. Visible cuando muestras tus rutas a tus amigos.",
+    "nb": "Favorittruter med venner: vennenes ruter, rangering av beste tider og sammenligning også på del av en lengre tur, som segmenter. Synlig når du viser rutene dine til venner.",
+    "sv": "Favoritrutter med vänner: vänners rutter, topplista över bästa tider och jämförelse även på en del av en längre tur, som segment. Syns när du visar dina rutter för vänner."
   }
 }
