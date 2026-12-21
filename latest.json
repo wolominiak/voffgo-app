@@ -1,17 +1,17 @@
 {
-  "code": 93,
-  "name": "2.79",
-  "file": "VoffGo-2.79.apk",
+  "code": 94,
+  "name": "2.80",
+  "file": "VoffGo-2.80.apk",
   "size": 1837956,
-  "sha256": "848017a5794250c751c9ab642e1d453d4365f513dd2aeeb6a259581f2666d255",
+  "sha256": "58a53beba22cbb58f77fba083b69eed0e068776d565a25583ba1c168a1105cf7",
   "notes": {
-    "pl": "Właściciele noclegów, lokali i usług dla psów mogą teraz uzupełnić swój wpis: na karcie zobaczysz dopłatę za psa, limity, zdjęcie i znaczek \"Potwierdzone przez właściciela\".",
-    "en": "Owners of stays, cafes and dog services can now complete their entry: the card shows the dog fee, limits, a photo and a \"Confirmed by the owner\" badge.",
-    "is": "Eigendur gististaða, kaffihúsa og hundaþjónustu geta nú klárað færsluna sína: á spjaldinu sérðu gjald fyrir hund, takmarkanir, mynd og merkið \"Staðfest af eiganda\".",
-    "de": "Inhaber von Unterkünften, Cafés und Hundediensten können ihren Eintrag jetzt ergänzen: Die Karte zeigt Aufpreis, Grenzen, ein Foto und das Zeichen \"Vom Inhaber bestätigt\".",
-    "fr": "Les propriétaires d’hébergements, de cafés et de services pour chiens peuvent compléter leur fiche : supplément, limites, photo et badge \"Confirmé par le propriétaire\".",
-    "es": "Los dueños de alojamientos, cafés y servicios para perros pueden completar su ficha: suplemento, límites, foto y la insignia \"Confirmado por el dueño\".",
-    "nb": "Eiere av overnatting, kafeer og hundetjenester kan nå fylle ut oppføringen sin: kortet viser tillegg, grenser, et bilde og merket \"Bekreftet av eieren\".",
-    "sv": "Ägare av boenden, kaféer och hundtjänster kan nu fylla i sin post: kortet visar avgift, gränser, en bild och märket \"Bekräftat av ägaren\"."
+    "pl": "Okno wyboru miejsc na mapie jest bardziej zwarte i przycisk Pokaż mieści się na ekranie.",
+    "en": "The map's place picker is more compact, so the Show button fits on screen.",
+    "is": "Val staða á kortinu er þéttara svo hnappurinn Sýna passar á skjáinn.",
+    "de": "Die Ortsauswahl der Karte ist kompakter, damit die Schaltfläche Anzeigen auf den Bildschirm passt.",
+    "fr": "Le choix des lieux sur la carte est plus compact, le bouton Afficher tient à l’écran.",
+    "es": "El selector de lugares del mapa es más compacto y el botón Mostrar cabe en pantalla.",
+    "nb": "Stedsvalget på kartet er mer kompakt, så Vis-knappen får plass på skjermen.",
+    "sv": "Platsvalet på kartan är mer kompakt så att knappen Visa får plats på skärmen."
   }
 }
