@@ -1,17 +1,17 @@
 {
-  "code": 89,
-  "name": "2.75",
-  "file": "VoffGo-2.75.apk",
+  "code": 90,
+  "name": "2.76",
+  "file": "VoffGo-2.76.apk",
   "size": 1837956,
-  "sha256": "d4bcc1ea96314ecc17b92daa23d3b6389dfa9e6beda0774f3294e1cd331d91cc",
+  "sha256": "2f6be3cbe6aa8e1362d446a0be40e703a3a2afb6c674df0f4d2000b07627ab20",
   "notes": {
-    "pl": "Mapa jest czystsza: zamiast paska przycisków jest jeden przycisk miejsc po prawej. Otwiera okno, w którym wybierasz, co pokazać, a liczba na przycisku mówi, ile rodzajów jest włączonych.",
-    "en": "The map is cleaner: instead of the row of buttons there is one places button on the right. It opens a panel where you pick what to show, and the number on it tells how many kinds are on.",
-    "is": "Kortið er hreinna: í stað hnapparaðarinnar er einn staðahnappur til hægri. Hann opnar glugga þar sem þú velur hvað á að sýna og talan á honum segir hve margar tegundir eru virkar.",
-    "de": "Die Karte ist aufgeräumter: Statt der Knopfleiste gibt es rechts einen Orte-Knopf. Er öffnet ein Fenster, in dem du wählst, was angezeigt wird, und die Zahl darauf zeigt, wie viele Arten an sind.",
-    "fr": "La carte est plus claire : au lieu de la rangée de boutons, un seul bouton Lieux à droite. Il ouvre un panneau pour choisir ce qui s’affiche, et le chiffre indique combien de types sont activés.",
-    "es": "El mapa está más limpio: en lugar de la fila de botones hay un solo botón de lugares a la derecha. Abre un panel donde eliges qué mostrar, y el número indica cuántos tipos están activados.",
-    "nb": "Kartet er ryddigere: i stedet for knapperaden er det én stedsknapp til høyre. Den åpner et vindu der du velger hva som vises, og tallet viser hvor mange typer som er på.",
-    "sv": "Kartan är renare: i stället för knappraden finns en platsknapp till höger. Den öppnar ett fönster där du väljer vad som visas, och siffran visar hur många typer som är på."
+    "pl": "Mapa podczas spaceru zawsze pokazuje wybiegi, kosze, woreczki i wodę, niezależnie od tego, co wybierzesz na zakładce Mapa. Przełącznik w oknie miejsc tylko ją włącza i wyłącza.",
+    "en": "The walk map always shows dog parks, bins, bags and water, whatever you pick on the Map tab. The switch in the places panel only turns it on and off.",
+    "is": "Göngukortið sýnir alltaf hundasvæði, fötur, poka og vatn, óháð valinu á Kort-flipanum. Rofinn í staðaglugganum kveikir aðeins og slekkur á því.",
+    "de": "Die Spazierkarte zeigt immer Hundewiesen, Eimer, Beutel und Wasser, egal was du im Tab Karte wählst. Der Schalter im Orte-Fenster schaltet sie nur ein und aus.",
+    "fr": "La carte de balade montre toujours parcs canins, poubelles, sacs et eau, quel que soit ton choix dans l’onglet Carte. L’interrupteur du panneau des lieux sert seulement à l’activer ou la désactiver.",
+    "es": "El mapa del paseo muestra siempre parques, papeleras, bolsas y agua, elijas lo que elijas en la pestaña Mapa. El interruptor del panel de lugares solo lo activa o desactiva.",
+    "nb": "Turkartet viser alltid hundeparker, søppelkasser, poser og vann, uansett hva du velger i Kart-fanen. Bryteren i stedsvinduet slår det bare av og på.",
+    "sv": "Promenadkartan visar alltid hundrastgårdar, papperskorgar, påsar och vatten, oavsett vad du väljer under fliken Karta. Reglaget i platsfönstret slår bara på och av den."
   }
 }
