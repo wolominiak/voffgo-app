@@ -1,4 +1,5 @@
 # VoffGo: raz w miesiacu pobiera z Geofabrik mapy OpenStreetMap calego swiata, wyciaga z nich miejsca dla psow i wgrywa je do Supabase.
+# Gdy ktorys kontynent sie nie uda, wystarczy "Re-run failed jobs": wgrywanie rusza dopiero, gdy wszystkie sa gotowe.
 # Wymaga sekretu repozytorium SUPABASE_SECRET (klucz serwera z Supabase > Settings > API Keys). Mozna uruchomic recznie: Actions > Places > Run workflow.
 name: Places
 on:
@@ -20,14 +21,14 @@ jobs:
     steps:
       - id: p
         run: |
-          curl -sfL -A 'VoffGo-places/1.0 (contact@voffgo.com)' https://download.geofabrik.de/index-v1-nogeom.json -o index.json
+          curl -sSfL -A 'VoffGo-places/1.0 (contact@voffgo.com)' --retry 8 --retry-all-errors --retry-delay 30 https://download.geofabrik.de/index-v1-nogeom.json -o index.json
           echo "regions=$(python3 -c "import json; print(json.dumps([x['properties']['id'] for x in json.load(open('index.json'))['features'] if not x['properties'].get('parent')]))")" >> "$GITHUB_OUTPUT"
   extract:
     needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:
-      fail-fast: true
+      fail-fast: false
       max-parallel: 4
       matrix:
         region: ${{ fromJson(needs.plan.outputs.regions) }}
