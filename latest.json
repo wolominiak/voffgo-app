@@ -1,17 +1,17 @@
 {
-  "code": 77,
-  "name": "2.63",
-  "file": "VoffGo-2.63.apk",
+  "code": 78,
+  "name": "2.64",
+  "file": "VoffGo-2.64.apk",
   "size": 1813316,
-  "sha256": "54b03b023c72891affce3041e5e17eeddaaeb85f6faf3734c39e54b8898041c6",
+  "sha256": "d368593645e5bf2c750bb538b88e4f86ba45602c183b92463abe47d8940f16fc",
   "notes": {
-    "pl": "Nowa zakładka Mapa zamiast Znajomi: jedna mapa z miejscami dla psów i znajomymi, z przyciskiem pełnego ekranu. Pod mapą znajomi, ich aktywności i dodawanie znajomych.",
-    "en": "New Map tab instead of Friends: one map with places for dogs and friends, with a full-screen button. Below the map: friends, their activities and adding friends.",
-    "is": "Nýr Kort-flipi í stað Vina: eitt kort með stöðum fyrir hunda og vinum, með hnappi fyrir allan skjáinn. Undir kortinu: vinir, ferðir þeirra og að bæta við vinum.",
-    "de": "Neuer Tab Karte statt Freunde: eine Karte mit Orten für Hunde und Freunden, mit Vollbild-Taste. Unter der Karte: Freunde, ihre Aktivitäten und Freunde hinzufügen.",
-    "fr": "Nouvel onglet Carte à la place d’Amis : une seule carte avec les lieux pour chiens et tes amis, avec un bouton plein écran. Sous la carte : tes amis, leurs activités et l’ajout d’amis.",
-    "es": "Nueva pestaña Mapa en lugar de Amigos: un solo mapa con lugares para perros y amigos, con botón de pantalla completa. Debajo: tus amigos, sus actividades y añadir amigos.",
-    "nb": "Ny Kart-fane i stedet for Venner: ett kart med steder for hunder og venner, med fullskjermknapp. Under kartet: venner, aktivitetene deres og å legge til venner.",
-    "sv": "Ny flik Karta i stället för Vänner: en karta med platser för hundar och vänner, med helskärmsknapp. Under kartan: vänner, deras aktiviteter och att lägga till vänner."
+    "pl": "Nowa Mapa: cały ekran, na górze Twój pies, pogoda i przyciski najbliższy wybieg, weterynarz, woda, kosz i sklep. Na dole znajomi i dodawanie znajomych. Przytrzymaj palec na mapie, żeby dodać miejsce. Aktywności znajomych są teraz w zakładce Aktywności.",
+    "en": "New Map: full screen, with your dog, the weather and buttons for the nearest dog park, vet, water, bin and shop at the top. Friends and adding friends at the bottom. Hold your finger on the map to add a place. Friends' activities are now in the Activities tab.",
+    "is": "Nýtt kort: allur skjárinn, efst hundurinn þinn, veðrið og hnappar fyrir næsta hundasvæði, dýralækni, vatn, ruslafötu og búð. Neðst vinir og að bæta við vinum. Haltu fingri á kortinu til að bæta við stað. Ferðir vina eru nú í flipanum Ferðir.",
+    "de": "Neue Karte: ganzer Bildschirm, oben dein Hund, das Wetter und Tasten für die nächste Hundewiese, Tierarzt, Wasser, Eimer und Geschäft. Unten Freunde und Freunde hinzufügen. Halte den Finger auf der Karte, um einen Ort hinzuzufügen. Aktivitäten von Freunden sind jetzt im Tab Aktivitäten.",
+    "fr": "Nouvelle carte : plein écran, en haut ton chien, la météo et des boutons pour le parc canin, le vétérinaire, l’eau, la poubelle et l’animalerie les plus proches. En bas, tes amis et l’ajout d’amis. Garde le doigt sur la carte pour ajouter un lieu. Les activités des amis sont maintenant dans l’onglet Activités.",
+    "es": "Nuevo mapa: pantalla completa, arriba tu perro, el tiempo y botones para el parque, veterinario, agua, papelera y tienda más cercanos. Abajo, tus amigos y añadir amigos. Mantén el dedo en el mapa para añadir un lugar. Las actividades de amigos están ahora en la pestaña Actividades.",
+    "nb": "Nytt kart: hele skjermen, øverst hunden din, været og knapper for nærmeste hundepark, veterinær, vann, søppelkasse og butikk. Nederst venner og å legge til venner. Hold fingeren på kartet for å legge til et sted. Venners aktiviteter er nå i fanen Aktiviteter.",
+    "sv": "Ny karta: hela skärmen, överst din hund, vädret och knappar för närmaste rastgård, veterinär, vatten, papperskorg och butik. Nederst vänner och att lägga till vänner. Håll fingret på kartan för att lägga till en plats. Vänners aktiviteter finns nu under fliken Aktiviteter."
   }
 }
