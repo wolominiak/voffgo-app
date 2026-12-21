@@ -1,17 +1,17 @@
 {
-  "code": 70,
-  "name": "2.56",
-  "file": "VoffGo-2.56.apk",
-  "size": 1772161,
-  "sha256": "8f241167c13fa3514f840907fa324932a6b9562b69a84f5efc5be49ef008169c",
+  "code": 71,
+  "name": "2.57",
+  "file": "VoffGo-2.57.apk",
+  "size": 1776257,
+  "sha256": "d78cf2233d4ec57f87bd9f3d1ec36bd8a604cfac711b20f8c14f6fffead5e566",
   "notes": {
-    "pl": "Nowość: ostrzeżenia pogodowe dla psa przed startem, np. upał i gorący asfalt albo silny mróz. Aplikacja zgłasza też swoje błędy, żebyśmy mogli je szybciej naprawiać.",
-    "en": "New: weather warnings for your dog before you start, such as heat and hot asphalt or hard frost. The app also reports its own errors so we can fix them faster.",
-    "is": "Nýtt: veðurviðvaranir fyrir hundinn áður en þú leggur af stað, til dæmis hiti og heitt malbik eða mikið frost. Appið tilkynnir líka eigin villur svo við getum lagað þær hraðar.",
-    "de": "Neu: Wetterwarnungen für deinen Hund vor dem Start, etwa Hitze und heißer Asphalt oder starker Frost. Die App meldet außerdem eigene Fehler, damit wir sie schneller beheben.",
-    "fr": "Nouveau : des alertes météo pour ton chien avant de partir, comme la chaleur et l’asphalte brûlant ou le grand froid. L’appli signale aussi ses erreurs pour qu’on les corrige plus vite.",
-    "es": "Novedad: avisos del tiempo para tu perro antes de salir, como calor y asfalto caliente o helada fuerte. La app también informa de sus errores para que los arreglemos antes.",
-    "nb": "Nytt: værvarsler for hunden før du starter, som varme og het asfalt eller sterk kulde. Appen rapporterer også egne feil slik at vi kan rette dem raskere.",
-    "sv": "Nytt: vädervarningar för hunden innan du startar, till exempel värme och het asfalt eller sträng kyla. Appen rapporterar också sina egna fel så att vi kan rätta dem snabbare."
+    "pl": "Nowość: na końcu Ustawień możesz zgłosić błąd albo podzielić się pomysłem. Wiadomość trafia prosto do twórcy VoffGo.",
+    "en": "New: at the end of Settings you can report a problem or share an idea. Your message goes straight to the maker of VoffGo.",
+    "is": "Nýtt: neðst í Stillingum geturðu tilkynnt villu eða deilt hugmynd. Skilaboðin fara beint til þess sem gerir VoffGo.",
+    "de": "Neu: Am Ende der Einstellungen kannst du einen Fehler melden oder eine Idee teilen. Die Nachricht geht direkt an den Entwickler von VoffGo.",
+    "fr": "Nouveau : en bas des Réglages, tu peux signaler un bug ou partager une idée. Ton message arrive directement chez le créateur de VoffGo.",
+    "es": "Novedad: al final de Ajustes puedes informar de un error o compartir una idea. El mensaje llega directamente al creador de VoffGo.",
+    "nb": "Nytt: nederst i Innstillinger kan du melde en feil eller dele en idé. Meldingen går rett til den som lager VoffGo.",
+    "sv": "Nytt: längst ner i Inställningar kan du rapportera ett fel eller dela en idé. Meddelandet går direkt till den som gör VoffGo."
   }
 }
