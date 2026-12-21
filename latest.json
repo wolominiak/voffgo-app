@@ -1,17 +1,17 @@
 {
-  "code": 91,
-  "name": "2.77",
-  "file": "VoffGo-2.77.apk",
+  "code": 92,
+  "name": "2.78",
+  "file": "VoffGo-2.78.apk",
   "size": 1837956,
-  "sha256": "0110db51667e9bfe5e505576583720b743c8a0b81cfb8b8551ccd4644217007c",
+  "sha256": "fc02b61016462db4abf485b1de4506e466254aa1a9e48f23d8979fe11d0fa415",
   "notes": {
-    "pl": "W oknie miejsc doszedł kafelek Noclegi z psem: hotele, pensjonaty, campingi i domki, gdzie można nocować z psem. Lokale z psem to teraz kawiarnie, restauracje, sklepy i podobne.",
-    "en": "The places panel has a new Dog-friendly stays tile: hotels, guest houses, campsites and cabins where you can stay with a dog. Dog-friendly places are now cafes, restaurants, shops and the like.",
-    "is": "Í staðaglugganum er nýr reitur, Hundavæn gisting: hótel, gistiheimili, tjaldsvæði og sumarhús þar sem má gista með hund. Hundavænir staðir eru nú kaffihús, veitingastaðir, verslanir og þess háttar.",
-    "de": "Im Orte-Fenster gibt es die neue Kachel Hundefreundliche Unterkünfte: Hotels, Pensionen, Campingplätze und Ferienhäuser, in denen du mit Hund übernachten kannst. Hundefreundliche Lokale sind jetzt Cafés, Restaurants, Geschäfte und Ähnliches.",
-    "fr": "Le panneau des lieux a une nouvelle tuile Hébergements pour chiens : hôtels, maisons d’hôtes, campings et chalets où dormir avec un chien. Les lieux qui acceptent les chiens sont maintenant cafés, restaurants, boutiques et autres.",
-    "es": "El panel de lugares tiene una nueva casilla Alojamientos que admiten perros: hoteles, casas de huéspedes, campings y cabañas donde dormir con tu perro. Los locales que admiten perros son ahora cafés, restaurantes, tiendas y similares.",
-    "nb": "Stedsvinduet har en ny rute, Hundevennlig overnatting: hoteller, gjestehus, campingplasser og hytter der du kan overnatte med hund. Hundevennlige steder er nå kafeer, restauranter, butikker og lignende.",
-    "sv": "Platsfönstret har en ny ruta, Hundvänligt boende: hotell, gästhus, campingar och stugor där du kan övernatta med hund. Hundvänliga ställen är nu kaféer, restauranger, butiker och liknande."
+    "pl": "Przy dodawaniu miejsca można wybrać Noclegi z psem, np. właściciel pensjonatu albo campingu może dodać swój punkt.",
+    "en": "When adding a place you can now pick Dog-friendly stays, so a guest house or campsite owner can add their own place.",
+    "is": "Þegar stað er bætt við má nú velja Hundavæna gistingu, svo eigandi gistiheimilis eða tjaldsvæðis getur bætt sínum stað við.",
+    "de": "Beim Hinzufügen eines Ortes kannst du jetzt Hundefreundliche Unterkünfte wählen, damit Pensionen oder Campingplätze sich selbst eintragen können.",
+    "fr": "En ajoutant un lieu, tu peux maintenant choisir Hébergements pour chiens : un propriétaire de maison d’hôtes ou de camping peut ajouter le sien.",
+    "es": "Al añadir un lugar ya puedes elegir Alojamientos que admiten perros, así el dueño de una casa de huéspedes o un camping puede añadir el suyo.",
+    "nb": "Når du legger til et sted, kan du nå velge Hundevennlig overnatting, så eiere av gjestehus eller campingplasser kan legge til sitt eget sted.",
+    "sv": "När du lägger till en plats kan du nu välja Hundvänligt boende, så att ägare till gästhus eller campingar kan lägga till sin egen plats."
   }
 }
