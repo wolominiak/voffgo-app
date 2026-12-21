@@ -1,17 +1,17 @@
 {
-  "code": 75,
-  "name": "2.61",
-  "file": "VoffGo-2.61.apk",
+  "code": 76,
+  "name": "2.62",
+  "file": "VoffGo-2.62.apk",
   "size": 1813316,
-  "sha256": "2be73a362aa48de5123a2eb5c64e50ec10667222471ab06debeeab716b8f0765",
+  "sha256": "7901f1f2a6abad450ed704ab0bc1ae6526e95885521816808f46f9db7a25be79",
   "notes": {
-    "pl": "Nowość: mapa miejsc dla psów. Wybiegi, kosze na odchody, woreczki, woda, weterynarze, sklepy, hotele i miejsca, gdzie wolno albo nie wolno z psem. Brakujące miejsca możesz dodać sam. Kosze, woreczki i woda widać też podczas spaceru.",
-    "en": "New: a map of places for dogs. Dog parks, poo bins, bags, water, vets, shops, dog hotels and places where dogs are or are not allowed. You can add missing places yourself. Bins, bags and water also show during walks.",
-    "is": "Nýtt: kort yfir staði fyrir hunda. Hundasvæði, ruslafötur, pokar, vatn, dýralæknar, búðir, hundahótel og staðir þar sem hundar mega eða mega ekki vera. Þú getur bætt við stöðum sem vantar. Fötur, pokar og vatn sjást líka í göngutúrum.",
-    "de": "Neu: eine Karte mit Orten für Hunde. Hundewiesen, Kotbeutel-Eimer, Beutel, Wasser, Tierärzte, Geschäfte, Hundepensionen und Orte mit oder ohne Hundeverbot. Fehlende Orte kannst du selbst hinzufügen. Eimer, Beutel und Wasser siehst du auch beim Spaziergang.",
-    "fr": "Nouveau : une carte des lieux pour chiens. Parcs canins, poubelles, sacs, eau, vétérinaires, animaleries, pensions et lieux où les chiens sont acceptés ou non. Tu peux ajouter les lieux manquants. Poubelles, sacs et eau s’affichent aussi pendant la balade.",
-    "es": "Novedad: un mapa de lugares para perros. Parques caninos, papeleras, bolsas, agua, veterinarios, tiendas, residencias y sitios donde se admiten perros o no. Puedes añadir los lugares que falten. Papeleras, bolsas y agua también se ven durante el paseo.",
-    "nb": "Nytt: et kart over steder for hunder. Hundeparker, søppelkasser, poser, vann, veterinærer, butikker, hundepensjonater og steder der hunder er tillatt eller ikke. Du kan legge til steder som mangler. Kasser, poser og vann vises også under turen.",
-    "sv": "Nytt: en karta över platser för hundar. Rastgårdar, papperskorgar, påsar, vatten, veterinärer, butiker, hundpensionat och platser där hundar får eller inte får vara. Du kan lägga till platser som saknas. Korgar, påsar och vatten syns också under promenaden."
+    "pl": "Poprawka: kafelek Miejsca dla psów otwiera teraz mapę. Nowość: mapa miejsc dla psów. Wybiegi, kosze na odchody, woreczki, woda, weterynarze, sklepy, hotele i miejsca, gdzie wolno albo nie wolno z psem. Brakujące miejsca możesz dodać sam. Kosze, woreczki i woda widać też podczas spaceru.",
+    "en": "Fix: the Places for dogs tile now opens the map. New: a map of places for dogs. Dog parks, poo bins, bags, water, vets, shops, dog hotels and places where dogs are or are not allowed. You can add missing places yourself. Bins, bags and water also show during walks.",
+    "is": "Lagfæring: reiturinn Staðir fyrir hunda opnar nú kortið. Nýtt: kort yfir staði fyrir hunda. Hundasvæði, ruslafötur, pokar, vatn, dýralæknar, búðir, hundahótel og staðir þar sem hundar mega eða mega ekki vera. Þú getur bætt við stöðum sem vantar. Fötur, pokar og vatn sjást líka í göngutúrum.",
+    "de": "Korrektur: Die Kachel Orte für Hunde öffnet jetzt die Karte. Neu: eine Karte mit Orten für Hunde. Hundewiesen, Kotbeutel-Eimer, Beutel, Wasser, Tierärzte, Geschäfte, Hundepensionen und Orte mit oder ohne Hundeverbot. Fehlende Orte kannst du selbst hinzufügen. Eimer, Beutel und Wasser siehst du auch beim Spaziergang.",
+    "fr": "Correctif : la tuile Lieux pour chiens ouvre maintenant la carte. Nouveau : une carte des lieux pour chiens. Parcs canins, poubelles, sacs, eau, vétérinaires, animaleries, pensions et lieux où les chiens sont acceptés ou non. Tu peux ajouter les lieux manquants. Poubelles, sacs et eau s’affichent aussi pendant la balade.",
+    "es": "Corrección: el recuadro Lugares para perros ahora abre el mapa. Novedad: un mapa de lugares para perros. Parques caninos, papeleras, bolsas, agua, veterinarios, tiendas, residencias y sitios donde se admiten perros o no. Puedes añadir los lugares que falten. Papeleras, bolsas y agua también se ven durante el paseo.",
+    "nb": "Retting: flisen Steder for hunder åpner nå kartet. Nytt: et kart over steder for hunder. Hundeparker, søppelkasser, poser, vann, veterinærer, butikker, hundepensjonater og steder der hunder er tillatt eller ikke. Du kan legge til steder som mangler. Kasser, poser og vann vises også under turen.",
+    "sv": "Rättning: rutan Platser för hundar öppnar nu kartan. Nytt: en karta över platser för hundar. Rastgårdar, papperskorgar, påsar, vatten, veterinärer, butiker, hundpensionat och platser där hundar får eller inte får vara. Du kan lägga till platser som saknas. Korgar, påsar och vatten syns också under promenaden."
   }
 }
