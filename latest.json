@@ -1,17 +1,17 @@
 {
-  "code": 104,
-  "name": "2.90",
-  "file": "VoffGo-2.90.apk",
+  "code": 105,
+  "name": "2.91",
+  "file": "VoffGo-2.91.apk",
   "size": 1866760,
-  "sha256": "6cb50bd6650d6eaacdad13e97c9d3fcc76e24cfcc87584d6f28673249fcb039c",
+  "sha256": "55ce37b0e7ad59b85c631c6ba7265e8bf723836042edc4ed439a28260782a0f4",
   "notes": {
-    "pl": "Wyszukany sklep, lokal albo adres jest zaznaczony na mapie pinezką z nazwą. Dotknij pinezki, żeby ją schować.",
-    "en": "A searched shop, venue or address is marked on the map with a named pin. Tap the pin to hide it.",
-    "is": "Leitaður staður, verslun eða heimilisfang er merkt á kortinu með nál og nafni. Ýttu á nálina til að fela hana.",
-    "de": "Ein gesuchtes Geschäft, Lokal oder eine Adresse wird mit einer Nadel und dem Namen markiert. Antippen blendet sie aus.",
-    "fr": "Une boutique, un lieu ou une adresse recherché est marqué sur la carte par une épingle avec son nom. Touche-la pour la masquer.",
-    "es": "Una tienda, local o dirección buscada se marca en el mapa con un pin y su nombre. Tócalo para ocultarlo.",
-    "nb": "En søkt butikk, et sted eller en adresse markeres med en nål og navn. Trykk på nålen for å skjule den.",
-    "sv": "En sökt butik, plats eller adress markeras på kartan med en nål och namn. Tryck på nålen för att dölja den."
+    "pl": "Pinezka z wyszukiwarki otwiera kartę: trasa pieszo do tego miejsca albo dodanie go do mapy psich miejsc.",
+    "en": "The search pin opens a card: a walking route there, or adding it to the map of dog places.",
+    "is": "Nálin úr leitinni opnar spjald: gönguleið þangað eða bæta staðnum á kortið.",
+    "de": "Die Suchnadel öffnet eine Karte: Fußweg dorthin oder den Ort zur Hundekarte hinzufügen.",
+    "fr": "L’épingle de recherche ouvre une fiche : itinéraire à pied ou ajout du lieu à la carte.",
+    "es": "El pin de búsqueda abre una ficha: ruta a pie o añadir el lugar al mapa.",
+    "nb": "Søkenålen åpner et kort: gårute dit eller legg stedet til på kartet.",
+    "sv": "Söknålen öppnar ett kort: gångväg dit eller lägg till platsen på kartan."
   }
 }
