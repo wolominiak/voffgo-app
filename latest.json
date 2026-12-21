@@ -1,17 +1,17 @@
 {
-  "code": 109,
-  "name": "2.95",
-  "file": "VoffGo-2.95.apk",
+  "code": 110,
+  "name": "2.96",
+  "file": "VoffGo-2.96.apk",
   "size": 1866760,
-  "sha256": "9419a0c9ab46dfde3d6515caa866979d550985f74a9b38bd82e6a7af143f18a8",
+  "sha256": "22cf339c93b2cfedec6182bb634869ee17269cb121b761db94b99f64d09db090",
   "notes": {
-    "pl": "Całodobowi weterynarze mają na mapie znaczek \"24h\".",
-    "en": "Vets open around the clock show a \"24h\" badge on the map.",
-    "is": "Dýralæknar opnir allan sólarhringinn eru merktir \"24h\" á kortinu.",
-    "de": "Tierärzte mit 24-Stunden-Dienst haben auf der Karte ein \"24h\"-Zeichen.",
-    "fr": "Les vétérinaires ouverts 24 h sur 24 ont un badge « 24h » sur la carte.",
-    "es": "Los veterinarios abiertos las 24 horas llevan la marca \"24h\" en el mapa.",
-    "nb": "Veterinærer som er åpne hele døgnet har merket \"24h\" på kartet.",
-    "sv": "Veterinärer som har öppet dygnet runt har märket \"24h\" på kartan."
+    "pl": "Przelot nad trasą jest teraz tylko jako film w Udostępnij, gotowy do zapisania i wrzucenia do sieci.",
+    "en": "The fly-over is now only the film in Share, ready to save and post.",
+    "is": "Flugið yfir leiðina er nú aðeins myndbandið í Deila, tilbúið til að vista og birta.",
+    "de": "Der Flug über die Route ist jetzt nur noch der Film unter Teilen, bereit zum Speichern und Posten.",
+    "fr": "Le survol est désormais uniquement le film dans Partager, prêt à enregistrer et publier.",
+    "es": "El vuelo sobre la ruta es ahora solo el vídeo en Compartir, listo para guardar y publicar.",
+    "nb": "Flyturen over ruten finnes nå bare som filmen i Del, klar til å lagre og legge ut.",
+    "sv": "Flygturen över rutten finns nu bara som filmen i Dela, redo att spara och lägga upp."
   }
 }
