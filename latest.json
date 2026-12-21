@@ -1,17 +1,17 @@
 {
-  "code": 90,
-  "name": "2.76",
-  "file": "VoffGo-2.76.apk",
+  "code": 91,
+  "name": "2.77",
+  "file": "VoffGo-2.77.apk",
   "size": 1837956,
-  "sha256": "2f6be3cbe6aa8e1362d446a0be40e703a3a2afb6c674df0f4d2000b07627ab20",
+  "sha256": "0110db51667e9bfe5e505576583720b743c8a0b81cfb8b8551ccd4644217007c",
   "notes": {
-    "pl": "Mapa podczas spaceru zawsze pokazuje wybiegi, kosze, woreczki i wodę, niezależnie od tego, co wybierzesz na zakładce Mapa. Przełącznik w oknie miejsc tylko ją włącza i wyłącza.",
-    "en": "The walk map always shows dog parks, bins, bags and water, whatever you pick on the Map tab. The switch in the places panel only turns it on and off.",
-    "is": "Göngukortið sýnir alltaf hundasvæði, fötur, poka og vatn, óháð valinu á Kort-flipanum. Rofinn í staðaglugganum kveikir aðeins og slekkur á því.",
-    "de": "Die Spazierkarte zeigt immer Hundewiesen, Eimer, Beutel und Wasser, egal was du im Tab Karte wählst. Der Schalter im Orte-Fenster schaltet sie nur ein und aus.",
-    "fr": "La carte de balade montre toujours parcs canins, poubelles, sacs et eau, quel que soit ton choix dans l’onglet Carte. L’interrupteur du panneau des lieux sert seulement à l’activer ou la désactiver.",
-    "es": "El mapa del paseo muestra siempre parques, papeleras, bolsas y agua, elijas lo que elijas en la pestaña Mapa. El interruptor del panel de lugares solo lo activa o desactiva.",
-    "nb": "Turkartet viser alltid hundeparker, søppelkasser, poser og vann, uansett hva du velger i Kart-fanen. Bryteren i stedsvinduet slår det bare av og på.",
-    "sv": "Promenadkartan visar alltid hundrastgårdar, papperskorgar, påsar och vatten, oavsett vad du väljer under fliken Karta. Reglaget i platsfönstret slår bara på och av den."
+    "pl": "W oknie miejsc doszedł kafelek Noclegi z psem: hotele, pensjonaty, campingi i domki, gdzie można nocować z psem. Lokale z psem to teraz kawiarnie, restauracje, sklepy i podobne.",
+    "en": "The places panel has a new Dog-friendly stays tile: hotels, guest houses, campsites and cabins where you can stay with a dog. Dog-friendly places are now cafes, restaurants, shops and the like.",
+    "is": "Í staðaglugganum er nýr reitur, Hundavæn gisting: hótel, gistiheimili, tjaldsvæði og sumarhús þar sem má gista með hund. Hundavænir staðir eru nú kaffihús, veitingastaðir, verslanir og þess háttar.",
+    "de": "Im Orte-Fenster gibt es die neue Kachel Hundefreundliche Unterkünfte: Hotels, Pensionen, Campingplätze und Ferienhäuser, in denen du mit Hund übernachten kannst. Hundefreundliche Lokale sind jetzt Cafés, Restaurants, Geschäfte und Ähnliches.",
+    "fr": "Le panneau des lieux a une nouvelle tuile Hébergements pour chiens : hôtels, maisons d’hôtes, campings et chalets où dormir avec un chien. Les lieux qui acceptent les chiens sont maintenant cafés, restaurants, boutiques et autres.",
+    "es": "El panel de lugares tiene una nueva casilla Alojamientos que admiten perros: hoteles, casas de huéspedes, campings y cabañas donde dormir con tu perro. Los locales que admiten perros son ahora cafés, restaurantes, tiendas y similares.",
+    "nb": "Stedsvinduet har en ny rute, Hundevennlig overnatting: hoteller, gjestehus, campingplasser og hytter der du kan overnatte med hund. Hundevennlige steder er nå kafeer, restauranter, butikker og lignende.",
+    "sv": "Platsfönstret har en ny ruta, Hundvänligt boende: hotell, gästhus, campingar och stugor där du kan övernatta med hund. Hundvänliga ställen är nu kaféer, restauranger, butiker och liknande."
   }
 }
