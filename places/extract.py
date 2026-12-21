@@ -13,8 +13,14 @@ def kind_of(t):
     if t.get('natural') == 'beach' and t.get('dog') == 'no': return 'beachno'
     if t.get('natural') == 'beach' and t.get('dog') in ('yes', 'leashed', 'unleashed', 'designated'): return 'beach'
     if t.get('dog') == 'no': return 'no'
-    if t.get('dog') in ('yes', 'leashed', 'unleashed', 'designated'): return 'ok'
-    return None
+    if t.get('dog') in ('yes', 'leashed', 'unleashed', 'designated'):
+        if venue(t): return 'ok'  # cafes, restaurants, shops, hotels that let dogs in
+        if t.get('dog') in ('unleashed', 'designated'): return 'park'  # open ground where a dog may run free
+    return None  # a park or meadow that only allows dogs (on a lead) says nothing worth a pin
+
+# Places with staff and a door; the rest (parks, meadows, picnic spots) is open ground.
+GROUND = {'picnic_site', 'viewpoint', 'information', 'camp_pitch'}
+def venue(t): return 'amenity' in t or 'shop' in t or ('tourism' in t and t['tourism'] not in GROUND)
 
 def wanted(t, node):
     # the same objects the Overpass query in the "places" function asks for
@@ -58,6 +64,7 @@ for line in sys.stdin:
         if t.get('amenity'): info['what'] = t['amenity']
         elif t.get('shop'): info['what'] = 'shop'
         elif t.get('tourism'): info['what'] = t['tourism']
+        elif t.get('leisure'): info['what'] = t['leisure']
     
 
     done.add(oid)

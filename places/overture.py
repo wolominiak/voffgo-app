@@ -10,6 +10,8 @@ KIND = {
     'pet_boarding': 'hotel',
     'dog_park': 'park',
 }
+import re
+HORSE = re.compile(r'je[zź]dzi|equestr|equit|horse|reit|pferd|cheval|caball|hest|h[aä]st|siod[lł]|saddl|stajni|stable|western', re.I)
 out = sys.argv[1]
 # The STAC catalogue names the current release (docs.overturemaps.org/getting-data/cloud-sources).
 cat = json.load(urllib.request.urlopen(urllib.request.Request('https://stac.overturemaps.org/catalog.json', headers={'User-Agent': 'VoffGo-places/1.0 (contact@voffgo.com)'}), timeout=60))
@@ -27,6 +29,7 @@ n = 0
 with gzip.open(out, 'wt', encoding='utf-8') as f:
     for gid, name, lng, lat, cat, conf, web, tel in rows:
         if lat is None or lng is None or not (-85 <= lat <= 85) or not gid: continue
+        if KIND[cat] == 'shop' and HORSE.search(name or ''): continue  # riding shops share the category with pet shops
         info = {'src': 'ov'}
         if web and str(web).startswith(('http://', 'https://')): info['web'] = str(web)[:200]
         if tel: info['tel'] = str(tel)[:40]

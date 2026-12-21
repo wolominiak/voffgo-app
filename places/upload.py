@@ -24,15 +24,19 @@ def metres(a, b):
 
 CELL = 0.004  # about 450 m, so a 300 m search looks at neighbouring cells only
 def cell(x): return (x['kind'], int(math.floor(x['lat'] / CELL)), int(math.floor(x['lng'] / CELL / max(0.2, math.cos(math.radians(x['lat']))))))
-def near(grid, x):
+def near(grid, x, r=1):
     k, a, b = cell(x)
-    for da in (-1, 0, 1):
-        for db in (-1, 0, 1): yield from grid.get((k, a + da, b + db), ())
+    for da in range(-r, r + 1):
+        for db in range(-r, r + 1): yield from grid.get((k, a + da, b + db), ())
+def phone(x):
+    d = re.sub(r'\D', '', (x.get('info') or {}).get('tel') or '')
+    return d[-9:] if len(d) >= 7 else ''
 def same(grid, x):
-    """The same place is already there: same kind within 60 m, or within 300 m with a similar name."""
-    for y in near(grid, x):
+    """The same place is already there: same kind within 60 m, within 300 m with a similar name, or within 500 m with the same phone number."""
+    p = phone(x)
+    for y in near(grid, x, 2 if p else 1):
         d = metres(x, y)
-        if d <= 60 or (d <= 300 and alike(x.get('name'), y.get('name'))): return True
+        if d <= 60 or (d <= 300 and alike(x.get('name'), y.get('name'))) or (p and d <= 500 and phone(y) == p): return True
     return False
 
 def main():
