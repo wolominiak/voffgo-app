@@ -1,17 +1,17 @@
 {
-  "code": 78,
-  "name": "2.64",
-  "file": "VoffGo-2.64.apk",
-  "size": 1813316,
-  "sha256": "d368593645e5bf2c750bb538b88e4f86ba45602c183b92463abe47d8940f16fc",
+  "code": 79,
+  "name": "2.65",
+  "file": "VoffGo-2.65.apk",
+  "size": 1817412,
+  "sha256": "4c7f56ec319209de1ccba5642a00b1f6dbaafdc1bb6a5314d6dd0cf74fdb9a55",
   "notes": {
-    "pl": "Nowa Mapa: cały ekran, na górze Twój pies, pogoda i przyciski najbliższy wybieg, weterynarz, woda, kosz i sklep. Na dole znajomi i dodawanie znajomych. Przytrzymaj palec na mapie, żeby dodać miejsce. Aktywności znajomych są teraz w zakładce Aktywności.",
-    "en": "New Map: full screen, with your dog, the weather and buttons for the nearest dog park, vet, water, bin and shop at the top. Friends and adding friends at the bottom. Hold your finger on the map to add a place. Friends' activities are now in the Activities tab.",
-    "is": "Nýtt kort: allur skjárinn, efst hundurinn þinn, veðrið og hnappar fyrir næsta hundasvæði, dýralækni, vatn, ruslafötu og búð. Neðst vinir og að bæta við vinum. Haltu fingri á kortinu til að bæta við stað. Ferðir vina eru nú í flipanum Ferðir.",
-    "de": "Neue Karte: ganzer Bildschirm, oben dein Hund, das Wetter und Tasten für die nächste Hundewiese, Tierarzt, Wasser, Eimer und Geschäft. Unten Freunde und Freunde hinzufügen. Halte den Finger auf der Karte, um einen Ort hinzuzufügen. Aktivitäten von Freunden sind jetzt im Tab Aktivitäten.",
-    "fr": "Nouvelle carte : plein écran, en haut ton chien, la météo et des boutons pour le parc canin, le vétérinaire, l’eau, la poubelle et l’animalerie les plus proches. En bas, tes amis et l’ajout d’amis. Garde le doigt sur la carte pour ajouter un lieu. Les activités des amis sont maintenant dans l’onglet Activités.",
-    "es": "Nuevo mapa: pantalla completa, arriba tu perro, el tiempo y botones para el parque, veterinario, agua, papelera y tienda más cercanos. Abajo, tus amigos y añadir amigos. Mantén el dedo en el mapa para añadir un lugar. Las actividades de amigos están ahora en la pestaña Actividades.",
-    "nb": "Nytt kart: hele skjermen, øverst hunden din, været og knapper for nærmeste hundepark, veterinær, vann, søppelkasse og butikk. Nederst venner og å legge til venner. Hold fingeren på kartet for å legge til et sted. Venners aktiviteter er nå i fanen Aktiviteter.",
-    "sv": "Ny karta: hela skärmen, överst din hund, vädret och knappar för närmaste rastgård, veterinär, vatten, papperskorg och butik. Nederst vänner och att lägga till vänner. Håll fingret på kartan för att lägga till en plats. Vänners aktiviteter finns nu under fliken Aktiviteter."
+    "pl": "Poprawka mapy: w nowej okolicy miejsca pobierają się w tle i pojawiają same, gdy będą gotowe (pierwszy raz w dużym mieście do minuty). Widać przy tym napis Szukamy miejsc w okolicy.",
+    "en": "Map fix: in a new area places are fetched in the background and appear by themselves when ready (the first time in a big city up to a minute). A Looking for places nearby label shows meanwhile.",
+    "is": "Lagfæring á korti: á nýju svæði eru staðir sóttir í bakgrunni og birtast sjálfir þegar þeir eru tilbúnir (í fyrsta sinn í stórborg allt að mínútu).",
+    "de": "Kartenkorrektur: In einer neuen Gegend werden Orte im Hintergrund geladen und erscheinen von selbst (beim ersten Mal in einer Großstadt bis zu einer Minute).",
+    "fr": "Correctif de la carte : dans un nouveau secteur, les lieux se chargent en arrière-plan et apparaissent d’eux-mêmes (la première fois dans une grande ville, jusqu’à une minute).",
+    "es": "Corrección del mapa: en una zona nueva los lugares se cargan en segundo plano y aparecen solos (la primera vez en una gran ciudad, hasta un minuto).",
+    "nb": "Kartretting: i et nytt område hentes stedene i bakgrunnen og dukker opp av seg selv (første gang i en storby opptil ett minutt).",
+    "sv": "Karträttning: i ett nytt område hämtas platserna i bakgrunden och dyker upp av sig själva (första gången i en storstad upp till en minut)."
   }
 }
