@@ -1,17 +1,17 @@
 {
-  "code": 99,
-  "name": "2.85",
-  "file": "VoffGo-2.85.apk",
+  "code": 100,
+  "name": "2.86",
+  "file": "VoffGo-2.86.apk",
   "size": 1858504,
-  "sha256": "a43791b4ece2b32bb8708e4bce2417b0545a49fb9c81c8263819e609e5e364f2",
+  "sha256": "fdada2843132c8c231ac584011a9ff9e393ca4bf12a5993b37d80f1fa78c6d4b",
   "notes": {
-    "pl": "Mapa: zgłaszanie zagrożeń (trutki, szkło, agresywny pies, dziki, kleszcze, ślisko) z powiadomieniem dla osób w okolicy, popularne trasy z psami oraz planowanie trasy przed wyjściem.",
-    "en": "Map: report dangers (poison bait, glass, aggressive dog, wild boar, ticks, ice) with alerts for people nearby, popular routes with dogs, and planning a route before you go.",
-    "is": "Kort: tilkynntu hættur (eitur, gler, árásargjarn hundur, villisvín, mítlar, hálka) með tilkynningu til fólks í nágrenninu, vinsælar leiðir með hunda og skipulagning leiðar fyrir göngu.",
-    "de": "Karte: Gefahren melden (Giftköder, Glas, aggressiver Hund, Wildschweine, Zecken, Glätte) mit Hinweis für Menschen in der Nähe, beliebte Hunderouten und Routenplanung vor dem Spaziergang.",
-    "fr": "Carte : signaler des dangers (appâts empoisonnés, verre, chien agressif, sangliers, tiques, verglas) avec alerte aux personnes proches, itinéraires populaires avec chien et planification d’un itinéraire.",
-    "es": "Mapa: avisa de peligros (cebos envenenados, cristales, perro agresivo, jabalíes, garrapatas, hielo) con alerta a la gente cercana, rutas populares con perro y planificación de rutas.",
-    "nb": "Kart: meld fra om farer (giftåte, glass, aggressiv hund, villsvin, flått, glatt) med varsel til folk i nærheten, populære turer med hund og planlegging av tur.",
-    "sv": "Karta: rapportera faror (giftbete, glas, aggressiv hund, vildsvin, fästingar, halka) med varning till folk i närheten, populära rutter med hund och planering av rutt."
+    "pl": "Naprawiony przycisk Tutaj przy wskazywaniu miejsca na mapie (zgłaszanie zagrożenia, widziany zaginiony pies).",
+    "en": "Fixed the Here button when pointing to a place on the map (reporting a danger, seeing a lost dog).",
+    "is": "Lagaður hnappurinn Hér þegar bent er á stað á kortinu (tilkynna hættu, sá týndan hund).",
+    "de": "Schaltfläche Hier beim Zeigen auf einen Ort auf der Karte repariert (Gefahr melden, vermissten Hund gesehen).",
+    "fr": "Correction du bouton Ici pour indiquer un lieu sur la carte (signaler un danger, chien perdu aperçu).",
+    "es": "Arreglado el botón Aquí al marcar un lugar en el mapa (avisar de un peligro, perro perdido visto).",
+    "nb": "Rettet Her-knappen når du peker på et sted på kartet (melde fare, sett savnet hund).",
+    "sv": "Åtgärdat knappen Här när du pekar ut en plats på kartan (rapportera fara, sett försvunnen hund)."
   }
 }
