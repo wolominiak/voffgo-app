@@ -15,7 +15,7 @@ one() {  # one .osm.pbf url -> out/<name>.jsonl.gz
   local url=$1 name=$2
   echo "== $name $url ($(( $(size "$url") / 1000000 )) MB)"
   get "$url" -o r.pbf
-  osmium tags-filter r.pbf nwr/leisure=dog_park n/waste n/vending=excrement_bags nwr/amenity=watering_place,drinking_water,veterinary,animal_boarding nwr/shop=pet nwr/dog -o f.pbf --overwrite
+  osmium tags-filter r.pbf nwr/leisure=dog_park n/waste n/vending=excrement_bags nwr/amenity=watering_place,drinking_water,veterinary,animal_boarding,dog_toilet,animal_training,animal_shelter nwr/shop=pet,pet_grooming nwr/dog -o f.pbf --overwrite
   rm -f r.pbf
   osmium export f.pbf -f geojsonseq --add-unique-id=type_id -x print_record_separator=false -o f.geojsonseq --overwrite 2>/dev/null
   python3 "$D/extract.py" < f.geojsonseq | gzip > "$OUT/$name.jsonl.gz"

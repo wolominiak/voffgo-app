@@ -10,6 +10,10 @@ def kind_of(t):
     if t.get('amenity') == 'veterinary': return 'vet'
     if t.get('shop') == 'pet': return 'shop'
     if t.get('amenity') == 'animal_boarding': return 'hotel'
+    if t.get('amenity') == 'dog_toilet': return 'bin'
+    if t.get('shop') == 'pet_grooming': return 'service'
+    if t.get('amenity') == 'animal_training' and t.get('animal_training', 'dog') in ('dog', 'dogs', 'yes'): return 'service'
+    if t.get('amenity') == 'animal_shelter' and not NOT_DOGS.search(t.get('animal_shelter', '')): return 'shelter'
     if t.get('natural') == 'beach' and t.get('dog') == 'no': return 'beachno'
     if t.get('natural') == 'beach' and t.get('dog') in ('yes', 'leashed', 'unleashed', 'designated'): return 'beach'
     if t.get('dog') == 'no': return 'no'
@@ -22,9 +26,12 @@ def kind_of(t):
 GROUND = {'picnic_site', 'viewpoint', 'information', 'camp_pitch'}
 def venue(t): return 'amenity' in t or 'shop' in t or ('tourism' in t and t['tourism'] not in GROUND)
 
+# shelters only for wild animals, birds or horses are left out
+NOT_DOGS = re.compile(r'^(wildlife|bird|birds|horse|horses|bat|bats|hedgehog|reptile|marine|fish|insect)([;, ]|$)')
+
 def wanted(t, node):
     # the same objects the Overpass query in the "places" function asks for
-    if t.get('leisure') == 'dog_park' or t.get('amenity') in ('watering_place', 'veterinary', 'animal_boarding') or t.get('shop') == 'pet': return True
+    if t.get('leisure') == 'dog_park' or t.get('amenity') in ('watering_place', 'veterinary', 'animal_boarding', 'dog_toilet', 'animal_training', 'animal_shelter') or t.get('shop') in ('pet', 'pet_grooming'): return True
     if node and ('dog_excrement' in t.get('waste', '') or t.get('vending') == 'excrement_bags' or t.get('amenity') == 'drinking_water'): return True
     return 'dog' in t and ('amenity' in t or 'shop' in t or 'tourism' in t or 'leisure' in t or t.get('natural') == 'beach')
 
@@ -52,10 +59,14 @@ for line in sys.stdin:
     if not (-85 <= lat <= 85): continue
     info = {}
     if t.get('opening_hours'): info['oh'] = t['opening_hours'][:120]
+    if k == 'vet' and re.sub(r'\s', '', t.get('opening_hours', '')).lower() in ('24/7', 'mo-su00:00-24:00', '00:00-24:00'): info['h24'] = 1
+    if t.get('amenity') == 'dog_toilet': info['what'] = 'dog_toilet'
+    if k == 'service': info['what'] = 'groomer' if t.get('shop') == 'pet_grooming' else 'trainer'
+    if k == 'shelter': info['what'] = 'shelter'
     web = t.get('website') or t.get('contact:website')
     if web and URL.match(web): info['web'] = web[:200]
     tel = t.get('phone') or t.get('contact:phone')
-    if tel and k not in ('ok', 'no', 'beach', 'beachno'): info['tel'] = tel[:40]
+    if tel and k not in ('ok', 'no', 'beach', 'beachno', 'bin'): info['tel'] = tel[:40]
     if t.get('dog') == 'leashed': info['leash'] = 1
     if t.get('amenity') == 'drinking_water': info['human'] = 1
     if k == 'bin' and t.get('vending') == 'excrement_bags': info['bags'] = 1
