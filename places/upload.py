@@ -49,14 +49,26 @@ def main():
                 with urllib.request.urlopen(urllib.request.Request(URL + '/rest/v1/rpc/' + name, json.dumps(args).encode(), h), timeout=120) as r:
                     b = r.read(); return json.loads(b) if b else None
             except Exception as e:
+                why = ''
+                try: why = e.read().decode()[:300]
+                except Exception: pass
                 if i == tries - 1: raise
-                print(name, 'retry', e, flush=True); time.sleep(10 * (i + 1))
+                print(name, 'retry', e, why, flush=True); time.sleep(10 * (i + 1))
     run, files = sys.argv[1], sys.argv[2:]
     items = merge(files)
     total = 0
+    skipped = 0
+    def send(part):
+        # a batch the server refuses is split in halves, so one bad point is left out instead of stopping the whole import
+        nonlocal skipped
+        try: rpc('place_import', {'run': run, 'items': part}, tries=3 if len(part) > 1 else 2)
+        except Exception as e:
+            if len(part) == 1: skipped += 1; print('pominięty', json.dumps(part[0], ensure_ascii=False)[:300], flush=True); return
+            h = len(part) // 2; send(part[:h]); send(part[h:])
     for i in range(0, len(items), 2000):
-        rpc('place_import', {'run': run, 'items': items[i:i + 2000]}); total += len(items[i:i + 2000])
+        send(items[i:i + 2000]); total += len(items[i:i + 2000])
         if i % 100000 == 0: print('wgrane', total, flush=True)
+    if skipped: print('pominięte punkty:', skipped)
     print('done', json.dumps(rpc('place_import_done', {'run': run})))
 
 def merge(files):
