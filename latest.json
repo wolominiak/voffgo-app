@@ -1,17 +1,17 @@
 {
-  "code": 96,
-  "name": "2.82",
-  "file": "VoffGo-2.82.apk",
+  "code": 97,
+  "name": "2.83",
+  "file": "VoffGo-2.83.apk",
   "size": 1842052,
-  "sha256": "86514867269aab33ed35e3c68ffb9791c27919336eb1d1153af6abba9ea90a90",
+  "sha256": "53e505d0f41394e6849421a6b767dcc0d498de85377ba13c525be611109f9f70",
   "notes": {
-    "pl": "Po włączeniu rodzaju miejsc mapa zostaje tam, gdzie jest. Gdy w widoku nic nie ma, możesz pokazać najbliższe miejsce od oglądanego obszaru.",
-    "en": "Turning on a kind of place keeps the map where it is. If there are none in view, you can show the nearest one to the area you are looking at.",
-    "is": "Þegar þú kveikir á tegund staða helst kortið kyrrt. Ef ekkert sést geturðu sýnt þann næsta við svæðið sem þú skoðar.",
-    "de": "Beim Einschalten einer Ortsart bleibt die Karte, wo sie ist. Ist nichts zu sehen, kannst du den nächsten Ort zum angezeigten Bereich anzeigen.",
-    "fr": "Activer un type de lieu ne déplace plus la carte. S’il n’y en a aucun dans la vue, tu peux afficher le plus proche de la zone regardée.",
-    "es": "Al activar un tipo de lugar el mapa se queda donde está. Si no hay ninguno a la vista, puedes ver el más cercano a la zona que miras.",
-    "nb": "Når du slår på en type sted, blir kartet stående. Er det ingen i visningen, kan du vise det nærmeste til området du ser på.",
-    "sv": "När du slår på en typ av ställe stannar kartan där den är. Finns inga i vyn kan du visa det närmaste till området du tittar på."
+    "pl": "Wyszukiwarka na mapie: lupa przenosi mapę do wpisanej miejscowości albo adresu, np. żeby zobaczyć noclegi z psem przed wyjazdem.",
+    "en": "Map search: the magnifier takes the map to a town or address, e.g. to see dog-friendly stays before a trip.",
+    "is": "Leit á kortinu: stækkunarglerið færir kortið á bæ eða heimilisfang, t.d. til að sjá gistingu með hundi fyrir ferð.",
+    "de": "Kartensuche: Die Lupe bringt die Karte zu einem Ort oder einer Adresse, z. B. für Unterkünfte mit Hund vor der Reise.",
+    "fr": "Recherche sur la carte : la loupe amène la carte à une ville ou une adresse, par ex. pour voir les hébergements avec chien avant un voyage.",
+    "es": "Búsqueda en el mapa: la lupa lleva el mapa a una localidad o dirección, p. ej. para ver alojamientos con perro antes de un viaje.",
+    "nb": "Søk på kartet: forstørrelsesglasset flytter kartet til et sted eller en adresse, f.eks. for å se overnatting med hund før en tur.",
+    "sv": "Sök på kartan: förstoringsglaset flyttar kartan till en ort eller adress, t.ex. för att se boenden med hund före en resa."
   }
 }
