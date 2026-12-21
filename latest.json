@@ -1,17 +1,17 @@
 {
-  "code": 108,
-  "name": "2.94",
-  "file": "VoffGo-2.94.apk",
+  "code": 109,
+  "name": "2.95",
+  "file": "VoffGo-2.95.apk",
   "size": 1866760,
-  "sha256": "c309b79f9c14f4551aa65c3cffc11647223b3593efb60be3cf20c847bf8fd0dc",
+  "sha256": "9419a0c9ab46dfde3d6515caa866979d550985f74a9b38bd82e6a7af143f18a8",
   "notes": {
-    "pl": "Naprawione zapisywanie miejsca dodanego z wyszukiwarki.",
-    "en": "Fixed saving a place added from search.",
-    "is": "Lagað að vista stað sem bætt var við úr leit.",
-    "de": "Speichern eines aus der Suche hinzugefügten Ortes repariert.",
-    "fr": "Correction de l’enregistrement d’un lieu ajouté depuis la recherche.",
-    "es": "Arreglado el guardado de un lugar añadido desde la búsqueda.",
-    "nb": "Rettet lagring av et sted lagt til fra søket.",
-    "sv": "Åtgärdat sparandet av en plats som lagts till från sökningen."
+    "pl": "Całodobowi weterynarze mają na mapie znaczek \"24h\".",
+    "en": "Vets open around the clock show a \"24h\" badge on the map.",
+    "is": "Dýralæknar opnir allan sólarhringinn eru merktir \"24h\" á kortinu.",
+    "de": "Tierärzte mit 24-Stunden-Dienst haben auf der Karte ein \"24h\"-Zeichen.",
+    "fr": "Les vétérinaires ouverts 24 h sur 24 ont un badge « 24h » sur la carte.",
+    "es": "Los veterinarios abiertos las 24 horas llevan la marca \"24h\" en el mapa.",
+    "nb": "Veterinærer som er åpne hele døgnet har merket \"24h\" på kartet.",
+    "sv": "Veterinärer som har öppet dygnet runt har märket \"24h\" på kartan."
   }
 }
