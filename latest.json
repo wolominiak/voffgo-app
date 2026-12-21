@@ -1,17 +1,17 @@
 {
-  "code": 92,
-  "name": "2.78",
-  "file": "VoffGo-2.78.apk",
+  "code": 93,
+  "name": "2.79",
+  "file": "VoffGo-2.79.apk",
   "size": 1837956,
-  "sha256": "fc02b61016462db4abf485b1de4506e466254aa1a9e48f23d8979fe11d0fa415",
+  "sha256": "848017a5794250c751c9ab642e1d453d4365f513dd2aeeb6a259581f2666d255",
   "notes": {
-    "pl": "Przy dodawaniu miejsca można wybrać Noclegi z psem, np. właściciel pensjonatu albo campingu może dodać swój punkt.",
-    "en": "When adding a place you can now pick Dog-friendly stays, so a guest house or campsite owner can add their own place.",
-    "is": "Þegar stað er bætt við má nú velja Hundavæna gistingu, svo eigandi gistiheimilis eða tjaldsvæðis getur bætt sínum stað við.",
-    "de": "Beim Hinzufügen eines Ortes kannst du jetzt Hundefreundliche Unterkünfte wählen, damit Pensionen oder Campingplätze sich selbst eintragen können.",
-    "fr": "En ajoutant un lieu, tu peux maintenant choisir Hébergements pour chiens : un propriétaire de maison d’hôtes ou de camping peut ajouter le sien.",
-    "es": "Al añadir un lugar ya puedes elegir Alojamientos que admiten perros, así el dueño de una casa de huéspedes o un camping puede añadir el suyo.",
-    "nb": "Når du legger til et sted, kan du nå velge Hundevennlig overnatting, så eiere av gjestehus eller campingplasser kan legge til sitt eget sted.",
-    "sv": "När du lägger till en plats kan du nu välja Hundvänligt boende, så att ägare till gästhus eller campingar kan lägga till sin egen plats."
+    "pl": "Właściciele noclegów, lokali i usług dla psów mogą teraz uzupełnić swój wpis: na karcie zobaczysz dopłatę za psa, limity, zdjęcie i znaczek \"Potwierdzone przez właściciela\".",
+    "en": "Owners of stays, cafes and dog services can now complete their entry: the card shows the dog fee, limits, a photo and a \"Confirmed by the owner\" badge.",
+    "is": "Eigendur gististaða, kaffihúsa og hundaþjónustu geta nú klárað færsluna sína: á spjaldinu sérðu gjald fyrir hund, takmarkanir, mynd og merkið \"Staðfest af eiganda\".",
+    "de": "Inhaber von Unterkünften, Cafés und Hundediensten können ihren Eintrag jetzt ergänzen: Die Karte zeigt Aufpreis, Grenzen, ein Foto und das Zeichen \"Vom Inhaber bestätigt\".",
+    "fr": "Les propriétaires d’hébergements, de cafés et de services pour chiens peuvent compléter leur fiche : supplément, limites, photo et badge \"Confirmé par le propriétaire\".",
+    "es": "Los dueños de alojamientos, cafés y servicios para perros pueden completar su ficha: suplemento, límites, foto y la insignia \"Confirmado por el dueño\".",
+    "nb": "Eiere av overnatting, kafeer og hundetjenester kan nå fylle ut oppføringen sin: kortet viser tillegg, grenser, et bilde og merket \"Bekreftet av eieren\".",
+    "sv": "Ägare av boenden, kaféer och hundtjänster kan nu fylla i sin post: kortet visar avgift, gränser, en bild och märket \"Bekräftat av ägaren\"."
   }
 }
