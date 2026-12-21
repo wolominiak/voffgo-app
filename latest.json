@@ -1,17 +1,17 @@
 {
-  "code": 107,
-  "name": "2.93",
-  "file": "VoffGo-2.93.apk",
+  "code": 108,
+  "name": "2.94",
+  "file": "VoffGo-2.94.apk",
   "size": 1866760,
-  "sha256": "4ebdb802db1c262c3395ccfa2e2ba3b412028fc6ba4569b7d10c6b3d38d38bf6",
+  "sha256": "c309b79f9c14f4551aa65c3cffc11647223b3593efb60be3cf20c847bf8fd0dc",
   "notes": {
-    "pl": "Naprawiony wygląd karty miejsca znalezionego w wyszukiwarce.",
-    "en": "Fixed the layout of the card for a place found in search.",
-    "is": "Lagað útlit spjalds fyrir stað sem fannst í leit.",
-    "de": "Darstellung der Karte für einen gesuchten Ort repariert.",
-    "fr": "Correction de l’affichage de la fiche d’un lieu trouvé par la recherche.",
-    "es": "Arreglado el aspecto de la ficha de un lugar encontrado en la búsqueda.",
-    "nb": "Rettet utseendet på kortet for et sted funnet i søket.",
-    "sv": "Åtgärdat utseendet på kortet för en plats hittad i sökningen."
+    "pl": "Naprawione zapisywanie miejsca dodanego z wyszukiwarki.",
+    "en": "Fixed saving a place added from search.",
+    "is": "Lagað að vista stað sem bætt var við úr leit.",
+    "de": "Speichern eines aus der Suche hinzugefügten Ortes repariert.",
+    "fr": "Correction de l’enregistrement d’un lieu ajouté depuis la recherche.",
+    "es": "Arreglado el guardado de un lugar añadido desde la búsqueda.",
+    "nb": "Rettet lagring av et sted lagt til fra søket.",
+    "sv": "Åtgärdat sparandet av en plats som lagts till från sökningen."
   }
 }
