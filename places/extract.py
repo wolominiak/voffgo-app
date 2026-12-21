@@ -10,6 +10,8 @@ def kind_of(t):
     if t.get('amenity') == 'veterinary': return 'vet'
     if t.get('shop') == 'pet': return 'shop'
     if t.get('amenity') == 'animal_boarding': return 'hotel'
+    if t.get('natural') == 'beach' and t.get('dog') == 'no': return 'beachno'
+    if t.get('natural') == 'beach' and t.get('dog') in ('yes', 'leashed', 'unleashed', 'designated'): return 'beach'
     if t.get('dog') == 'no': return 'no'
     if t.get('dog') in ('yes', 'leashed', 'unleashed', 'designated'): return 'ok'
     return None
@@ -47,15 +49,16 @@ for line in sys.stdin:
     web = t.get('website') or t.get('contact:website')
     if web and URL.match(web): info['web'] = web[:200]
     tel = t.get('phone') or t.get('contact:phone')
-    if tel and k not in ('ok', 'no'): info['tel'] = tel[:40]
+    if tel and k not in ('ok', 'no', 'beach', 'beachno'): info['tel'] = tel[:40]
     if t.get('dog') == 'leashed': info['leash'] = 1
     if t.get('amenity') == 'drinking_water': info['human'] = 1
     if k == 'bin' and t.get('vending') == 'excrement_bags': info['bags'] = 1
-    if k in ('ok', 'no'):
+    if k in ('beach', 'beachno'): pass
+    elif k in ('ok', 'no'):
         if t.get('amenity'): info['what'] = t['amenity']
         elif t.get('shop'): info['what'] = 'shop'
         elif t.get('tourism'): info['what'] = t['tourism']
-        elif t.get('natural') == 'beach': info['what'] = 'beach'
-    elif t.get('natural') == 'beach': info['what'] = 'beach'
+    
+
     done.add(oid)
     print(json.dumps({'id': oid, 'kind': k, 'lat': round(lat, 6), 'lng': round(lng, 6), 'name': (t.get('name') or None) and t['name'][:80], 'info': info}, ensure_ascii=False, separators=(',', ':')))
