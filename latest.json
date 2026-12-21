@@ -1,17 +1,17 @@
 {
-  "code": 73,
-  "name": "2.59",
-  "file": "VoffGo-2.59.apk",
-  "size": 1788610,
-  "sha256": "2e259d5a89a94f8685712a87c417cb51aab50552d7077346af1d3361845f148f",
+  "code": 74,
+  "name": "2.60",
+  "file": "VoffGo-2.60.apk",
+  "size": 1800962,
+  "sha256": "fb3ed7d4862316da12e0dc9f4a49a611c9987809d4c6cc2d48673fd7b8e7e075",
   "notes": {
-    "pl": "Ulubione trasy ze znajomymi: trasy znajomych, ranking najlepszych czasów i porównanie także na fragmencie dłuższego spaceru, jak segmenty. Widoczne, gdy pokazujesz znajomym swoje trasy.",
-    "en": "Favourite routes with friends: friends' routes, a ranking of best times and comparison also on part of a longer walk, like segments. Shown when you show your routes to friends.",
-    "is": "Uppáhaldsleiðir með vinum: leiðir vina, röðun bestu tíma og samanburður líka á hluta lengri ferðar, eins og kaflar. Sýnilegt þegar þú sýnir vinum leiðirnar þínar.",
-    "de": "Lieblingsrouten mit Freunden: Routen von Freunden, eine Rangliste der besten Zeiten und Vergleich auch auf einem Teil einer längeren Runde, wie Segmente. Sichtbar, wenn du Freunden deine Routen zeigst.",
-    "fr": "Parcours favoris avec tes amis : leurs parcours, un classement des meilleurs temps et la comparaison aussi sur une partie d’une sortie plus longue, comme des segments. Visible quand tu montres tes parcours à tes amis.",
-    "es": "Rutas favoritas con amigos: sus rutas, una clasificación de los mejores tiempos y comparación también en parte de un paseo más largo, como segmentos. Visible cuando muestras tus rutas a tus amigos.",
-    "nb": "Favorittruter med venner: vennenes ruter, rangering av beste tider og sammenligning også på del av en lengre tur, som segmenter. Synlig når du viser rutene dine til venner.",
-    "sv": "Favoritrutter med vänner: vänners rutter, topplista över bästa tider och jämförelse även på en del av en längre tur, som segment. Syns när du visar dina rutter för vänner."
+    "pl": "Nowość: raport tygodnia psa. W poniedziałek rano powiadomienie z czasem ruchu, porównaniem do zwykłego tygodnia i najdłuższym spacerem. Pełne trendy z 12 tygodni w Plus. Głos w planach mówi teraz też półmetek, za 30 sekund i zwolnij.",
+    "en": "New: your dog's weekly report. On Monday morning a notification with movement time, a comparison with a usual week and the longest walk. Full 12-week trends in Plus. The voice in plans now also says halfway, 30 seconds to go and slow down.",
+    "is": "Nýtt: vikuskýrsla hundsins. Á mánudagsmorgni tilkynning með hreyfitíma, samanburði við venjulega viku og lengstu ferðinni. Full þróun á 12 vikum í Plus. Röddin í áætlunum segir nú líka hálfnað, 30 sekúndur eftir og hægðu á.",
+    "de": "Neu: der Wochenbericht deines Hundes. Am Montagmorgen eine Benachrichtigung mit Bewegungszeit, Vergleich mit einer normalen Woche und der längsten Runde. Volle 12-Wochen-Trends in Plus. Die Ansagen im Plan sagen jetzt auch Halbzeit, noch 30 Sekunden und langsamer.",
+    "fr": "Nouveau : le bilan de la semaine de ton chien. Le lundi matin, une notification avec le temps d’activité, la comparaison avec une semaine habituelle et la plus longue sortie. Tendances sur 12 semaines dans Plus. La voix des plans annonce aussi la mi-parcours, les 30 secondes et ralentis.",
+    "es": "Novedad: el resumen semanal de tu perro. El lunes por la mañana, un aviso con el tiempo de movimiento, la comparación con una semana habitual y el paseo más largo. Tendencias de 12 semanas en Plus. La voz de los planes ahora también dice mitad, 30 segundos y más despacio.",
+    "nb": "Nytt: ukerapport for hunden. Mandag morgen et varsel med bevegelsestid, sammenligning med en vanlig uke og lengste tur. Fulle trender over 12 uker i Plus. Stemmen i planene sier nå også halvveis, 30 sekunder igjen og senk farten.",
+    "sv": "Nytt: hundens veckorapport. Måndag morgon en avisering med rörelsetid, jämförelse med en vanlig vecka och längsta turen. Fulla trender över 12 veckor i Plus. Rösten i planerna säger nu också halvvägs, 30 sekunder kvar och sakta ner."
   }
 }
