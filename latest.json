@@ -1,17 +1,17 @@
 {
-  "code": 74,
-  "name": "2.60",
-  "file": "VoffGo-2.60.apk",
-  "size": 1800962,
-  "sha256": "fb3ed7d4862316da12e0dc9f4a49a611c9987809d4c6cc2d48673fd7b8e7e075",
+  "code": 75,
+  "name": "2.61",
+  "file": "VoffGo-2.61.apk",
+  "size": 1813316,
+  "sha256": "2be73a362aa48de5123a2eb5c64e50ec10667222471ab06debeeab716b8f0765",
   "notes": {
-    "pl": "Nowość: raport tygodnia psa. W poniedziałek rano powiadomienie z czasem ruchu, porównaniem do zwykłego tygodnia i najdłuższym spacerem. Pełne trendy z 12 tygodni w Plus. Głos w planach mówi teraz też półmetek, za 30 sekund i zwolnij.",
-    "en": "New: your dog's weekly report. On Monday morning a notification with movement time, a comparison with a usual week and the longest walk. Full 12-week trends in Plus. The voice in plans now also says halfway, 30 seconds to go and slow down.",
-    "is": "Nýtt: vikuskýrsla hundsins. Á mánudagsmorgni tilkynning með hreyfitíma, samanburði við venjulega viku og lengstu ferðinni. Full þróun á 12 vikum í Plus. Röddin í áætlunum segir nú líka hálfnað, 30 sekúndur eftir og hægðu á.",
-    "de": "Neu: der Wochenbericht deines Hundes. Am Montagmorgen eine Benachrichtigung mit Bewegungszeit, Vergleich mit einer normalen Woche und der längsten Runde. Volle 12-Wochen-Trends in Plus. Die Ansagen im Plan sagen jetzt auch Halbzeit, noch 30 Sekunden und langsamer.",
-    "fr": "Nouveau : le bilan de la semaine de ton chien. Le lundi matin, une notification avec le temps d’activité, la comparaison avec une semaine habituelle et la plus longue sortie. Tendances sur 12 semaines dans Plus. La voix des plans annonce aussi la mi-parcours, les 30 secondes et ralentis.",
-    "es": "Novedad: el resumen semanal de tu perro. El lunes por la mañana, un aviso con el tiempo de movimiento, la comparación con una semana habitual y el paseo más largo. Tendencias de 12 semanas en Plus. La voz de los planes ahora también dice mitad, 30 segundos y más despacio.",
-    "nb": "Nytt: ukerapport for hunden. Mandag morgen et varsel med bevegelsestid, sammenligning med en vanlig uke og lengste tur. Fulle trender over 12 uker i Plus. Stemmen i planene sier nå også halvveis, 30 sekunder igjen og senk farten.",
-    "sv": "Nytt: hundens veckorapport. Måndag morgon en avisering med rörelsetid, jämförelse med en vanlig vecka och längsta turen. Fulla trender över 12 veckor i Plus. Rösten i planerna säger nu också halvvägs, 30 sekunder kvar och sakta ner."
+    "pl": "Nowość: mapa miejsc dla psów. Wybiegi, kosze na odchody, woreczki, woda, weterynarze, sklepy, hotele i miejsca, gdzie wolno albo nie wolno z psem. Brakujące miejsca możesz dodać sam. Kosze, woreczki i woda widać też podczas spaceru.",
+    "en": "New: a map of places for dogs. Dog parks, poo bins, bags, water, vets, shops, dog hotels and places where dogs are or are not allowed. You can add missing places yourself. Bins, bags and water also show during walks.",
+    "is": "Nýtt: kort yfir staði fyrir hunda. Hundasvæði, ruslafötur, pokar, vatn, dýralæknar, búðir, hundahótel og staðir þar sem hundar mega eða mega ekki vera. Þú getur bætt við stöðum sem vantar. Fötur, pokar og vatn sjást líka í göngutúrum.",
+    "de": "Neu: eine Karte mit Orten für Hunde. Hundewiesen, Kotbeutel-Eimer, Beutel, Wasser, Tierärzte, Geschäfte, Hundepensionen und Orte mit oder ohne Hundeverbot. Fehlende Orte kannst du selbst hinzufügen. Eimer, Beutel und Wasser siehst du auch beim Spaziergang.",
+    "fr": "Nouveau : une carte des lieux pour chiens. Parcs canins, poubelles, sacs, eau, vétérinaires, animaleries, pensions et lieux où les chiens sont acceptés ou non. Tu peux ajouter les lieux manquants. Poubelles, sacs et eau s’affichent aussi pendant la balade.",
+    "es": "Novedad: un mapa de lugares para perros. Parques caninos, papeleras, bolsas, agua, veterinarios, tiendas, residencias y sitios donde se admiten perros o no. Puedes añadir los lugares que falten. Papeleras, bolsas y agua también se ven durante el paseo.",
+    "nb": "Nytt: et kart over steder for hunder. Hundeparker, søppelkasser, poser, vann, veterinærer, butikker, hundepensjonater og steder der hunder er tillatt eller ikke. Du kan legge til steder som mangler. Kasser, poser og vann vises også under turen.",
+    "sv": "Nytt: en karta över platser för hundar. Rastgårdar, papperskorgar, påsar, vatten, veterinärer, butiker, hundpensionat och platser där hundar får eller inte får vara. Du kan lägga till platser som saknas. Korgar, påsar och vatten syns också under promenaden."
   }
 }
