@@ -1,17 +1,17 @@
 {
-  "code": 95,
-  "name": "2.81",
-  "file": "VoffGo-2.81.apk",
+  "code": 96,
+  "name": "2.82",
+  "file": "VoffGo-2.82.apk",
   "size": 1842052,
-  "sha256": "d142df9320cf800b9e3f8262b1969b255260b9b2cab8e02178c143434307c13f",
+  "sha256": "86514867269aab33ed35e3c68ffb9791c27919336eb1d1153af6abba9ea90a90",
   "notes": {
-    "pl": "Karta miejsca pokazuje, czym jest lokal dodany przez właściciela, np. księgarnia, sklep odzieżowy czy pensjonat.",
-    "en": "The place card shows what an owner-added place is, e.g. a bookshop, clothes shop or guest house.",
-    "is": "Spjald staðar sýnir hvers konar staður eigandinn skráði, t.d. bókabúð, fataverslun eða gistiheimili.",
-    "de": "Die Ortskarte zeigt, was ein vom Inhaber eingetragener Ort ist, z. B. Buchhandlung, Bekleidungsgeschäft oder Pension.",
-    "fr": "La fiche indique le type de lieu ajouté par le propriétaire, par ex. librairie, magasin de vêtements ou maison d’hôtes.",
-    "es": "La ficha muestra qué es un lugar añadido por su dueño, p. ej. librería, tienda de ropa o casa de huéspedes.",
-    "nb": "Stedskortet viser hva et sted lagt til av eieren er, f.eks. bokhandel, klesbutikk eller gjestehus.",
-    "sv": "Platskortet visar vad ett ställe som ägaren lagt till är, t.ex. bokhandel, klädbutik eller gästhus."
+    "pl": "Po włączeniu rodzaju miejsc mapa zostaje tam, gdzie jest. Gdy w widoku nic nie ma, możesz pokazać najbliższe miejsce od oglądanego obszaru.",
+    "en": "Turning on a kind of place keeps the map where it is. If there are none in view, you can show the nearest one to the area you are looking at.",
+    "is": "Þegar þú kveikir á tegund staða helst kortið kyrrt. Ef ekkert sést geturðu sýnt þann næsta við svæðið sem þú skoðar.",
+    "de": "Beim Einschalten einer Ortsart bleibt die Karte, wo sie ist. Ist nichts zu sehen, kannst du den nächsten Ort zum angezeigten Bereich anzeigen.",
+    "fr": "Activer un type de lieu ne déplace plus la carte. S’il n’y en a aucun dans la vue, tu peux afficher le plus proche de la zone regardée.",
+    "es": "Al activar un tipo de lugar el mapa se queda donde está. Si no hay ninguno a la vista, puedes ver el más cercano a la zona que miras.",
+    "nb": "Når du slår på en type sted, blir kartet stående. Er det ingen i visningen, kan du vise det nærmeste til området du ser på.",
+    "sv": "När du slår på en typ av ställe stannar kartan där den är. Finns inga i vyn kan du visa det närmaste till området du tittar på."
   }
 }
