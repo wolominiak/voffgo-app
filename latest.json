@@ -1,17 +1,17 @@
 {
-  "code": 97,
-  "name": "2.83",
-  "file": "VoffGo-2.83.apk",
+  "code": 98,
+  "name": "2.84",
+  "file": "VoffGo-2.84.apk",
   "size": 1842052,
-  "sha256": "53e505d0f41394e6849421a6b767dcc0d498de85377ba13c525be611109f9f70",
+  "sha256": "37cd4c677f3df6a9fcfe4461deb0bef7e70d5c1802aeb42b210f166bf8b78621",
   "notes": {
-    "pl": "Wyszukiwarka na mapie: lupa przenosi mapę do wpisanej miejscowości albo adresu, np. żeby zobaczyć noclegi z psem przed wyjazdem.",
-    "en": "Map search: the magnifier takes the map to a town or address, e.g. to see dog-friendly stays before a trip.",
-    "is": "Leit á kortinu: stækkunarglerið færir kortið á bæ eða heimilisfang, t.d. til að sjá gistingu með hundi fyrir ferð.",
-    "de": "Kartensuche: Die Lupe bringt die Karte zu einem Ort oder einer Adresse, z. B. für Unterkünfte mit Hund vor der Reise.",
-    "fr": "Recherche sur la carte : la loupe amène la carte à une ville ou une adresse, par ex. pour voir les hébergements avec chien avant un voyage.",
-    "es": "Búsqueda en el mapa: la lupa lleva el mapa a una localidad o dirección, p. ej. para ver alojamientos con perro antes de un viaje.",
-    "nb": "Søk på kartet: forstørrelsesglasset flytter kartet til et sted eller en adresse, f.eks. for å se overnatting med hund før en tur.",
-    "sv": "Sök på kartan: förstoringsglaset flyttar kartan till en ort eller adress, t.ex. för att se boenden med hund före en resa."
+    "pl": "Wyszukiwarka na mapie pokazuje każdą miejscowość raz i z nazwami w lokalnym języku, np. Gdańsk, województwo pomorskie.",
+    "en": "Map search shows each town once, with local names.",
+    "is": "Leitin á kortinu sýnir hvern stað einu sinni, með staðbundnum nöfnum.",
+    "de": "Die Kartensuche zeigt jeden Ort nur einmal, mit lokalen Namen.",
+    "fr": "La recherche sur la carte affiche chaque ville une seule fois, avec les noms locaux.",
+    "es": "La búsqueda en el mapa muestra cada localidad una vez, con nombres locales.",
+    "nb": "Søket på kartet viser hvert sted én gang, med lokale navn.",
+    "sv": "Sökningen på kartan visar varje ort en gång, med lokala namn."
   }
 }
