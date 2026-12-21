@@ -1,17 +1,17 @@
 {
-  "code": 102,
-  "name": "2.88",
-  "file": "VoffGo-2.88.apk",
+  "code": 103,
+  "name": "2.89",
+  "file": "VoffGo-2.89.apk",
   "size": 1866760,
-  "sha256": "f22d0bbd561559b3b41430b961f0533edaccb2ac9377acb0af8cfa57bf1017d4",
+  "sha256": "0644bd9fe1bc9868964f4cbe97f8b062f39188c11a642528864577ccac6c48fd",
   "notes": {
-    "pl": "Trasa pieszo do miejsca prosto na mapie VoffGo, z dystansem i czasem, oraz przełącznik \"Ukryj teraz zamknięte\" i informacja, czy miejsce jest teraz otwarte.",
-    "en": "Walking route to a place right on the VoffGo map, with distance and time, plus \"Hide closed now\" and whether a place is open now.",
-    "is": "Gönguleið að stað beint á VoffGo-kortinu, með vegalengd og tíma, auk \"Fela lokaða núna\" og hvort staðurinn sé opinn núna.",
-    "de": "Fußweg zu einem Ort direkt auf der VoffGo-Karte, mit Strecke und Zeit, dazu \"Jetzt geschlossene ausblenden\" und ob ein Ort gerade geöffnet ist.",
-    "fr": "Itinéraire à pied vers un lieu directement sur la carte VoffGo, avec distance et durée, plus « Masquer les lieux fermés » et l’état ouvert ou fermé.",
-    "es": "Ruta a pie a un lugar en el mapa de VoffGo, con distancia y tiempo, además de \"Ocultar cerrados ahora\" y si el lugar está abierto.",
-    "nb": "Gårute til et sted rett på VoffGo-kartet, med avstand og tid, pluss \"Skjul stengte nå\" og om stedet er åpent nå.",
-    "sv": "Gångväg till ett ställe direkt på VoffGo-kartan, med avstånd och tid, plus \"Dölj stängda nu\" och om stället är öppet nu."
+    "pl": "\"Idź tą trasą\" zawsze zaczyna spacer, a nie ostatnio wybrany rodzaj aktywności, np. bieg.",
+    "en": "\"Walk this route\" always starts a walk, not the last chosen activity such as a run.",
+    "is": "\"Ganga þessa leið\" byrjar alltaf göngu, ekki síðustu valda virkni eins og hlaup.",
+    "de": "\"Diese Route gehen\" startet immer einen Spaziergang, nicht die zuletzt gewählte Aktivität wie Laufen.",
+    "fr": "« Suivre cet itinéraire » lance toujours une balade, pas la dernière activité choisie comme la course.",
+    "es": "\"Ir por esta ruta\" siempre empieza un paseo, no la última actividad elegida como correr.",
+    "nb": "\"Gå denne turen\" starter alltid en tur, ikke sist valgte aktivitet som løping.",
+    "sv": "\"Gå den här rutten\" startar alltid en promenad, inte senast valda aktivitet som löpning."
   }
 }
