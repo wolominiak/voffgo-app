@@ -1,17 +1,17 @@
 {
-  "code": 80,
-  "name": "2.66",
-  "file": "VoffGo-2.66.apk",
+  "code": 81,
+  "name": "2.67",
+  "file": "VoffGo-2.67.apk",
   "size": 1817412,
-  "sha256": "3929268195e0eff00d5d692244ed9651f8c7ee0d4c3994b8d66c4d2d1f78d530",
+  "sha256": "bd6325832648a7c746993857600d19cb1bcb6fca4714f0d6b6954d943b24727d",
   "notes": {
-    "pl": "Mapa bez napisu o szukaniu miejsc. Miejsca dla psów pobierają się z wyprzedzeniem dla całych krajów, więc w kolejnych dniach będą widoczne od razu w każdym mieście.",
-    "en": "The map no longer shows a loading label. Places for dogs are now fetched in advance for whole countries, so over the next days they show up at once in every city.",
-    "is": "Kortið sýnir ekki lengur hleðslutexta. Staðir fyrir hunda eru nú sóttir fyrir heil lönd fyrirfram, svo á næstu dögum birtast þeir strax í öllum bæjum.",
-    "de": "Die Karte zeigt keinen Ladehinweis mehr. Orte für Hunde werden jetzt für ganze Länder vorab geladen und erscheinen in den nächsten Tagen in jeder Stadt sofort.",
-    "fr": "La carte n’affiche plus de message de chargement. Les lieux pour chiens sont désormais chargés à l’avance pour des pays entiers et apparaîtront tout de suite dans chaque ville dans les prochains jours.",
-    "es": "El mapa ya no muestra el aviso de carga. Los lugares para perros se cargan por adelantado para países enteros, así que en los próximos días aparecerán al instante en cada ciudad.",
-    "nb": "Kartet viser ikke lenger lastemelding. Steder for hunder hentes nå på forhånd for hele land, så de neste dagene vises de med en gang i alle byer.",
-    "sv": "Kartan visar inte längre någon laddningstext. Platser för hundar hämtas nu i förväg för hela länder, så de närmaste dagarna syns de direkt i varje stad."
+    "pl": "Mniejsze przyciski miejsc na mapie. Każdy pokazuje lub ukrywa swoje punkty, domyślnie widać tylko wybiegi. Gdy w pobliżu nic nie ma, mapa przechodzi do najbliższego.",
+    "en": "Smaller place buttons on the map. Each one shows or hides its places; by default only dog parks are shown. If none are in view, the map moves to the nearest one.",
+    "is": "Minni hnappar fyrir staði á kortinu. Hver hnappur sýnir eða felur sína staði, sjálfgefið sjást aðeins hundagerði. Ef enginn er í sjónmáli færist kortið að þeim næsta.",
+    "de": "Kleinere Ortsknöpfe auf der Karte. Jeder blendet seine Orte ein oder aus, standardmäßig nur Hundewiesen. Ist keiner zu sehen, springt die Karte zum nächsten.",
+    "fr": "Boutons de lieux plus petits sur la carte. Chacun affiche ou masque ses lieux ; par défaut seuls les parcs à chiens sont visibles. S’il n’y en a aucun à l’écran, la carte va au plus proche.",
+    "es": "Botones de lugares más pequeños en el mapa. Cada uno muestra u oculta sus lugares; por defecto solo se ven los parques para perros. Si no hay ninguno a la vista, el mapa va al más cercano.",
+    "nb": "Mindre stedknapper på kartet. Hver knapp viser eller skjuler sine steder, som standard vises bare hundeparker. Er ingen i synet, flytter kartet seg til den nærmeste.",
+    "sv": "Mindre platsknappar på kartan. Varje knapp visar eller döljer sina platser, som standard syns bara hundrastgårdar. Syns ingen flyttar kartan till den närmaste."
   }
 }
