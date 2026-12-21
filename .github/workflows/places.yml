@@ -1,4 +1,4 @@
-# VoffGo: raz w miesiacu pobiera z lustra OpenStreetMap France mapy calego swiata, wyciaga z nich miejsca dla psow i wgrywa je do Supabase.
+# VoffGo: raz w miesiacu pobiera z lustra OpenStreetMap France mapy calego swiata i z Overture Maps firmy dla psow, usuwa duplikaty i wgrywa miejsca do Supabase.
 # Gdy ktorys kontynent sie nie uda, wystarczy "Re-run failed jobs": wgrywanie rusza dopiero, gdy wszystkie sa gotowe.
 # Wymaga sekretu repozytorium SUPABASE_SECRET (klucz serwera z Supabase > Settings > API Keys). Mozna uruchomic recznie: Actions > Places > Run workflow.
 name: Places
@@ -36,8 +36,19 @@ jobs:
           name: places-${{ matrix.region }}
           path: out/*.jsonl.gz
           retention-days: 3
+  overture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install duckdb && mkdir -p out && python3 places/overture.py out/overture.jsonl.gz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: places-overture
+          path: out/*.jsonl.gz
+          retention-days: 3
   upload:
-    needs: extract
+    needs: [extract, overture]
     if: github.event_name == 'schedule' || inputs.upload
     runs-on: ubuntu-latest
     steps:

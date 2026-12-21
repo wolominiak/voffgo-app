@@ -1,0 +1,33 @@
+# VoffGo: z Overture Maps (otwarte dane firm od Meta, Microsoft, Foursquare i innych) bierze weterynarzy, sklepy zoologiczne,
+# hotele dla psow i wybiegi, ktorych czesto brakuje w OpenStreetMap. Czyta tylko potrzebne kolumny prosto z publicznego S3.
+# Duplikaty z OpenStreetMap usuwa upload.py. Uzycie: python3 overture.py out/overture.jsonl.gz
+import gzip, json, sys, urllib.request
+import duckdb
+
+KIND = {
+    'veterinary_care': 'vet', 'veterinarian': 'vet', 'animal_hospital': 'vet', 'emergency_pet_hospital': 'vet', 'animal_physical_therapy': 'vet', 'holistic_animal_care': 'vet',
+    'animal_and_pet_store': 'shop', 'pet_store': 'shop',
+    'pet_boarding': 'hotel',
+    'dog_park': 'park',
+}
+out = sys.argv[1]
+rel = json.load(urllib.request.urlopen(urllib.request.Request('https://labs.overturemaps.org/data/releases.json', headers={'User-Agent': 'VoffGo-places/1.0 (contact@voffgo.com)'}), timeout=60))['latest']
+print('Overture', rel, flush=True)
+con = duckdb.connect()
+con.execute("INSTALL httpfs; LOAD httpfs; SET s3_region='us-west-2'; SET threads=4; SET http_retries=8;")
+cats = ', '.join("'%s'" % k for k in KIND)
+rows = con.execute(f"""
+  select id, names.primary, bbox.xmin::double, bbox.ymin::double, taxonomy.primary, confidence::double, websites[1], phones[1]
+  from read_parquet('s3://overturemaps-us-west-2/release/{rel}/theme=places/type=place/*', hive_partitioning = 1)
+  where taxonomy.primary in ({cats}) and confidence >= 0.6 and coalesce(operating_status, 'open') = 'open'
+""").fetchall()
+n = 0
+with gzip.open(out, 'wt', encoding='utf-8') as f:
+    for gid, name, lng, lat, cat, conf, web, tel in rows:
+        if lat is None or lng is None or not (-85 <= lat <= 85) or not gid: continue
+        info = {'src': 'ov'}
+        if web and str(web).startswith(('http://', 'https://')): info['web'] = str(web)[:200]
+        if tel: info['tel'] = str(tel)[:40]
+        f.write(json.dumps({'id': 'o' + str(gid).replace('-', '').lower()[:40], 'kind': KIND[cat], 'lat': round(lat, 6), 'lng': round(lng, 6),
+                            'name': (name or None) and str(name)[:80], 'info': info, 'conf': round(conf or 0, 3)}, ensure_ascii=False, separators=(',', ':')) + '\n'); n += 1
+print('overture:', n, 'miejsc', flush=True)
