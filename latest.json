@@ -1,17 +1,17 @@
 {
-  "code": 106,
-  "name": "2.92",
-  "file": "VoffGo-2.92.apk",
+  "code": 107,
+  "name": "2.93",
+  "file": "VoffGo-2.93.apk",
   "size": 1866760,
-  "sha256": "5b50dc4920a71e5f72307ddea7246dc9671cfe318f4caaa7e3efa44281d16fd2",
+  "sha256": "4ebdb802db1c262c3395ccfa2e2ba3b412028fc6ba4569b7d10c6b3d38d38bf6",
   "notes": {
-    "pl": "Kategoria \"Sklepy\" nazywa się teraz \"Sklepy zoologiczne\". Zwykłe sklepy, do których można wejść z psem, są w \"Lokale z psem\".",
-    "en": "Clearer names on the map: pet shops are separate from places where you can go in with your dog.",
-    "is": "Skýrari heiti á kortinu: gæludýrabúðir eru aðskildar frá stöðum þar sem hundar mega koma inn.",
-    "de": "Klarere Namen auf der Karte: Tierhandlungen sind getrennt von Orten, die Hunde hereinlassen.",
-    "fr": "Noms plus clairs sur la carte : les animaleries sont séparées des lieux qui acceptent les chiens.",
-    "es": "La categoría \"Tiendas\" se llama ahora \"Tiendas de animales\". Las tiendas normales que admiten perros están en \"Locales con perro\".",
-    "nb": "Tydeligere navn på kartet: dyrebutikker er skilt fra steder som slipper inn hunder.",
-    "sv": "Tydligare namn på kartan: djuraffärer skiljs från ställen som släpper in hundar."
+    "pl": "Naprawiony wygląd karty miejsca znalezionego w wyszukiwarce.",
+    "en": "Fixed the layout of the card for a place found in search.",
+    "is": "Lagað útlit spjalds fyrir stað sem fannst í leit.",
+    "de": "Darstellung der Karte für einen gesuchten Ort repariert.",
+    "fr": "Correction de l’affichage de la fiche d’un lieu trouvé par la recherche.",
+    "es": "Arreglado el aspecto de la ficha de un lugar encontrado en la búsqueda.",
+    "nb": "Rettet utseendet på kortet for et sted funnet i søket.",
+    "sv": "Åtgärdat utseendet på kortet för en plats hittad i sökningen."
   }
 }
