@@ -11,7 +11,9 @@ KIND = {
     'dog_park': 'park',
 }
 out = sys.argv[1]
-rel = json.load(urllib.request.urlopen(urllib.request.Request('https://labs.overturemaps.org/data/releases.json', headers={'User-Agent': 'VoffGo-places/1.0 (contact@voffgo.com)'}), timeout=60))['latest']
+# The STAC catalogue names the current release (docs.overturemaps.org/getting-data/cloud-sources).
+cat = json.load(urllib.request.urlopen(urllib.request.Request('https://stac.overturemaps.org/catalog.json', headers={'User-Agent': 'VoffGo-places/1.0 (contact@voffgo.com)'}), timeout=60))
+rel = cat.get('latest') or sorted(l['href'].strip('./').split('/')[0] for l in cat.get('links', []) if l.get('rel') == 'child')[-1]
 print('Overture', rel, flush=True)
 con = duckdb.connect()
 con.execute("INSTALL httpfs; LOAD httpfs; SET s3_region='us-west-2'; SET threads=4; SET http_retries=8;")
