@@ -1,4 +1,4 @@
-# VoffGo: raz w miesiacu pobiera z Geofabrik mapy OpenStreetMap calego swiata, wyciaga z nich miejsca dla psow i wgrywa je do Supabase.
+# VoffGo: raz w miesiacu pobiera z lustra OpenStreetMap France mapy calego swiata, wyciaga z nich miejsca dla psow i wgrywa je do Supabase.
 # Gdy ktorys kontynent sie nie uda, wystarczy "Re-run failed jobs": wgrywanie rusza dopiero, gdy wszystkie sa gotowe.
 # Wymaga sekretu repozytorium SUPABASE_SECRET (klucz serwera z Supabase > Settings > API Keys). Mozna uruchomic recznie: Actions > Places > Run workflow.
 name: Places
@@ -14,31 +14,22 @@ on:
 permissions:
   contents: read
 jobs:
-  plan:
-    runs-on: ubuntu-latest
-    outputs:
-      regions: ${{ steps.p.outputs.regions }}
-    steps:
-      - id: p
-        run: |
-          curl -sSfL -A 'VoffGo-places/1.0 (contact@voffgo.com)' --retry 8 --retry-all-errors --retry-delay 30 https://download.geofabrik.de/index-v1-nogeom.json -o index.json
-          echo "regions=$(python3 -c "import json; print(json.dumps([x['properties']['id'] for x in json.load(open('index.json'))['features'] if not x['properties'].get('parent')]))")" >> "$GITHUB_OUTPUT"
   extract:
-    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 3
       matrix:
-        region: ${{ fromJson(needs.plan.outputs.regions) }}
+        region: [europe, asia, north-america, africa, south-america, russia, oceania, central-america]
     steps:
       - uses: actions/checkout@v4
       - name: Miejsce na dysku i osmium
         run: |
+          sudo chmod 777 /mnt || true
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
           sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
-          df -h . | tail -1
+          df -h . /mnt | tail -2
       - run: bash places/regions.sh ${{ matrix.region }}
       - uses: actions/upload-artifact@v4
         with:
