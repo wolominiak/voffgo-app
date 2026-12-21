@@ -1,17 +1,17 @@
 {
-  "code": 86,
-  "name": "2.72",
-  "file": "VoffGo-2.72.apk",
+  "code": 87,
+  "name": "2.73",
+  "file": "VoffGo-2.73.apk",
   "size": 1833860,
-  "sha256": "609202df38a7375a1643b5d5bab3a23dce1b0fc93430f7caffeb56e3f4f105aa",
+  "sha256": "dda8749e7229596ad30cbe44ca322599afc7a3d653a1b301e4232e6ecbbd7639",
   "notes": {
-    "pl": "Na mapie miejsc doszedł przycisk Plaże: zielone, gdzie można wejść z psem, czerwone, gdzie jest zakaz. Brakujące plaże możesz dodać sam, przytrzymując palec na mapie.",
-    "en": "The places map has a new Beaches button: green where dogs are allowed, red where they are not. You can add missing beaches yourself by holding a finger on the map.",
-    "is": "Á staðakortinu er nýr hnappur, Strendur: grænar þar sem hundar mega vera, rauðar þar sem þeir eru bannaðir. Þú getur bætt við ströndum sem vantar með því að halda fingri á kortinu.",
-    "de": "Auf der Ortskarte gibt es den neuen Knopf Strände: grün, wo Hunde erlaubt sind, rot, wo sie verboten sind. Fehlende Strände kannst du selbst hinzufügen, indem du den Finger auf der Karte hältst.",
-    "fr": "La carte des lieux a un nouveau bouton Plages : en vert là où les chiens sont acceptés, en rouge là où ils sont interdits. Ajoute toi-même les plages manquantes en gardant le doigt sur la carte.",
-    "es": "El mapa de lugares tiene un nuevo botón Playas: verdes donde se admiten perros y rojas donde están prohibidos. Puedes añadir las que falten manteniendo el dedo sobre el mapa.",
-    "nb": "Stedskartet har en ny knapp, Strender: grønne der hunder er tillatt, røde der de er forbudt. Du kan legge til strender som mangler ved å holde fingeren på kartet.",
-    "sv": "Platskartan har en ny knapp, Stränder: gröna där hundar är tillåtna, röda där de är förbjudna. Du kan lägga till stränder som saknas genom att hålla fingret på kartan."
+    "pl": "Przycisk Z psem to teraz Lokale z psem: kawiarnie, restauracje, sklepy i hotele, do których można wejść z psem. Parki i polany, gdzie pies może biegać bez smyczy, są w Wybiegach.",
+    "en": "The Dogs welcome button is now Dog-friendly places: cafes, restaurants, shops and hotels you can enter with a dog. Parks and meadows where dogs may run off the lead are under Dog parks.",
+    "is": "Hnappurinn Hundar velkomnir heitir nú Hundavænir staðir: kaffihús, veitingastaðir, verslanir og hótel þar sem má koma með hund. Garðar og tún þar sem hundar mega hlaupa lausir eru undir Hundasvæði.",
+    "de": "Der Knopf Hunde erlaubt heißt jetzt Hundefreundliche Lokale: Cafés, Restaurants, Geschäfte und Hotels, in die du mit Hund darfst. Parks und Wiesen, auf denen Hunde frei laufen dürfen, sind unter Hundewiesen.",
+    "fr": "Le bouton Chiens acceptés devient Lieux qui acceptent les chiens : cafés, restaurants, boutiques et hôtels où entrer avec un chien. Les parcs et prés où les chiens peuvent courir sans laisse sont dans Parcs canins.",
+    "es": "El botón Admiten perros es ahora Locales que admiten perros: cafés, restaurantes, tiendas y hoteles donde entrar con perro. Los parques y praderas donde pueden correr sin correa están en Parques caninos.",
+    "nb": "Knappen Hunder velkommen heter nå Hundevennlige steder: kafeer, restauranter, butikker og hoteller du kan gå inn i med hund. Parker og enger der hunder kan løpe løse, ligger under Hundeparker.",
+    "sv": "Knappen Hundar välkomna heter nu Hundvänliga ställen: kaféer, restauranger, butiker och hotell där du får gå in med hund. Parker och ängar där hundar får springa lösa finns under Hundrastgårdar."
   }
 }
