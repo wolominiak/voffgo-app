@@ -1,17 +1,17 @@
 {
-  "code": 79,
-  "name": "2.65",
-  "file": "VoffGo-2.65.apk",
+  "code": 80,
+  "name": "2.66",
+  "file": "VoffGo-2.66.apk",
   "size": 1817412,
-  "sha256": "4c7f56ec319209de1ccba5642a00b1f6dbaafdc1bb6a5314d6dd0cf74fdb9a55",
+  "sha256": "3929268195e0eff00d5d692244ed9651f8c7ee0d4c3994b8d66c4d2d1f78d530",
   "notes": {
-    "pl": "Poprawka mapy: w nowej okolicy miejsca pobierają się w tle i pojawiają same, gdy będą gotowe (pierwszy raz w dużym mieście do minuty). Widać przy tym napis Szukamy miejsc w okolicy.",
-    "en": "Map fix: in a new area places are fetched in the background and appear by themselves when ready (the first time in a big city up to a minute). A Looking for places nearby label shows meanwhile.",
-    "is": "Lagfæring á korti: á nýju svæði eru staðir sóttir í bakgrunni og birtast sjálfir þegar þeir eru tilbúnir (í fyrsta sinn í stórborg allt að mínútu).",
-    "de": "Kartenkorrektur: In einer neuen Gegend werden Orte im Hintergrund geladen und erscheinen von selbst (beim ersten Mal in einer Großstadt bis zu einer Minute).",
-    "fr": "Correctif de la carte : dans un nouveau secteur, les lieux se chargent en arrière-plan et apparaissent d’eux-mêmes (la première fois dans une grande ville, jusqu’à une minute).",
-    "es": "Corrección del mapa: en una zona nueva los lugares se cargan en segundo plano y aparecen solos (la primera vez en una gran ciudad, hasta un minuto).",
-    "nb": "Kartretting: i et nytt område hentes stedene i bakgrunnen og dukker opp av seg selv (første gang i en storby opptil ett minutt).",
-    "sv": "Karträttning: i ett nytt område hämtas platserna i bakgrunden och dyker upp av sig själva (första gången i en storstad upp till en minut)."
+    "pl": "Mapa bez napisu o szukaniu miejsc. Miejsca dla psów pobierają się z wyprzedzeniem dla całych krajów, więc w kolejnych dniach będą widoczne od razu w każdym mieście.",
+    "en": "The map no longer shows a loading label. Places for dogs are now fetched in advance for whole countries, so over the next days they show up at once in every city.",
+    "is": "Kortið sýnir ekki lengur hleðslutexta. Staðir fyrir hunda eru nú sóttir fyrir heil lönd fyrirfram, svo á næstu dögum birtast þeir strax í öllum bæjum.",
+    "de": "Die Karte zeigt keinen Ladehinweis mehr. Orte für Hunde werden jetzt für ganze Länder vorab geladen und erscheinen in den nächsten Tagen in jeder Stadt sofort.",
+    "fr": "La carte n’affiche plus de message de chargement. Les lieux pour chiens sont désormais chargés à l’avance pour des pays entiers et apparaîtront tout de suite dans chaque ville dans les prochains jours.",
+    "es": "El mapa ya no muestra el aviso de carga. Los lugares para perros se cargan por adelantado para países enteros, así que en los próximos días aparecerán al instante en cada ciudad.",
+    "nb": "Kartet viser ikke lenger lastemelding. Steder for hunder hentes nå på forhånd for hele land, så de neste dagene vises de med en gang i alle byer.",
+    "sv": "Kartan visar inte längre någon laddningstext. Platser för hundar hämtas nu i förväg för hela länder, så de närmaste dagarna syns de direkt i varje stad."
   }
 }
