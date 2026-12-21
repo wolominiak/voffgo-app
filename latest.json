@@ -1,17 +1,17 @@
 {
-  "code": 111,
-  "name": "2.97",
-  "file": "VoffGo-2.97.apk",
+  "code": 112,
+  "name": "2.98",
+  "file": "VoffGo-2.98.apk",
   "size": 1866760,
-  "sha256": "db701391f6f65c2fbfd7e78d9f534fe33d15ed54ebc5231f2091150e0a887943",
+  "sha256": "8ef3c82418bb16ff2028783e2615427606a9a301e015be57dea96d7fe45b3aed",
   "notes": {
-    "pl": "Udostępnij ma teraz trzy opcje od razu: obrazek z trasą, film z przelotem i plik GPX.",
-    "en": "Share now offers three choices right away: route image, fly-over film and GPX file.",
-    "is": "Deila býður nú strax upp á þrennt: mynd af leið, myndband af flugi og GPX-skrá.",
-    "de": "Teilen bietet jetzt direkt drei Optionen: Routenbild, Film mit Überflug und GPX-Datei.",
-    "fr": "Partager propose maintenant trois choix : image du parcours, film du survol et fichier GPX.",
-    "es": "Compartir ofrece ahora tres opciones: imagen de la ruta, vídeo del vuelo y archivo GPX.",
-    "nb": "Del gir nå tre valg med en gang: bilde av ruten, film med flytur og GPX-fil.",
-    "sv": "Dela erbjuder nu tre val direkt: bild av rutten, film med flygtur och GPX-fil."
+    "pl": "W prognozie pogody przy każdej godzinie jest wyraźnie podpisana temperatura odczuwalna.",
+    "en": "The hourly forecast now clearly labels the feels-like temperature.",
+    "is": "Í klukkutímaspánni er hitinn sem finnst nú skýrt merktur.",
+    "de": "Die Stundenvorhersage beschriftet die gefühlte Temperatur jetzt deutlich.",
+    "fr": "Les prévisions horaires indiquent clairement la température ressentie.",
+    "es": "La previsión por horas indica ahora claramente la sensación térmica.",
+    "nb": "Timevarselet merker nå tydelig følt temperatur.",
+    "sv": "Timprognosen visar nu tydligt den upplevda temperaturen."
   }
 }
