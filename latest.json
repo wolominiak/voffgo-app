@@ -1,17 +1,17 @@
 {
-  "code": 81,
-  "name": "2.67",
-  "file": "VoffGo-2.67.apk",
+  "code": 82,
+  "name": "2.68",
+  "file": "VoffGo-2.68.apk",
   "size": 1817412,
-  "sha256": "bd6325832648a7c746993857600d19cb1bcb6fca4714f0d6b6954d943b24727d",
+  "sha256": "77401436d287d1fb0c4ce20014131451e37232864836df836bc16b5474682c84",
   "notes": {
-    "pl": "Mniejsze przyciski miejsc na mapie. Każdy pokazuje lub ukrywa swoje punkty, domyślnie widać tylko wybiegi. Gdy w pobliżu nic nie ma, mapa przechodzi do najbliższego.",
-    "en": "Smaller place buttons on the map. Each one shows or hides its places; by default only dog parks are shown. If none are in view, the map moves to the nearest one.",
-    "is": "Minni hnappar fyrir staði á kortinu. Hver hnappur sýnir eða felur sína staði, sjálfgefið sjást aðeins hundagerði. Ef enginn er í sjónmáli færist kortið að þeim næsta.",
-    "de": "Kleinere Ortsknöpfe auf der Karte. Jeder blendet seine Orte ein oder aus, standardmäßig nur Hundewiesen. Ist keiner zu sehen, springt die Karte zum nächsten.",
-    "fr": "Boutons de lieux plus petits sur la carte. Chacun affiche ou masque ses lieux ; par défaut seuls les parcs à chiens sont visibles. S’il n’y en a aucun à l’écran, la carte va au plus proche.",
-    "es": "Botones de lugares más pequeños en el mapa. Cada uno muestra u oculta sus lugares; por defecto solo se ven los parques para perros. Si no hay ninguno a la vista, el mapa va al más cercano.",
-    "nb": "Mindre stedknapper på kartet. Hver knapp viser eller skjuler sine steder, som standard vises bare hundeparker. Er ingen i synet, flytter kartet seg til den nærmeste.",
-    "sv": "Mindre platsknappar på kartan. Varje knapp visar eller döljer sina platser, som standard syns bara hundrastgårdar. Syns ingen flyttar kartan till den närmaste."
+    "pl": "Pasek przycisków miejsc na mapie zanika przy krawędzi, a przy pierwszym otwarciu mapy sam lekko się przesuwa, żeby było widać, że jest więcej.",
+    "en": "The row of place buttons on the map fades at the edge, and the first time you open the map it slides a little to show there is more.",
+    "is": "Hnapparöðin fyrir staði á kortinu dofnar við brúnina og þegar kortið er opnað í fyrsta sinn rennur hún aðeins til að sýna að það er meira.",
+    "de": "Die Leiste mit den Ortsknöpfen blendet am Rand aus und rutscht beim ersten Öffnen der Karte kurz zur Seite, damit man sieht, dass es mehr gibt.",
+    "fr": "La rangée de boutons de lieux s’estompe sur le bord et, à la première ouverture de la carte, glisse un peu pour montrer qu’il y en a d’autres.",
+    "es": "La fila de botones de lugares se difumina en el borde y, la primera vez que abres el mapa, se desliza un poco para mostrar que hay más.",
+    "nb": "Raden med stedknapper på kartet tones ut mot kanten, og første gang du åpner kartet glir den litt for å vise at det er flere.",
+    "sv": "Raden med platsknappar på kartan tonas ut mot kanten, och första gången du öppnar kartan glider den lite för att visa att det finns fler."
   }
 }
