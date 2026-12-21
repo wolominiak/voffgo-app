@@ -1,17 +1,17 @@
 {
-  "code": 69,
-  "name": "2.55",
-  "file": "VoffGo-2.55.apk",
-  "size": 1767999,
-  "sha256": "90156ef633fd67009b14ea2748673bf7ef0fc7f10c1f84403bffedceecc22637",
+  "code": 70,
+  "name": "2.56",
+  "file": "VoffGo-2.56.apk",
+  "size": 1772161,
+  "sha256": "8f241167c13fa3514f840907fa324932a6b9562b69a84f5efc5be49ef008169c",
   "notes": {
-    "pl": "Nowość: widżet na ekran główny. Dziś, cel i przycisk startu, a w szerokim też ostatnie 7 dni i wyzwanie. Przytrzymaj palec na ekranie głównym i wybierz Widżety, VoffGo.",
-    "en": "New: a home screen widget. Today, your goal and a start button, and in the wide one the last 7 days and your challenge. Touch and hold your home screen, then choose Widgets, VoffGo.",
-    "is": "Nýtt: græja á heimaskjá. Dagurinn, markmiðið og byrjunarhnappur, og í breiðu útgáfunni síðustu 7 dagar og áskorun. Haltu fingri á heimaskjánum og veldu Græjur, VoffGo.",
-    "de": "Neu: ein Widget für den Startbildschirm. Heute, dein Ziel und ein Startknopf, im breiten auch die letzten 7 Tage und deine Challenge. Halte den Startbildschirm gedrückt und wähle Widgets, VoffGo.",
-    "fr": "Nouveau : un widget pour l’écran d’accueil. Le jour, ton objectif et un bouton pour démarrer, et dans le grand les 7 derniers jours et ton défi. Appuie longuement sur l’écran d’accueil, puis Widgets, VoffGo.",
-    "es": "Novedad: un widget para la pantalla de inicio. Hoy, tu meta y un botón para empezar, y en el ancho los últimos 7 días y tu reto. Mantén pulsada la pantalla de inicio y elige Widgets, VoffGo.",
-    "nb": "Nytt: en modul for startskjermen. I dag, målet og en startknapp, og i den brede også de siste 7 dagene og utfordringen. Hold fingeren på startskjermen og velg Moduler, VoffGo.",
-    "sv": "Nytt: en widget för startskärmen. I dag, ditt mål och en startknapp, och i den breda även de senaste 7 dagarna och din utmaning. Håll fingret på startskärmen och välj Widgetar, VoffGo."
+    "pl": "Nowość: ostrzeżenia pogodowe dla psa przed startem, np. upał i gorący asfalt albo silny mróz. Aplikacja zgłasza też swoje błędy, żebyśmy mogli je szybciej naprawiać.",
+    "en": "New: weather warnings for your dog before you start, such as heat and hot asphalt or hard frost. The app also reports its own errors so we can fix them faster.",
+    "is": "Nýtt: veðurviðvaranir fyrir hundinn áður en þú leggur af stað, til dæmis hiti og heitt malbik eða mikið frost. Appið tilkynnir líka eigin villur svo við getum lagað þær hraðar.",
+    "de": "Neu: Wetterwarnungen für deinen Hund vor dem Start, etwa Hitze und heißer Asphalt oder starker Frost. Die App meldet außerdem eigene Fehler, damit wir sie schneller beheben.",
+    "fr": "Nouveau : des alertes météo pour ton chien avant de partir, comme la chaleur et l’asphalte brûlant ou le grand froid. L’appli signale aussi ses erreurs pour qu’on les corrige plus vite.",
+    "es": "Novedad: avisos del tiempo para tu perro antes de salir, como calor y asfalto caliente o helada fuerte. La app también informa de sus errores para que los arreglemos antes.",
+    "nb": "Nytt: værvarsler for hunden før du starter, som varme og het asfalt eller sterk kulde. Appen rapporterer også egne feil slik at vi kan rette dem raskere.",
+    "sv": "Nytt: vädervarningar för hunden innan du startar, till exempel värme och het asfalt eller sträng kyla. Appen rapporterar också sina egna fel så att vi kan rätta dem snabbare."
   }
 }
