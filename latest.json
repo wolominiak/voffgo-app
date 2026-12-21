@@ -1,17 +1,17 @@
 {
-  "code": 88,
-  "name": "2.74",
-  "file": "VoffGo-2.74.apk",
+  "code": 89,
+  "name": "2.75",
+  "file": "VoffGo-2.75.apk",
   "size": 1837956,
-  "sha256": "f668e87af26df04d13a4e17d8dbaa9188a939574dc280e338ecc2867f56fe694",
+  "sha256": "d4bcc1ea96314ecc17b92daa23d3b6389dfa9e6beda0774f3294e1cd331d91cc",
   "notes": {
-    "pl": "Na mapie miejsc doszły Usługi (psi fryzjerzy, szkoły dla psów, wyprowadzanie i opieka) i Schroniska. Weterynarze całodobowi mają znaczek 24, a w filtrze możesz zostawić tylko ich. Przy zaginionym psie widać najbliższe schroniska z telefonem.",
-    "en": "The places map now has Services (groomers, dog trainers, walkers and sitters) and Shelters. 24-hour vets carry a 24 badge, and the filter can show only them. A lost dog alert lists the nearest shelters with a call button.",
-    "is": "Á staðakortinu eru nú Þjónusta (hundasnyrtar, hundaskólar, göngur og pössun) og Athvörf. Sólarhringsdýralæknar eru merktir 24 og sían getur sýnt aðeins þá. Við týndan hund sjást næstu athvörf með símanúmeri.",
-    "de": "Auf der Ortskarte gibt es jetzt Dienste (Hundefriseure, Hundeschulen, Gassi-Service und Tiersitter) und Tierheime. Tierärzte mit 24-Stunden-Dienst tragen ein 24-Zeichen, der Filter kann nur sie zeigen. Beim vermissten Hund siehst du die nächsten Tierheime mit Anruf-Knopf.",
-    "fr": "La carte des lieux a maintenant Services (toiletteurs, éducateurs, promeneurs et gardes) et Refuges. Les vétérinaires 24 h/24 portent un badge 24 et le filtre peut n’afficher qu’eux. L’alerte chien perdu montre les refuges les plus proches avec un bouton d’appel.",
-    "es": "El mapa de lugares tiene ahora Servicios (peluquerías caninas, adiestradores, paseadores y cuidadores) y Refugios. Los veterinarios 24 horas llevan la marca 24 y el filtro puede mostrar solo a ellos. La alerta de perro perdido muestra los refugios más cercanos con botón de llamada.",
-    "nb": "Stedskartet har nå Tjenester (hundefrisører, hundeskoler, hundeluftere og dyrepassere) og Dyrehjem. Døgnåpne veterinærer er merket med 24, og filteret kan vise bare dem. Ved savnet hund ser du de nærmeste dyrehjemmene med ringeknapp.",
-    "sv": "Platskartan har nu Tjänster (hundfrisörer, hundskolor, hundrastare och djurvakter) och Hemmar för djur. Veterinärer som har öppet dygnet runt har märket 24, och filtret kan visa bara dem. Vid försvunnen hund visas närmaste djurhem med ringknapp."
+    "pl": "Mapa jest czystsza: zamiast paska przycisków jest jeden przycisk miejsc po prawej. Otwiera okno, w którym wybierasz, co pokazać, a liczba na przycisku mówi, ile rodzajów jest włączonych.",
+    "en": "The map is cleaner: instead of the row of buttons there is one places button on the right. It opens a panel where you pick what to show, and the number on it tells how many kinds are on.",
+    "is": "Kortið er hreinna: í stað hnapparaðarinnar er einn staðahnappur til hægri. Hann opnar glugga þar sem þú velur hvað á að sýna og talan á honum segir hve margar tegundir eru virkar.",
+    "de": "Die Karte ist aufgeräumter: Statt der Knopfleiste gibt es rechts einen Orte-Knopf. Er öffnet ein Fenster, in dem du wählst, was angezeigt wird, und die Zahl darauf zeigt, wie viele Arten an sind.",
+    "fr": "La carte est plus claire : au lieu de la rangée de boutons, un seul bouton Lieux à droite. Il ouvre un panneau pour choisir ce qui s’affiche, et le chiffre indique combien de types sont activés.",
+    "es": "El mapa está más limpio: en lugar de la fila de botones hay un solo botón de lugares a la derecha. Abre un panel donde eliges qué mostrar, y el número indica cuántos tipos están activados.",
+    "nb": "Kartet er ryddigere: i stedet for knapperaden er det én stedsknapp til høyre. Den åpner et vindu der du velger hva som vises, og tallet viser hvor mange typer som er på.",
+    "sv": "Kartan är renare: i stället för knappraden finns en platsknapp till höger. Den öppnar ett fönster där du väljer vad som visas, och siffran visar hur många typer som är på."
   }
 }
