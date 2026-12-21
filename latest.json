@@ -1,17 +1,17 @@
 {
-  "code": 100,
-  "name": "2.86",
-  "file": "VoffGo-2.86.apk",
-  "size": 1858504,
-  "sha256": "fdada2843132c8c231ac584011a9ff9e393ca4bf12a5993b37d80f1fa78c6d4b",
+  "code": 101,
+  "name": "2.87",
+  "file": "VoffGo-2.87.apk",
+  "size": 1862664,
+  "sha256": "bb1f9b73fe7f3d6fb550961ab04985abd1b7081940611856b54944bce5d6c018",
   "notes": {
-    "pl": "Naprawiony przycisk Tutaj przy wskazywaniu miejsca na mapie (zgłaszanie zagrożenia, widziany zaginiony pies).",
-    "en": "Fixed the Here button when pointing to a place on the map (reporting a danger, seeing a lost dog).",
-    "is": "Lagaður hnappurinn Hér þegar bent er á stað á kortinu (tilkynna hættu, sá týndan hund).",
-    "de": "Schaltfläche Hier beim Zeigen auf einen Ort auf der Karte repariert (Gefahr melden, vermissten Hund gesehen).",
-    "fr": "Correction du bouton Ici pour indiquer un lieu sur la carte (signaler un danger, chien perdu aperçu).",
-    "es": "Arreglado el botón Aquí al marcar un lugar en el mapa (avisar de un peligro, perro perdido visto).",
-    "nb": "Rettet Her-knappen når du peker på et sted på kartet (melde fare, sett savnet hund).",
-    "sv": "Åtgärdat knappen Här när du pekar ut en plats på kartan (rapportera fara, sett försvunnen hund)."
+    "pl": "Karmienie: odhaczanie posiłków widoczne dla domowników i przypomnienie, gdy pies nie dostał jeść. Dokumenty psa: chip, paszport i ubezpieczenie, a numer chipa trafia na plakat o zaginięciu.",
+    "en": "Feeding: tick off meals, visible to your household, with a reminder when the dog has not been fed. Dog papers: chip, passport and insurance; the chip number goes on the lost dog poster.",
+    "is": "Matargjöf: merktu við máltíðir, sýnilegt heimilisfólki, með áminningu ef hundurinn hefur ekki fengið að borða. Skjöl hundsins: örmerki, vegabréf og trygging; örmerkið fer á veggspjaldið.",
+    "de": "Füttern: Mahlzeiten abhaken, sichtbar für den Haushalt, mit Erinnerung, wenn der Hund nichts bekommen hat. Dokumente: Chip, Pass und Versicherung; die Chipnummer kommt aufs Vermisstenplakat.",
+    "fr": "Repas : coche les repas, visibles par le foyer, avec un rappel si le chien n’a pas mangé. Papiers : puce, passeport et assurance ; le numéro de puce figure sur l’affiche de perte.",
+    "es": "Comida: marca las comidas, visibles para tu casa, con recordatorio si el perro no ha comido. Documentos: microchip, pasaporte y seguro; el microchip aparece en el cartel de pérdida.",
+    "nb": "Mating: kryss av måltider, synlig for husstanden, med påminnelse når hunden ikke har fått mat. Papirer: chip, pass og forsikring; chipnummeret kommer på savnetplakaten.",
+    "sv": "Matning: bocka av mål, synligt för hushållet, med påminnelse när hunden inte fått mat. Papper: chip, pass och försäkring; chipnumret hamnar på affischen om hunden försvinner."
   }
 }
