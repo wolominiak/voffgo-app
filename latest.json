@@ -1,17 +1,17 @@
 {
-  "code": 71,
-  "name": "2.57",
-  "file": "VoffGo-2.57.apk",
-  "size": 1776257,
-  "sha256": "d78cf2233d4ec57f87bd9f3d1ec36bd8a604cfac711b20f8c14f6fffead5e566",
+  "code": 72,
+  "name": "2.58",
+  "file": "VoffGo-2.58.apk",
+  "size": 1784514,
+  "sha256": "9ea111b1b428991795291c8ad8f05e47c9a8b9f08909d212c20800b37fa26b50",
   "notes": {
-    "pl": "Nowość: na końcu Ustawień możesz zgłosić błąd albo podzielić się pomysłem. Wiadomość trafia prosto do twórcy VoffGo.",
-    "en": "New: at the end of Settings you can report a problem or share an idea. Your message goes straight to the maker of VoffGo.",
-    "is": "Nýtt: neðst í Stillingum geturðu tilkynnt villu eða deilt hugmynd. Skilaboðin fara beint til þess sem gerir VoffGo.",
-    "de": "Neu: Am Ende der Einstellungen kannst du einen Fehler melden oder eine Idee teilen. Die Nachricht geht direkt an den Entwickler von VoffGo.",
-    "fr": "Nouveau : en bas des Réglages, tu peux signaler un bug ou partager une idée. Ton message arrive directement chez le créateur de VoffGo.",
-    "es": "Novedad: al final de Ajustes puedes informar de un error o compartir una idea. El mensaje llega directamente al creador de VoffGo.",
-    "nb": "Nytt: nederst i Innstillinger kan du melde en feil eller dele en idé. Meldingen går rett til den som lager VoffGo.",
-    "sv": "Nytt: längst ner i Inställningar kan du rapportera ett fel eller dela en idé. Meddelandet går direkt till den som gör VoffGo."
+    "pl": "Nowość w Plus: ulubione trasy. Zapisz trasę z aktywności, pokaż ją na mapie podczas spaceru i porównuj czasy na tej samej pętli. Gwiazdka na liście aktywności otwiera wszystkie trasy.",
+    "en": "New in Plus: favourite routes. Save a route from an activity, show it on the map as you go and compare your times on the same loop. The star on the activity list opens all your routes.",
+    "is": "Nýtt í Plus: uppáhaldsleiðir. Vistaðu leið úr ferð, sýndu hana á kortinu á ferðinni og berðu saman tímana á sama hring. Stjarnan á ferðalistanum opnar allar leiðirnar.",
+    "de": "Neu in Plus: Lieblingsrouten. Speichere eine Route aus einer Aktivität, zeig sie unterwegs auf der Karte und vergleiche deine Zeiten auf derselben Runde. Der Stern in der Aktivitätenliste öffnet alle Routen.",
+    "fr": "Nouveau dans Plus : les parcours favoris. Enregistre un parcours depuis une activité, affiche-le sur la carte en route et compare tes temps sur la même boucle. L’étoile de la liste des activités ouvre tous tes parcours.",
+    "es": "Novedad en Plus: rutas favoritas. Guarda una ruta desde una actividad, muéstrala en el mapa mientras vas y compara tus tiempos en la misma vuelta. La estrella de la lista de actividades abre todas tus rutas.",
+    "nb": "Nytt i Plus: favorittruter. Lagre en rute fra en aktivitet, vis den på kartet underveis og sammenlign tidene på samme runde. Stjernen i aktivitetslisten åpner alle rutene.",
+    "sv": "Nytt i Plus: favoritrutter. Spara en rutt från en aktivitet, visa den på kartan under turen och jämför dina tider på samma slinga. Stjärnan i aktivitetslistan öppnar alla rutter."
   }
 }
