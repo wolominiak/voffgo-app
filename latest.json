@@ -1,17 +1,17 @@
 {
-  "code": 82,
-  "name": "2.68",
-  "file": "VoffGo-2.68.apk",
-  "size": 1817412,
-  "sha256": "77401436d287d1fb0c4ce20014131451e37232864836df836bc16b5474682c84",
+  "code": 83,
+  "name": "2.69",
+  "file": "VoffGo-2.69.apk",
+  "size": 1829764,
+  "sha256": "0f8989b1ad72470307754e207e13f04c0171b9d5b5edbc8e66c47ba557a45eea",
   "notes": {
-    "pl": "Pasek przycisków miejsc na mapie zanika przy krawędzi, a przy pierwszym otwarciu mapy sam lekko się przesuwa, żeby było widać, że jest więcej.",
-    "en": "The row of place buttons on the map fades at the edge, and the first time you open the map it slides a little to show there is more.",
-    "is": "Hnapparöðin fyrir staði á kortinu dofnar við brúnina og þegar kortið er opnað í fyrsta sinn rennur hún aðeins til að sýna að það er meira.",
-    "de": "Die Leiste mit den Ortsknöpfen blendet am Rand aus und rutscht beim ersten Öffnen der Karte kurz zur Seite, damit man sieht, dass es mehr gibt.",
-    "fr": "La rangée de boutons de lieux s’estompe sur le bord et, à la première ouverture de la carte, glisse un peu pour montrer qu’il y en a d’autres.",
-    "es": "La fila de botones de lugares se difumina en el borde y, la primera vez que abres el mapa, se desliza un poco para mostrar que hay más.",
-    "nb": "Raden med stedknapper på kartet tones ut mot kanten, og første gang du åpner kartet glir den litt for å vise at det er flere.",
-    "sv": "Raden med platsknappar på kartan tonas ut mot kanten, och första gången du öppnar kartan glider den lite för att visa att det finns fler."
+    "pl": "Zaginiony pies: w zakładce Psy wyślesz alarm ze zdjęciem i miejscem, gdzie pies był widziany. Dostaną go znajomi i osoby z VoffGo w okolicy, zobaczą psa na mapie i mogą zgłosić, gdzie go widziano. Do tego plakat do udostępnienia.",
+    "en": "Lost dog: in the Dogs tab you can send an alert with a photo and the place where the dog was last seen. Friends and VoffGo users nearby get it, see the dog on the map and can report where they saw it. Plus a poster to share.",
+    "is": "Týndur hundur: í flipanum Hundar geturðu sent viðvörun með mynd og staðnum þar sem hundurinn sást síðast. Vinir og notendur VoffGo í nágrenninu fá hana, sjá hundinn á kortinu og geta tilkynnt hvar hann sást. Auk þess plakat til að deila.",
+    "de": "Vermisster Hund: Im Tab Hunde sendest du einen Alarm mit Foto und dem Ort, an dem der Hund zuletzt gesehen wurde. Freunde und VoffGo-Nutzer in der Nähe bekommen ihn, sehen den Hund auf der Karte und können Sichtungen melden. Dazu ein Plakat zum Teilen.",
+    "fr": "Chien perdu : dans l’onglet Chiens, envoie une alerte avec une photo et le lieu où le chien a été vu. Tes amis et les utilisateurs de VoffGo autour la reçoivent, voient le chien sur la carte et peuvent signaler où ils l’ont vu. Avec une affiche à partager.",
+    "es": "Perro perdido: en la pestaña Perros puedes enviar una alerta con foto y el lugar donde se le vio por última vez. Tus amigos y los usuarios de VoffGo cercanos la reciben, ven al perro en el mapa y pueden avisar de dónde lo vieron. Además, un cartel para compartir.",
+    "nb": "Savnet hund: i fanen Hunder kan du sende et varsel med bilde og stedet der hunden sist ble sett. Venner og VoffGo-brukere i nærheten får det, ser hunden på kartet og kan melde hvor de så den. Pluss en plakat du kan dele.",
+    "sv": "Försvunnen hund: under fliken Hundar kan du skicka ett larm med bild och platsen där hunden sågs senast. Vänner och VoffGo-användare i närheten får det, ser hunden på kartan och kan anmäla var de såg den. Dessutom en affisch att dela."
   }
 }
