@@ -1,17 +1,17 @@
 {
-  "code": 117,
-  "name": "3.03",
-  "file": "VoffGo-3.03.apk",
+  "code": 118,
+  "name": "3.04",
+  "file": "VoffGo-3.04.apk",
   "size": 1874952,
-  "sha256": "02fdbe7597b6f75e40534a9e071274ec79b0660b4fd5fff946a1cb4edd903ac2",
+  "sha256": "13cb5c3db2618e06b4f58247e55261d872fc8d5286cdfb3d83cfe998c09fb966",
   "notes": {
-    "pl": "Ikony na mapie znów mają normalną wielkość.",
-    "en": "Map icons are back to their normal size.",
-    "is": "Tákn á kortinu eru aftur í eðlilegri stærð.",
-    "de": "Kartensymbole haben wieder ihre normale Größe.",
-    "fr": "Les icônes de la carte ont retrouvé leur taille normale.",
-    "es": "Los iconos del mapa vuelven a su tamaño normal.",
-    "nb": "Kartikonene har normal størrelse igjen.",
-    "sv": "Kartikonerna har normal storlek igen."
+    "pl": "W oknie \"Co pokazać na mapie\" przycisk Pokaż jest zawsze widoczny na dole, a resztę można przewinąć.",
+    "en": "In \"What to show on the map\" the Show button always stays visible at the bottom; the rest scrolls.",
+    "is": "Í \"Hvað á að sýna á kortinu\" er hnappurinn Sýna alltaf sýnilegur neðst; restin flettist.",
+    "de": "Im Fenster \"Was auf der Karte zeigen\" bleibt die Schaltfläche Anzeigen immer unten sichtbar; der Rest scrollt.",
+    "fr": "Dans « Quoi afficher sur la carte », le bouton Afficher reste toujours visible en bas ; le reste défile.",
+    "es": "En \"Qué mostrar en el mapa\" el botón Mostrar siempre queda visible abajo; el resto se desplaza.",
+    "nb": "I \"Hva skal vises på kartet\" er Vis-knappen alltid synlig nederst; resten kan rulles.",
+    "sv": "I \"Vad ska visas på kartan\" syns knappen Visa alltid längst ner; resten kan rullas."
   }
 }
