@@ -82,6 +82,10 @@ for line in sys.stdin:
     tel = t.get('phone') or t.get('contact:phone')
     if tel and k not in ('ok', 'no', 'beach', 'beachno', 'bin'): info['tel'] = tel[:40]
     if t.get('dog') == 'leashed': info['leash'] = 1
+    dc = t.get('dog:conditional')
+    if dc: info['cond'] = dc[:100]  # e.g. "no @ (Jun-Sep)": a ban only in season
+    if k == 'water' and t.get('seasonal') and t['seasonal'] != 'no': info['seas'] = 1  # turned off in winter
+    if k == 'vet' and t.get('emergency') == 'yes': info['em'] = 1
     if t.get('amenity') == 'drinking_water': info['human'] = 1
     if k == 'bin' and t.get('vending') == 'excrement_bags': info['bags'] = 1
     if k == 'park':  # what helps to pick a dog run: fenced, lit, ground, size, water
