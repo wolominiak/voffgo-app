@@ -1,17 +1,17 @@
 {
-  "code": 115,
-  "name": "3.01",
-  "file": "VoffGo-3.01.apk",
+  "code": 116,
+  "name": "3.02",
+  "file": "VoffGo-3.02.apk",
   "size": 1874952,
-  "sha256": "1881cfe047ec7e62bebd963b6538cc3b9923463494787907cf8b62838f7eae98",
+  "sha256": "30f64e247cd9327b03d63e84ccf143e4a71ccf73be95dbe36afc4e75f6649986",
   "notes": {
-    "pl": "Ikona na karcie miejsca jest wyśrodkowana w kółku, tak jak na mapie.",
-    "en": "The icon on a place card is centred in its circle, as on the map.",
-    "is": "Táknið á spjaldi staðar er fyrir miðju í hringnum, eins og á kortinu.",
-    "de": "Das Symbol auf der Ortskarte ist im Kreis zentriert, wie auf der Karte.",
-    "fr": "L’icône de la fiche d’un lieu est centrée dans son cercle, comme sur la carte.",
-    "es": "El icono de la ficha de un lugar está centrado en su círculo, como en el mapa.",
-    "nb": "Ikonet på stedskortet er sentrert i sirkelen, som på kartet.",
-    "sv": "Ikonen på platskortet är centrerad i cirkeln, som på kartan."
+    "pl": "Karty miejsc pokazują zakazy sezonowe (np. plaża: psy zabronione cze-wrz), poidełka czynne tylko w sezonie i weterynarzy z dyżurem w nagłych wypadkach.",
+    "en": "Place cards show seasonal rules (e.g. beach: no dogs Jun-Sep), water points that work only in season, and vets with emergency care.",
+    "is": "Spjöld staða sýna árstíðabundnar reglur (t.d. strönd: hundar bannaðir jún-sep), vatnspósta sem virka aðeins á sumrin og dýralækna með bráðaþjónustu.",
+    "de": "Ortskarten zeigen saisonale Regeln (z. B. Strand: Hunde verboten Jun-Sep), nur saisonal betriebene Wasserstellen und Tierärzte mit Notdienst.",
+    "fr": "Les fiches montrent les règles saisonnières (ex. plage : chiens interdits juin-sept), les points d’eau saisonniers et les vétérinaires d’urgence.",
+    "es": "Las fichas muestran normas de temporada (p. ej. playa: sin perros jun-sep), fuentes solo en temporada y veterinarios de urgencias.",
+    "nb": "Stedskort viser sesongregler (f.eks. strand: hunder forbudt jun-sep), vannposter som bare virker i sesongen og veterinærer med akuttjeneste.",
+    "sv": "Platskort visar säsongsregler (t.ex. strand: hundar förbjudna jun-sep), vattenposter som bara fungerar under säsong och veterinärer med akutvård."
   }
 }
