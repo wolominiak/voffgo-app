@@ -1,17 +1,17 @@
 {
-  "code": 119,
-  "name": "3.05",
-  "file": "VoffGo-3.05.apk",
+  "code": 120,
+  "name": "3.06",
+  "file": "VoffGo-3.06.apk",
   "size": 1874952,
-  "sha256": "8a91ea2991d5e99c58c8f85ba717121fd8df09a4f4b39b061be82a589c715efd",
+  "sha256": "49d36ab79f7fb3f6d1e2a1a614ec258bf7439e20251cec531b07bfe55a45d070",
   "notes": {
-    "pl": "Na kartach miejsc z Overture jest przycisk \"Zgłoś błąd\". Gdy błąd potwierdzą dwie osoby, punkt znika z mapy.",
-    "en": "Places from Overture have a \"Report error\" button. When two people confirm, the place disappears from the map.",
-    "is": "Staðir frá Overture hafa hnappinn \"Tilkynna villu\". Þegar tveir staðfesta hverfur staðurinn af kortinu.",
-    "de": "Orte aus Overture haben die Schaltfläche \"Fehler melden\". Bestätigen zwei Personen, verschwindet der Ort von der Karte.",
-    "fr": "Les lieux issus d’Overture ont un bouton « Signaler une erreur ». Quand deux personnes confirment, le lieu disparaît de la carte.",
-    "es": "Los lugares de Overture tienen el botón \"Informar de un error\". Cuando dos personas lo confirman, el lugar desaparece del mapa.",
-    "nb": "Steder fra Overture har knappen \"Meld feil\". Når to bekrefter, forsvinner stedet fra kartet.",
-    "sv": "Platser från Overture har knappen \"Rapportera fel\". När två personer bekräftar försvinner platsen från kartan."
+    "pl": "Krótsze okno zgłaszania błędnego punktu.",
+    "en": "A shorter window for reporting a wrong place.",
+    "is": "Styttri gluggi til að tilkynna rangan stað.",
+    "de": "Kürzeres Fenster zum Melden eines falschen Ortes.",
+    "fr": "Fenêtre plus courte pour signaler un lieu erroné.",
+    "es": "Ventana más breve para informar de un lugar erróneo.",
+    "nb": "Kortere vindu for å melde feil sted.",
+    "sv": "Kortare fönster för att rapportera fel plats."
   }
 }
