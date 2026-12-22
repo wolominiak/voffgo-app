@@ -1,17 +1,17 @@
 {
-  "code": 120,
-  "name": "3.06",
-  "file": "VoffGo-3.06.apk",
+  "code": 121,
+  "name": "3.07",
+  "file": "VoffGo-3.07.apk",
   "size": 1874952,
-  "sha256": "49d36ab79f7fb3f6d1e2a1a614ec258bf7439e20251cec531b07bfe55a45d070",
+  "sha256": "ddc9b22a52727a0f7abe80b6113e2ae8c486d14f33022f74bdbb56a9f727de4a",
   "notes": {
-    "pl": "Krótsze okno zgłaszania błędnego punktu.",
-    "en": "A shorter window for reporting a wrong place.",
-    "is": "Styttri gluggi til að tilkynna rangan stað.",
-    "de": "Kürzeres Fenster zum Melden eines falschen Ortes.",
-    "fr": "Fenêtre plus courte pour signaler un lieu erroné.",
-    "es": "Ventana más breve para informar de un lugar erróneo.",
-    "nb": "Kortere vindu for å melde feil sted.",
-    "sv": "Kortare fönster för att rapportera fel plats."
+    "pl": "Na kartach wszystkich miejsc jest teraz przycisk \"Zgłoś błąd\".",
+    "en": "All place cards now have a \"Report error\" button.",
+    "is": "Öll spjöld staða hafa nú hnappinn \"Tilkynna villu\".",
+    "de": "Alle Ortskarten haben jetzt die Schaltfläche \"Fehler melden\".",
+    "fr": "Toutes les fiches de lieux ont maintenant un bouton « Signaler une erreur ».",
+    "es": "Todas las fichas de lugares tienen ahora el botón \"Informar de un error\".",
+    "nb": "Alle stedskort har nå knappen \"Meld feil\".",
+    "sv": "Alla platskort har nu knappen \"Rapportera fel\"."
   }
 }
