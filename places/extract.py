@@ -45,6 +45,20 @@ def osm_id(i):
     if i[:1] == 'a' and i[1:].isdigit(): n = int(i[1:]); return ('r%d' % (n // 2)) if n % 2 else ('w%d' % (n // 2))
     return i
 
+# area of a polygon in m2 (outer rings less holes), for the size of a dog run
+def area_m2(g):
+    import math
+    if g.get('type') not in ('Polygon', 'MultiPolygon'): return 0
+    def ring(r):
+        if len(r) < 3: return 0
+        lat0 = math.radians(sum(p[1] for p in r) / len(r)); kx = 111320 * math.cos(lat0); s = 0
+        for (x1, y1), (x2, y2) in zip(r, r[1:] + r[:1]): s += (x1 * kx) * (y2 * 110540) - (x2 * kx) * (y1 * 110540)
+        return abs(s) / 2
+    polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
+    return sum(ring(p[0]) - sum(ring(h) for h in p[1:]) for p in polys)
+SURF = {'grass': 'grass', 'sand': 'sand', 'gravel': 'gravel', 'fine_gravel': 'gravel', 'pebblestone': 'gravel', 'dirt': 'ground', 'ground': 'ground', 'earth': 'ground', 'mud': 'ground',
+        'woodchips': 'woodchips', 'artificial_turf': 'turf', 'asphalt': 'paved', 'concrete': 'paved', 'paving_stones': 'paved', 'compacted': 'gravel'}
+
 URL = re.compile(r'^https?://'); done = set()
 for line in sys.stdin:
     line = line.strip().lstrip('\x1e')
@@ -70,6 +84,15 @@ for line in sys.stdin:
     if t.get('dog') == 'leashed': info['leash'] = 1
     if t.get('amenity') == 'drinking_water': info['human'] = 1
     if k == 'bin' and t.get('vending') == 'excrement_bags': info['bags'] = 1
+    if k == 'park':  # what helps to pick a dog run: fenced, lit, ground, size, water
+        fen = t.get('fenced') or ('yes' if t.get('barrier') == 'fence' else '')
+        if fen in ('yes', 'no'): info['fen'] = 1 if fen == 'yes' else 0
+        if t.get('lit') in ('yes', 'no'): info['lit'] = 1 if t['lit'] == 'yes' else 0
+        srf = SURF.get((t.get('surface') or '').split(';')[0])
+        if srf: info['srf'] = srf
+        m2 = area_m2(f['geometry'])
+        if m2 >= 30: info['m2'] = int(round(m2, -1))
+        if t.get('drinking_water') == 'yes' or t.get('amenity') == 'drinking_water': info['wat'] = 1
     if k in ('beach', 'beachno'): pass
     elif k in ('ok', 'no'):
         if t.get('amenity'): info['what'] = t['amenity']

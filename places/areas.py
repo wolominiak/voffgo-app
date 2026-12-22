@@ -5,6 +5,7 @@
 #   pl     - polski park narodowy albo rezerwat przyrody bez znacznika dog: ustawa o ochronie przyrody, art. 15 ust. 1 pkt 16,
 #            zakazuje wprowadzania psow poza miejscami wyznaczonymi w planie ochrony
 #   np     - park narodowy w innym kraju bez znacznika dog: zasady trzeba sprawdzic
+#   run    - wybieg dla psow (leisure=dog_park), co najmniej 150 m2; punkt wybiegu ma to samo id
 # {"id": "w123", "k": "no", "n": nazwa, "w": strona, "b": [s, w, n, e], "r": [[pierscien, ...], ...]} - pierscienie zapisane jak polyline (5 miejsc).
 import sys, json, math
 
@@ -53,6 +54,7 @@ def polish(p):
 
 def kind_of(p):
     dog = p.get('dog')
+    if p.get('leisure') == 'dog_park': return 'run'  # outline of a dog run, so it shows where the fence ends
     if dog == 'no': return 'no'
     if dog == 'leashed': return 'leash'
     if dog: return None  # yes, unleashed, designated: nothing to warn about
@@ -76,7 +78,7 @@ for line in sys.stdin:
     if not i or i in seen: continue
     polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
     size = sum(area_m2(pl[0]) - sum(area_m2(h) for h in pl[1:]) for pl in polys)
-    if size < (3000 if k in ('no', 'leash') else 1000): continue
+    if size < {'no': 3000, 'leash': 3000, 'run': 150}.get(k, 1000): continue
     tol = min(60, max(4, math.sqrt(size) / 250))
     out = []
     for pl in polys:

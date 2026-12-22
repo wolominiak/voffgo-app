@@ -27,7 +27,7 @@ for f in files:
         if x['id'] in seen: continue  # a park on a border comes in two extracts
         seen.add(x['id']); items.append(x); n += 1
     print(f, n, flush=True)
-print('obszarow:', len(items), {k: sum(1 for x in items if x['k'] == k) for k in ('no', 'leash', 'pl', 'np')}, flush=True)
+print('obszarow:', len(items), {k: sum(1 for x in items if x['k'] == k) for k in ('no', 'leash', 'pl', 'np', 'run')}, flush=True)
 batch, size, sent = [], 0, 0
 for x in items:
     s = len(json.dumps(x)); batch.append(x); size += s
