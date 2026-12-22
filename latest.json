@@ -1,17 +1,17 @@
 {
-  "code": 122,
-  "name": "3.08",
-  "file": "VoffGo-3.08.apk",
+  "code": 123,
+  "name": "3.09",
+  "file": "VoffGo-3.09.apk",
   "size": 1874952,
-  "sha256": "c4d9b91cc2664271d1177d5fe2927f42764f2f100fef10900f2fed19dec22c61",
+  "sha256": "2590eeaf7a9968a9dbe48a923709f86844a593afb256dd128d848b18701b4a7e",
   "notes": {
-    "pl": "Krótsze opisy stref: \"Psy nie mogą tu wchodzić.\" i link \"Strona obiektu\".",
-    "en": "Shorter zone texts: \"Dogs are not allowed here.\" and a \"Website\" link.",
-    "is": "Styttri textar svæða: \"Hundar eru ekki leyfðir hér.\" og tengillinn \"Vefsíða\".",
-    "de": "Kürzere Zonentexte: \"Hunde sind hier nicht erlaubt.\" und der Link \"Website\".",
-    "fr": "Textes des zones plus courts : « Les chiens ne sont pas admis ici. » et le lien « Site web ».",
-    "es": "Textos de zonas más cortos: \"Aquí no se permiten perros.\" y el enlace \"Sitio web\".",
-    "nb": "Kortere sonetekster: \"Hunder er ikke tillatt her.\" og lenken \"Nettside\".",
-    "sv": "Kortare zontexter: \"Hundar är inte tillåtna här.\" och länken \"Webbplats\"."
+    "pl": "Dodawanie miejsca: krzyżyk jest teraz widoczny nad kartą, a lista rodzajów jest krótsza.",
+    "en": "Adding a place: the cross now shows above the card and the list of kinds is shorter.",
+    "is": "Nýr staður: krossinn sést nú fyrir ofan spjaldið og listinn yfir tegundir er styttri.",
+    "de": "Ort hinzufügen: Das Kreuz ist jetzt über der Karte sichtbar und die Liste der Arten ist kürzer.",
+    "fr": "Ajout d'un lieu : la croix est maintenant visible au-dessus de la fiche et la liste des types est plus courte.",
+    "es": "Añadir un lugar: la cruz ahora se ve encima de la tarjeta y la lista de tipos es más corta.",
+    "nb": "Legge til sted: krysset vises nå over kortet, og listen over typer er kortere.",
+    "sv": "Lägga till plats: krysset syns nu ovanför kortet och listan över typer är kortare."
   }
 }
