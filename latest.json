@@ -1,17 +1,17 @@
 {
-  "code": 114,
-  "name": "3.00",
-  "file": "VoffGo-3.00.apk",
+  "code": 115,
+  "name": "3.01",
+  "file": "VoffGo-3.01.apk",
   "size": 1874952,
-  "sha256": "49c37d580522a29de11fca2f3c914281ee1b9aab9ac666a3cf2ec0f14c7b3aff",
+  "sha256": "1881cfe047ec7e62bebd963b6538cc3b9923463494787907cf8b62838f7eae98",
   "notes": {
-    "pl": "Wybiegi: granice na mapie oraz czy są ogrodzone i oświetlone, nawierzchnia, wielkość i woda. W oknie miejsc jest legenda kolorów stref.",
-    "en": "Dog runs: outlines on the map, plus whether they are fenced and lit, ground, size and water. The places window has a colour legend for zones.",
-    "is": "Hundagerði: mörk á kortinu og hvort þau eru girt og upplýst, undirlag, stærð og vatn. Í staðaglugganum er litaskýring svæða.",
-    "de": "Hundeausläufe: Umrisse auf der Karte, dazu eingezäunt, beleuchtet, Boden, Größe und Wasser. Im Ortsfenster gibt es eine Farblegende der Zonen.",
-    "fr": "Enclos à chiens : contours sur la carte, et s’ils sont clôturés et éclairés, sol, taille et eau. La fenêtre des lieux a une légende des couleurs.",
-    "es": "Zonas caninas: contorno en el mapa y si están valladas e iluminadas, suelo, tamaño y agua. La ventana de lugares tiene una leyenda de colores.",
-    "nb": "Hundeparker: omriss på kartet, og om de er inngjerdet og opplyst, underlag, størrelse og vann. Stedsvinduet har fargeforklaring.",
-    "sv": "Hundrastgårdar: kontur på kartan, och om de är inhägnade och belysta, underlag, storlek och vatten. Platsfönstret har en färgförklaring."
+    "pl": "Ikona na karcie miejsca jest wyśrodkowana w kółku, tak jak na mapie.",
+    "en": "The icon on a place card is centred in its circle, as on the map.",
+    "is": "Táknið á spjaldi staðar er fyrir miðju í hringnum, eins og á kortinu.",
+    "de": "Das Symbol auf der Ortskarte ist im Kreis zentriert, wie auf der Karte.",
+    "fr": "L’icône de la fiche d’un lieu est centrée dans son cercle, comme sur la carte.",
+    "es": "El icono de la ficha de un lugar está centrado en su círculo, como en el mapa.",
+    "nb": "Ikonet på stedskortet er sentrert i sirkelen, som på kartet.",
+    "sv": "Ikonen på platskortet är centrerad i cirkeln, som på kartan."
   }
 }
