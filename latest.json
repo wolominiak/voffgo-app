@@ -1,17 +1,17 @@
 {
-  "code": 123,
-  "name": "3.09",
-  "file": "VoffGo-3.09.apk",
+  "code": 124,
+  "name": "3.10",
+  "file": "VoffGo-3.10.apk",
   "size": 1874952,
-  "sha256": "2590eeaf7a9968a9dbe48a923709f86844a593afb256dd128d848b18701b4a7e",
+  "sha256": "05f4e5cb9ddf85cfa60e294908484cb6a1a6d196cb02eeb80d80064d3ee3ad7b",
   "notes": {
-    "pl": "Dodawanie miejsca: krzyżyk jest teraz widoczny nad kartą, a lista rodzajów jest krótsza.",
-    "en": "Adding a place: the cross now shows above the card and the list of kinds is shorter.",
-    "is": "Nýr staður: krossinn sést nú fyrir ofan spjaldið og listinn yfir tegundir er styttri.",
-    "de": "Ort hinzufügen: Das Kreuz ist jetzt über der Karte sichtbar und die Liste der Arten ist kürzer.",
-    "fr": "Ajout d'un lieu : la croix est maintenant visible au-dessus de la fiche et la liste des types est plus courte.",
-    "es": "Añadir un lugar: la cruz ahora se ve encima de la tarjeta y la lista de tipos es más corta.",
-    "nb": "Legge til sted: krysset vises nå over kortet, og listen over typer er kortere.",
-    "sv": "Lägga till plats: krysset syns nu ovanför kortet och listan över typer är kortare."
+    "pl": "Dodawanie miejsca przytrzymaniem palca: krótszy opis, a zaznaczony punkt jest widoczny nad kartą.",
+    "en": "Adding a place with a long press: shorter text, and the marked spot shows above the card.",
+    "is": "Nýr staður með löngu haldi: styttri texti og merkti staðurinn sést fyrir ofan spjaldið.",
+    "de": "Ort per langem Drücken hinzufügen: kürzerer Text, die markierte Stelle ist über der Karte sichtbar.",
+    "fr": "Ajout d'un lieu par appui long : texte plus court et point marqué visible au-dessus de la fiche.",
+    "es": "Añadir un lugar con pulsación larga: texto más corto y el punto marcado se ve encima de la tarjeta.",
+    "nb": "Legge til sted med langt trykk: kortere tekst, og det merkede stedet vises over kortet.",
+    "sv": "Lägga till plats med långt tryck: kortare text och den markerade platsen syns ovanför kortet."
   }
 }
