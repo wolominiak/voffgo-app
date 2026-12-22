@@ -1,17 +1,17 @@
 {
-  "code": 124,
-  "name": "3.10",
-  "file": "VoffGo-3.10.apk",
+  "code": 125,
+  "name": "3.11",
+  "file": "VoffGo-3.11.apk",
   "size": 1874952,
-  "sha256": "05f4e5cb9ddf85cfa60e294908484cb6a1a6d196cb02eeb80d80064d3ee3ad7b",
+  "sha256": "763bf2f0527cb9299ef343b3630a9a97114210f06d6a6dfbc0331219bdb6269c",
   "notes": {
-    "pl": "Dodawanie miejsca przytrzymaniem palca: krótszy opis, a zaznaczony punkt jest widoczny nad kartą.",
-    "en": "Adding a place with a long press: shorter text, and the marked spot shows above the card.",
-    "is": "Nýr staður með löngu haldi: styttri texti og merkti staðurinn sést fyrir ofan spjaldið.",
-    "de": "Ort per langem Drücken hinzufügen: kürzerer Text, die markierte Stelle ist über der Karte sichtbar.",
-    "fr": "Ajout d'un lieu par appui long : texte plus court et point marqué visible au-dessus de la fiche.",
-    "es": "Añadir un lugar con pulsación larga: texto más corto y el punto marcado se ve encima de la tarjeta.",
-    "nb": "Legge til sted med langt trykk: kortere tekst, og det merkede stedet vises over kortet.",
-    "sv": "Lägga till plats med långt tryck: kortare text och den markerade platsen syns ovanför kortet."
+    "pl": "Przygotowanie pod Google Play: obsługa najnowszego Androida 16 (w tym gest cofania).",
+    "en": "Getting ready for Google Play: support for the latest Android 16 (including the back gesture).",
+    "is": "Undirbúningur fyrir Google Play: stuðningur við nýjasta Android 16 (þar á meðal bendinguna til baka).",
+    "de": "Vorbereitung auf Google Play: Unterstützung für das neueste Android 16 (auch die Zurück-Geste).",
+    "fr": "Préparation pour Google Play : prise en charge du dernier Android 16 (y compris le geste retour).",
+    "es": "Preparación para Google Play: compatibilidad con el último Android 16 (incluido el gesto de volver).",
+    "nb": "Klargjøring for Google Play: støtte for nyeste Android 16 (også tilbakebevegelsen).",
+    "sv": "Förberedelse för Google Play: stöd för senaste Android 16 (även bakåtgesten)."
   }
 }
