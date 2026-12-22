@@ -1,17 +1,17 @@
 {
-  "code": 118,
-  "name": "3.04",
-  "file": "VoffGo-3.04.apk",
+  "code": 119,
+  "name": "3.05",
+  "file": "VoffGo-3.05.apk",
   "size": 1874952,
-  "sha256": "13cb5c3db2618e06b4f58247e55261d872fc8d5286cdfb3d83cfe998c09fb966",
+  "sha256": "8a91ea2991d5e99c58c8f85ba717121fd8df09a4f4b39b061be82a589c715efd",
   "notes": {
-    "pl": "W oknie \"Co pokazać na mapie\" przycisk Pokaż jest zawsze widoczny na dole, a resztę można przewinąć.",
-    "en": "In \"What to show on the map\" the Show button always stays visible at the bottom; the rest scrolls.",
-    "is": "Í \"Hvað á að sýna á kortinu\" er hnappurinn Sýna alltaf sýnilegur neðst; restin flettist.",
-    "de": "Im Fenster \"Was auf der Karte zeigen\" bleibt die Schaltfläche Anzeigen immer unten sichtbar; der Rest scrollt.",
-    "fr": "Dans « Quoi afficher sur la carte », le bouton Afficher reste toujours visible en bas ; le reste défile.",
-    "es": "En \"Qué mostrar en el mapa\" el botón Mostrar siempre queda visible abajo; el resto se desplaza.",
-    "nb": "I \"Hva skal vises på kartet\" er Vis-knappen alltid synlig nederst; resten kan rulles.",
-    "sv": "I \"Vad ska visas på kartan\" syns knappen Visa alltid längst ner; resten kan rullas."
+    "pl": "Na kartach miejsc z Overture jest przycisk \"Zgłoś błąd\". Gdy błąd potwierdzą dwie osoby, punkt znika z mapy.",
+    "en": "Places from Overture have a \"Report error\" button. When two people confirm, the place disappears from the map.",
+    "is": "Staðir frá Overture hafa hnappinn \"Tilkynna villu\". Þegar tveir staðfesta hverfur staðurinn af kortinu.",
+    "de": "Orte aus Overture haben die Schaltfläche \"Fehler melden\". Bestätigen zwei Personen, verschwindet der Ort von der Karte.",
+    "fr": "Les lieux issus d’Overture ont un bouton « Signaler une erreur ». Quand deux personnes confirment, le lieu disparaît de la carte.",
+    "es": "Los lugares de Overture tienen el botón \"Informar de un error\". Cuando dos personas lo confirman, el lugar desaparece del mapa.",
+    "nb": "Steder fra Overture har knappen \"Meld feil\". Når to bekrefter, forsvinner stedet fra kartet.",
+    "sv": "Platser från Overture har knappen \"Rapportera fel\". När två personer bekräftar försvinner platsen från kartan."
   }
 }
