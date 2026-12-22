@@ -1,0 +1,25 @@
+name: areas-probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y osmium-tool > /dev/null
+      - run: curl -sSfL --retry 3 -o pl.pbf https://download.openstreetmap.fr/extracts/europe/poland-latest.osm.pbf && ls -la pl.pbf
+      - run: |
+          osmium tags-filter -o prot.pbf pl.pbf r/boundary=national_park,protected_area w/boundary=national_park,protected_area nwr/leisure=nature_reserve nwr/dog -O
+          osmium export prot.pbf -f geojsonseq -o prot.geojsonseq --geometry-types=polygon -O
+          python3 - <<'P'
+          import json, collections
+          c = collections.Counter(); parks = []
+          for line in open('prot.geojsonseq'):
+              f = json.loads(line.lstrip('\x1e')); p = f['properties']
+              kind = p.get('boundary') or p.get('leisure') or '-'
+              dog = p.get('dog', '-')
+              c[(kind, p.get('protect_class', '-'), dog)] += 1
+              if kind == 'national_park' or p.get('protect_class') == '2': parks.append((p.get('name'), dog, p.get('website', '')))
+          for k, v in sorted(c.items(), key=lambda x: -x[1])[:40]: print(v, k)
+          print('--- national parks')
+          for x in sorted(set(parks)): print(x)
+          P
