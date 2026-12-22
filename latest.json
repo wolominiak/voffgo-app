@@ -1,17 +1,17 @@
 {
-  "code": 112,
-  "name": "2.98",
-  "file": "VoffGo-2.98.apk",
-  "size": 1866760,
-  "sha256": "8ef3c82418bb16ff2028783e2615427606a9a301e015be57dea96d7fe45b3aed",
+  "code": 113,
+  "name": "2.99",
+  "file": "VoffGo-2.99.apk",
+  "size": 1870856,
+  "sha256": "6d9a78650d01f00263d9fd7ffb1192df961931d4db97641859b92b3efad158d2",
   "notes": {
-    "pl": "W prognozie pogody przy każdej godzinie jest wyraźnie podpisana temperatura odczuwalna.",
-    "en": "The hourly forecast now clearly labels the feels-like temperature.",
-    "is": "Í klukkutímaspánni er hitinn sem finnst nú skýrt merktur.",
-    "de": "Die Stundenvorhersage beschriftet die gefühlte Temperatur jetzt deutlich.",
-    "fr": "Les prévisions horaires indiquent clairement la température ressentie.",
-    "es": "La previsión por horas indica ahora claramente la sensación térmica.",
-    "nb": "Timevarselet merker nå tydelig følt temperatur.",
-    "sv": "Timprognosen visar nu tydligt den upplevda temperaturen."
+    "pl": "Na mapie widać strefy, gdzie psy są zabronione albo muszą być na smyczy, oraz parki narodowe i rezerwaty. Planowanie trasy ostrzega, gdy trasa przez nie przechodzi.",
+    "en": "The map shows zones where dogs are not allowed or must be on a lead, and national parks. Route planning warns when a route crosses them.",
+    "is": "Kortið sýnir svæði þar sem hundar eru bannaðir eða verða að vera í taumi, og þjóðgarða. Leiðaskipulag varar við ef leiðin fer um þau.",
+    "de": "Die Karte zeigt Zonen mit Hundeverbot oder Leinenpflicht sowie Nationalparks. Die Routenplanung warnt, wenn eine Route hindurchführt.",
+    "fr": "La carte montre les zones interdites aux chiens ou en laisse obligatoire, et les parcs nationaux. La planification avertit quand l’itinéraire les traverse.",
+    "es": "El mapa muestra zonas donde no se permiten perros o deben ir con correa, y parques nacionales. La planificación avisa si la ruta las cruza.",
+    "nb": "Kartet viser soner der hunder er forbudt eller må være i bånd, og nasjonalparker. Ruteplanleggingen varsler når ruten går gjennom dem.",
+    "sv": "Kartan visar zoner där hundar är förbjudna eller måste vara kopplade, och nationalparker. Ruttplaneringen varnar när rutten går igenom dem."
   }
 }
