@@ -1,17 +1,17 @@
 {
-  "code": 116,
-  "name": "3.02",
-  "file": "VoffGo-3.02.apk",
+  "code": 117,
+  "name": "3.03",
+  "file": "VoffGo-3.03.apk",
   "size": 1874952,
-  "sha256": "30f64e247cd9327b03d63e84ccf143e4a71ccf73be95dbe36afc4e75f6649986",
+  "sha256": "02fdbe7597b6f75e40534a9e071274ec79b0660b4fd5fff946a1cb4edd903ac2",
   "notes": {
-    "pl": "Karty miejsc pokazują zakazy sezonowe (np. plaża: psy zabronione cze-wrz), poidełka czynne tylko w sezonie i weterynarzy z dyżurem w nagłych wypadkach.",
-    "en": "Place cards show seasonal rules (e.g. beach: no dogs Jun-Sep), water points that work only in season, and vets with emergency care.",
-    "is": "Spjöld staða sýna árstíðabundnar reglur (t.d. strönd: hundar bannaðir jún-sep), vatnspósta sem virka aðeins á sumrin og dýralækna með bráðaþjónustu.",
-    "de": "Ortskarten zeigen saisonale Regeln (z. B. Strand: Hunde verboten Jun-Sep), nur saisonal betriebene Wasserstellen und Tierärzte mit Notdienst.",
-    "fr": "Les fiches montrent les règles saisonnières (ex. plage : chiens interdits juin-sept), les points d’eau saisonniers et les vétérinaires d’urgence.",
-    "es": "Las fichas muestran normas de temporada (p. ej. playa: sin perros jun-sep), fuentes solo en temporada y veterinarios de urgencias.",
-    "nb": "Stedskort viser sesongregler (f.eks. strand: hunder forbudt jun-sep), vannposter som bare virker i sesongen og veterinærer med akuttjeneste.",
-    "sv": "Platskort visar säsongsregler (t.ex. strand: hundar förbjudna jun-sep), vattenposter som bara fungerar under säsong och veterinärer med akutvård."
+    "pl": "Ikony na mapie znów mają normalną wielkość.",
+    "en": "Map icons are back to their normal size.",
+    "is": "Tákn á kortinu eru aftur í eðlilegri stærð.",
+    "de": "Kartensymbole haben wieder ihre normale Größe.",
+    "fr": "Les icônes de la carte ont retrouvé leur taille normale.",
+    "es": "Los iconos del mapa vuelven a su tamaño normal.",
+    "nb": "Kartikonene har normal størrelse igjen.",
+    "sv": "Kartikonerna har normal storlek igen."
   }
 }
