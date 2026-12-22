@@ -69,7 +69,13 @@ def main():
         send(items[i:i + 2000]); total += len(items[i:i + 2000])
         if i % 100000 == 0: print('wgrane', total, flush=True)
     if skipped: print('pominięte punkty:', skipped)
-    print('done', json.dumps(rpc('place_import_done', {'run': run})))
+    done = rpc('place_import_done', {'run': run}); print('done', json.dumps(done), flush=True)
+    if done and done.get('ok'):
+        gone = 0
+        while True:  # old places go in small batches, so no call hits the time limit
+            n = rpc('place_import_prune', {'run': run}); gone += n or 0
+            if not n: break
+        print('usuniete stare:', gone)
 
 def merge(files):
     """OpenStreetMap first; then Overture points that are not already there and not twice in Overture."""

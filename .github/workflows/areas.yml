@@ -1,0 +1,30 @@
+# VoffGo: wgrywa same obszary (zakazy dla psow, parki narodowe, wybiegi) z plikow pobranych juz przez workflow Places,
+# bez ponownego pobierania map. Podaj numer przebiegu Places (z adresu strony przebiegu, np. 51010836570).
+# Pliki z przebiegu sa trzymane 3 dni.
+name: Areas
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Numer przebiegu Places'
+        required: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  areas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: places-*
+          path: out
+          merge-multiple: true
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - run: ls out | head -50
+      - run: python3 places/areas_up.py "gh${{ inputs.run_id }}" out/*.areas.gz
+        env:
+          SUPABASE_URL: https://zlgpkwtfrqgukpwnntjv.supabase.co
+          SUPABASE_SECRET: ${{ secrets.SUPABASE_SECRET }}
