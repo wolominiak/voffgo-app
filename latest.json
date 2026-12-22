@@ -1,17 +1,17 @@
 {
-  "code": 126,
-  "name": "3.12",
-  "file": "VoffGo-3.12.apk",
+  "code": 127,
+  "name": "3.13",
+  "file": "VoffGo-3.13.apk",
   "size": 1879048,
-  "sha256": "ef26170ce5b636a8d1661cf42f9062fa5d7b80b3a4b7a128d21ff01caaa8f8bb",
+  "sha256": "9d69c763a6da46f5ccfd5e52e03d628c3ea8430af598d6aa09f612dfb4cf6b57",
   "notes": {
-    "pl": "Regulamin: link przy logowaniu i na dole ustawień.",
-    "en": "Terms of use: a link when signing in and at the bottom of Settings.",
-    "is": "Notkunarskilmálar: tengill við innskráningu og neðst í stillingum.",
-    "de": "Nutzungsbedingungen: ein Link bei der Anmeldung und unten in den Einstellungen.",
-    "fr": "Conditions d'utilisation : un lien à la connexion et en bas des réglages.",
-    "es": "Condiciones de uso: un enlace al iniciar sesión y al final de Ajustes.",
-    "nb": "Vilkår for bruk: en lenke ved innlogging og nederst i innstillingene.",
-    "sv": "Användarvillkor: en länk vid inloggning och längst ned i inställningarna."
+    "pl": "Mapa: na węższych telefonach rodzaje miejsc są w 4 kolumnach, a długie nazwy się dzielą.",
+    "en": "Map: on narrower phones the kinds of places show in 4 columns and long names break neatly.",
+    "is": "Kort: á mjórri símum eru tegundir staða í 4 dálkum og löng heiti brotna snyrtilega.",
+    "de": "Karte: Auf schmaleren Handys stehen die Ortsarten in 4 Spalten und lange Namen werden getrennt.",
+    "fr": "Carte : sur les téléphones plus étroits, les types de lieux sont sur 4 colonnes et les noms longs se coupent proprement.",
+    "es": "Mapa: en móviles más estrechos los tipos de lugares van en 4 columnas y los nombres largos se cortan bien.",
+    "nb": "Kart: på smalere telefoner vises typene steder i 4 kolonner, og lange navn deles pent.",
+    "sv": "Karta: på smalare telefoner visas typerna av platser i 4 kolumner och långa namn avstavas snyggt."
   }
 }
