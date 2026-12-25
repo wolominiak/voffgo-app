@@ -1,17 +1,17 @@
 {
-  "code": 127,
-  "name": "3.13",
-  "file": "VoffGo-3.13.apk",
-  "size": 1879048,
-  "sha256": "9d69c763a6da46f5ccfd5e52e03d628c3ea8430af598d6aa09f612dfb4cf6b57",
+  "code": 128,
+  "name": "3.14",
+  "file": "VoffGo-3.14.apk",
+  "size": 1883207,
+  "sha256": "431c54e59b4e6df03796323cb35019f8732cf3c5379d6ac7e5c63d424b206bdc",
   "notes": {
-    "pl": "Mapa: na węższych telefonach rodzaje miejsc są w 4 kolumnach, a długie nazwy się dzielą.",
-    "en": "Map: on narrower phones the kinds of places show in 4 columns and long names break neatly.",
-    "is": "Kort: á mjórri símum eru tegundir staða í 4 dálkum og löng heiti brotna snyrtilega.",
-    "de": "Karte: Auf schmaleren Handys stehen die Ortsarten in 4 Spalten und lange Namen werden getrennt.",
-    "fr": "Carte : sur les téléphones plus étroits, les types de lieux sont sur 4 colonnes et les noms longs se coupent proprement.",
-    "es": "Mapa: en móviles más estrechos los tipos de lugares van en 4 columnas y los nombres largos se cortan bien.",
-    "nb": "Kart: på smalere telefoner vises typene steder i 4 kolonner, og lange navn deles pent.",
-    "sv": "Karta: på smalare telefoner visas typerna av platser i 4 kolumner och långa namn avstavas snyggt."
+    "pl": "Mapa: firmy mogą same prowadzić swoje wizytówki. Zobaczysz zdjęcia, usługi, godziny i oferty, a w filtrach możesz pokazać tylko miejsca z ofertą.",
+    "en": "Map: businesses can now keep their own cards. See photos, services, opening hours and offers, and filter for places that have an offer.",
+    "is": "Kort: fyrirtæki geta nú séð um spjöldin sín sjálf. Skoðaðu myndir, þjónustu, opnunartíma og tilboð og síaðu eftir stöðum með tilboð.",
+    "de": "Karte: Betriebe können ihre Einträge jetzt selbst pflegen. Du siehst Fotos, Leistungen, Öffnungszeiten und Angebote und kannst nach Orten mit Angebot filtern.",
+    "fr": "Carte : les entreprises peuvent maintenant gérer leur fiche. Photos, services, horaires et offres, avec un filtre pour les lieux qui ont une offre.",
+    "es": "Mapa: los negocios ya pueden gestionar su propia ficha. Fotos, servicios, horario y ofertas, con un filtro para ver solo sitios con oferta.",
+    "nb": "Kart: bedrifter kan nå holde sin egen oppføring oppdatert. Se bilder, tjenester, åpningstider og tilbud, og vis bare steder med tilbud.",
+    "sv": "Karta: företag kan nu sköta sin egen post. Se bilder, tjänster, öppettider och erbjudanden, och visa bara ställen med erbjudande."
   }
 }
