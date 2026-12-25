@@ -1,17 +1,17 @@
 {
-  "code": 131,
-  "name": "3.17",
-  "file": "VoffGo-3.17.apk",
-  "size": 1899656,
-  "sha256": "aa6fa0c14faa6f13aeaf44d7525ba4c1eb8aa9af6f66c11e9c87dc5d1faced01",
+  "code": 132,
+  "name": "3.18",
+  "file": "VoffGo-3.18.apk",
+  "size": 1903816,
+  "sha256": "f127a373df98f5c9ec11c14c99c21a643d0a8fc84b1522af8855dfd833a445bd",
   "notes": {
-    "pl": "Propozycje tras: 2, 3, 4, 5, 8 i 10 km albo własna długość od 1 do 20 km. Długie pętle są bardziej okrągłe.",
-    "en": "Suggested routes: 2, 3, 4, 5, 8 and 10 km, or your own length from 1 to 20 km. Long loops are rounder.",
-    "is": "Tillögur að leiðum: 2, 3, 4, 5, 8 og 10 km eða eigin lengd frá 1 til 20 km. Langir hringir eru jafnari.",
-    "de": "Routenvorschläge: 2, 3, 4, 5, 8 und 10 km oder eine eigene Länge von 1 bis 20 km. Lange Runden sind runder.",
-    "fr": "Parcours proposés : 2, 3, 4, 5, 8 et 10 km, ou ta propre longueur de 1 à 20 km. Les longues boucles sont plus rondes.",
-    "es": "Rutas propuestas: 2, 3, 4, 5, 8 y 10 km, o tu propia distancia de 1 a 20 km. Los recorridos largos son más redondos.",
-    "nb": "Ruteforslag: 2, 3, 4, 5, 8 og 10 km, eller egen lengde fra 1 til 20 km. Lange runder er rundere.",
-    "sv": "Ruttförslag: 2, 3, 4, 5, 8 och 10 km, eller egen längd från 1 till 20 km. Långa rundor är rundare."
+    "pl": "Zdjęcia psów i spacerów są teraz w kopii w chmurze i wracają na nowym telefonie. Numer chipa, ubezpieczenie i karmienie też.",
+    "en": "Photos of your dogs and walks are now in the cloud copy and come back on a new phone. So do the chip number, insurance and feeding.",
+    "is": "Myndir af hundum og ferðum eru nú í afritinu í skýinu og koma aftur í nýjum síma. Örmerki, trygging og fóðrun líka.",
+    "de": "Fotos deiner Hunde und Runden sind jetzt in der Kopie in der Cloud und kommen auf einem neuen Handy zurück. Chipnummer, Versicherung und Fütterung auch.",
+    "fr": "Les photos des chiens et des sorties sont maintenant dans la copie en ligne et reviennent sur un nouveau téléphone. Le numéro de puce, l’assurance et les repas aussi.",
+    "es": "Las fotos de los perros y los paseos están ahora en la copia en la nube y vuelven en un teléfono nuevo. También el microchip, el seguro y las comidas.",
+    "nb": "Bilder av hunder og turer er nå i kopien i skyen og kommer tilbake på en ny telefon. Det gjør også chipnummer, forsikring og fôring.",
+    "sv": "Foton på hundar och turer finns nu i kopian i molnet och kommer tillbaka i en ny telefon. Det gör även chipnummer, försäkring och matning."
   }
 }
