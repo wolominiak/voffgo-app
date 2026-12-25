@@ -1,17 +1,17 @@
 {
-  "code": 133,
-  "name": "3.19",
-  "file": "VoffGo-3.19.apk",
+  "code": 134,
+  "name": "3.20",
+  "file": "VoffGo-3.20.apk",
   "size": 1903816,
-  "sha256": "7dcce61dcb0f6f02291b3bd9709934b93f1084f22d53adf42b84fa9c53b2d023",
+  "sha256": "9eda4104fa196be977c1c2150e7fc1261d796007311d38579b59fbee77044cdc",
   "notes": {
-    "pl": "Zdjęcia psów i spacerów są teraz w kopii w chmurze i wracają na nowym telefonie. Numer chipa, ubezpieczenie i karmienie też.",
-    "en": "Photos of your dogs and walks are now in the cloud copy and come back on a new phone. So do the chip number, insurance and feeding.",
-    "is": "Myndir af hundum og ferðum eru nú í afritinu í skýinu og koma aftur í nýjum síma. Örmerki, trygging og fóðrun líka.",
-    "de": "Fotos deiner Hunde und Runden sind jetzt in der Kopie in der Cloud und kommen auf einem neuen Handy zurück. Chipnummer, Versicherung und Fütterung auch.",
-    "fr": "Les photos des chiens et des sorties sont maintenant dans la copie en ligne et reviennent sur un nouveau téléphone. Le numéro de puce, l’assurance et les repas aussi.",
-    "es": "Las fotos de los perros y los paseos están ahora en la copia en la nube y vuelven en un teléfono nuevo. También el microchip, el seguro y las comidas.",
-    "nb": "Bilder av hunder og turer er nå i kopien i skyen og kommer tilbake på en ny telefon. Det gjør også chipnummer, forsikring og fôring.",
-    "sv": "Foton på hundar och turer finns nu i kopian i molnet och kommer tillbaka i en ny telefon. Det gör även chipnummer, försäkring och matning."
+    "pl": "Zmiany w wizytówkach firm, na przykład PRO i oferty, widać na mapie po około minucie.",
+    "en": "Changes to company listings, such as PRO and offers, show on the map within about a minute.",
+    "is": "Breytingar á skráningum fyrirtækja, svo sem PRO og tilboð, sjást á kortinu eftir um mínútu.",
+    "de": "Änderungen an Firmeneinträgen, etwa PRO und Angebote, sind nach etwa einer Minute auf der Karte.",
+    "fr": "Les changements des fiches d’entreprise, comme PRO et les offres, apparaissent sur la carte en une minute environ.",
+    "es": "Los cambios en las fichas de empresas, como PRO y las ofertas, se ven en el mapa en un minuto más o menos.",
+    "nb": "Endringer i bedriftsoppføringer, som PRO og tilbud, vises på kartet etter omtrent ett minutt.",
+    "sv": "Ändringar i företagens kort, som PRO och erbjudanden, syns på kartan inom ungefär en minut."
   }
 }
