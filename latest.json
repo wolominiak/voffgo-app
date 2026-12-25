@@ -1,17 +1,17 @@
 {
-  "code": 138,
-  "name": "3.24",
-  "file": "VoffGo-3.24.apk",
+  "code": 139,
+  "name": "3.25",
+  "file": "VoffGo-3.25.apk",
   "size": 1907912,
-  "sha256": "ccdc92305240efc52315c4837d88251e99e9c89038806b049af253e00b515837",
+  "sha256": "18ce6fcd63e9088ad668c1acdeba3f38005f3c1eee4e03b3c36c8331dc7f0cbd",
   "notes": {
-    "pl": "Weterynarze, sklepy i usługi wracają na mapę. Gdy filtr coś ukrywa, mapa o tym mówi, a jedno dotknięcie pokazuje wszystko.",
-    "en": "Vets, shops and services are back on the map. When a filter hides something, the map tells you and one tap shows it all.",
-    "is": "Dýralæknar, búðir og þjónusta eru aftur á kortinu. Ef sía felur eitthvað segir kortið frá því og ein snerting sýnir allt.",
-    "de": "Tierärzte, Geschäfte und Dienste sind zurück auf der Karte. Verbirgt ein Filter etwas, sagt es die Karte, und ein Tippen zeigt alles.",
-    "fr": "Vétérinaires, boutiques et services sont de retour sur la carte. Si un filtre masque des lieux, la carte le dit et un geste les affiche.",
-    "es": "Veterinarios, tiendas y servicios vuelven al mapa. Si un filtro oculta algo, el mapa lo dice y un toque lo muestra todo.",
-    "nb": "Veterinærer, butikker og tjenester er tilbake på kartet. Skjuler et filter noe, sier kartet fra, og ett trykk viser alt.",
-    "sv": "Veterinärer, butiker och tjänster är tillbaka på kartan. Om ett filter döljer något säger kartan till, och ett tryck visar allt."
+    "pl": "Weterynarze, sklepy i usługi są znowu na mapie. Filtr ofert, który ukrywał prawie wszystko, na razie znika.",
+    "en": "Vets, shops and services are back on the map. The offers filter, which hid almost everything, is gone for now.",
+    "is": "Dýralæknar, búðir og þjónusta eru aftur á kortinu. Tilboðssían, sem faldi næstum allt, er tekin út í bili.",
+    "de": "Tierärzte, Geschäfte und Dienste sind zurück auf der Karte. Der Angebotsfilter, der fast alles verbarg, fällt vorerst weg.",
+    "fr": "Vétérinaires, boutiques et services sont de retour sur la carte. Le filtre des offres, qui masquait presque tout, disparaît pour l’instant.",
+    "es": "Veterinarios, tiendas y servicios vuelven al mapa. El filtro de ofertas, que ocultaba casi todo, desaparece por ahora.",
+    "nb": "Veterinærer, butikker og tjenester er tilbake på kartet. Tilbudsfilteret, som skjulte nesten alt, er borte inntil videre.",
+    "sv": "Veterinärer, butiker och tjänster är tillbaka på kartan. Erbjudandefiltret, som dolde nästan allt, är borta tills vidare."
   }
 }
