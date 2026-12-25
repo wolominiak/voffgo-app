@@ -1,17 +1,17 @@
 {
-  "code": 135,
-  "name": "3.21",
-  "file": "VoffGo-3.21.apk",
+  "code": 136,
+  "name": "3.22",
+  "file": "VoffGo-3.22.apk",
   "size": 1903816,
-  "sha256": "dc00458fe08aa193633628fc8a0e17d006cb078a51c2ed6e934acc7d6fad87a4",
+  "sha256": "21cb1ab995e622cc25257f5dcdc1fec39c7261f398bf29b0576d01ec6e34eb62",
   "notes": {
-    "pl": "Firmy PRO są zawsze na mapie. Wyłączysz je pod ikoną pinezki, w \"Co pokazać na mapie\".",
-    "en": "PRO businesses are always on the map. Switch them off under the pin icon on the map.",
-    "is": "PRO-fyrirtæki eru alltaf á kortinu. Slökktu á þeim undir nálartákninu á kortinu.",
-    "de": "PRO-Firmen sind immer auf der Karte. Ausschalten kannst du sie über das Nadelsymbol auf der Karte.",
-    "fr": "Les entreprises PRO sont toujours sur la carte. Désactive-les avec l’icône d’épingle sur la carte.",
-    "es": "Las empresas PRO están siempre en el mapa. Apágalas con el icono del pin en el mapa.",
-    "nb": "PRO-bedrifter er alltid på kartet. Slå dem av under nålikonet på kartet.",
-    "sv": "PRO-företag finns alltid på kartan. Stäng av dem under nålikonen på kartan."
+    "pl": "Firmy PRO są zawsze widoczne na mapie.",
+    "en": "PRO businesses are always visible on the map.",
+    "is": "PRO-fyrirtæki sjást alltaf á kortinu.",
+    "de": "PRO-Firmen sind immer auf der Karte zu sehen.",
+    "fr": "Les entreprises PRO sont toujours visibles sur la carte.",
+    "es": "Las empresas PRO se ven siempre en el mapa.",
+    "nb": "PRO-bedrifter er alltid synlige på kartet.",
+    "sv": "PRO-företag syns alltid på kartan."
   }
 }
