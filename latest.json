@@ -1,17 +1,17 @@
 {
-  "code": 129,
-  "name": "3.15",
-  "file": "VoffGo-3.15.apk",
-  "size": 1887303,
-  "sha256": "ac8ed898b391c1dfc102390271c1ee0a221aeb895aa1d664802897ae2d026679",
+  "code": 130,
+  "name": "3.16",
+  "file": "VoffGo-3.16.apk",
+  "size": 1899656,
+  "sha256": "55e8309bc401c5df61e9004f39fdc3bf5c828d2256edc20fd75ae07c80b4b836",
   "notes": {
-    "pl": "Jeden własny pies jest za darmo, więcej psów należy do Plusa. Psy udostępnione przez innych się nie liczą, a psy dodane wcześniej zostają.",
-    "en": "One dog of your own is free, more dogs are part of Plus. Dogs shared with you do not count, and dogs you already added stay.",
-    "is": "Einn eigin hundur er ókeypis, fleiri hundar tilheyra Plus. Hundar sem aðrir deila með þér teljast ekki með og hundar sem þú hefur þegar bætt við haldast.",
-    "de": "Ein eigener Hund ist kostenlos, weitere Hunde gehören zu Plus. Mit dir geteilte Hunde zählen nicht, und schon angelegte Hunde bleiben.",
-    "fr": "Un chien à toi est gratuit, les suivants font partie de Plus. Les chiens partagés avec toi ne comptent pas et ceux déjà ajoutés restent.",
-    "es": "Un perro propio es gratis; tener más es parte de Plus. Los perros que comparten contigo no cuentan y los que ya añadiste se quedan.",
-    "nb": "Én egen hund er gratis, flere hunder hører til Plus. Hunder som andre deler med deg, teller ikke, og hunder du alt har lagt til, blir værende.",
-    "sv": "En egen hund är gratis, fler hundar ingår i Plus. Hundar som andra delar med dig räknas inte, och hundar du redan lagt till finns kvar."
+    "pl": "Rok psa na jednym obrazku do udostępnienia: wszystkie trasy obok siebie. W Plus pełny raport miesiąca i roku oraz propozycje tras o wybranej długości.",
+    "en": "Your dog's year in one picture to share: every route side by side. In Plus: the full month and year report and suggested routes of the length you choose.",
+    "is": "Ár hundsins á einni mynd til að deila: allar leiðirnar hlið við hlið. Í Plus: full mánaðar- og ársskýrsla og tillögur að leiðum af þeirri lengd sem þú velur.",
+    "de": "Das Jahr deines Hundes in einem Bild zum Teilen: alle Routen nebeneinander. In Plus: der volle Monats- und Jahresbericht und Routenvorschläge in deiner Wunschlänge.",
+    "fr": "L’année de ton chien en une image à partager : tous les parcours côte à côte. Dans Plus : le bilan complet du mois et de l’année et des parcours proposés de la longueur voulue.",
+    "es": "El año de tu perro en una imagen para compartir: todas las rutas juntas. En Plus: el resumen completo del mes y del año y rutas propuestas de la distancia que elijas.",
+    "nb": "Hundens år i ett bilde å dele: alle rutene side om side. I Plus: full måneds- og årsrapport og ruteforslag med lengden du velger.",
+    "sv": "Hundens år i en bild att dela: alla rutter sida vid sida. I Plus: hela månads- och årsrapporten och ruttförslag med den längd du väljer."
   }
 }
