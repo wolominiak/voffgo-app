@@ -1,17 +1,17 @@
 {
-  "code": 141,
-  "name": "3.27",
-  "file": "VoffGo-3.27.apk",
+  "code": 142,
+  "name": "3.28",
+  "file": "VoffGo-3.28.apk",
   "size": 1907912,
-  "sha256": "ddb7dc85d1feabb112d6138a85f86023c501c2e94bea4cc7be6c79a72b3c75e7",
+  "sha256": "a0cb144491bd3da4fad889d2d5ba5afc024895855257df54351ae124827f7819",
   "notes": {
-    "pl": "Pokaż mnie na żywo jest teraz zawsze przed spacerem, gdy masz znajomych, i pamięta Twój ostatni wybór. Ustawienia widoczności są prostsze.",
-    "en": "Show me live is now always there before a walk once you have friends, and it remembers your last choice. Visibility settings are simpler.",
-    "is": "Sýna mig í beinni er nú alltaf til staðar fyrir göngutúr ef þú átt vini og man síðasta val þitt. Stillingar sýnileika eru einfaldari.",
-    "de": "Zeig mich live steht jetzt immer vor der Runde bereit, wenn du Freunde hast, und merkt sich deine letzte Wahl. Die Sichtbarkeit ist einfacher einzustellen.",
-    "fr": "Le partage en direct est toujours proposé avant une balade si tu as des amis, et il retient ton dernier choix. Les réglages de visibilité sont plus simples.",
-    "es": "Mostrarte en directo aparece siempre antes del paseo si tienes amigos y recuerda tu última elección. Los ajustes de visibilidad son más sencillos.",
-    "nb": "Direktevisning er nå alltid tilgjengelig før turen når du har venner, og husker ditt siste valg. Synlighet er enklere å stille inn.",
-    "sv": "Livevisning finns nu alltid före promenaden när du har vänner och minns ditt senaste val. Synligheten är enklare att ställa in."
+    "pl": "Pokaż mnie na żywo widać przed spacerem także wtedy, gdy nie masz jeszcze znajomych. Jedno dotknięcie prowadzi do dodania pierwszego.",
+    "en": "Show me live now appears before a walk even if you have no friends yet. One tap takes you to adding the first one.",
+    "is": "Sýna mig í beinni sést nú fyrir göngutúr þótt þú eigir enga vini enn. Ein snerting leiðir þig að því að bæta við þeim fyrsta.",
+    "de": "Die Live-Anzeige erscheint jetzt auch ohne Freunde vor der Runde. Ein Tippen führt dich zum Hinzufügen des ersten.",
+    "fr": "Le partage en direct apparaît avant la balade même sans amis. Un geste suffit pour ajouter le premier.",
+    "es": "La opción de mostrarte en directo aparece antes del paseo aunque aún no tengas amigos. Un toque te lleva a añadir el primero.",
+    "nb": "Direktevisning vises nå før turen selv om du ikke har venner ennå. Ett trykk tar deg til å legge til den første.",
+    "sv": "Livevisning syns nu före promenaden även om du inte har några vänner än. Ett tryck tar dig till att lägga till den första."
   }
 }
