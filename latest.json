@@ -1,17 +1,17 @@
 {
-  "code": 128,
-  "name": "3.14",
-  "file": "VoffGo-3.14.apk",
-  "size": 1883207,
-  "sha256": "431c54e59b4e6df03796323cb35019f8732cf3c5379d6ac7e5c63d424b206bdc",
+  "code": 129,
+  "name": "3.15",
+  "file": "VoffGo-3.15.apk",
+  "size": 1887303,
+  "sha256": "ac8ed898b391c1dfc102390271c1ee0a221aeb895aa1d664802897ae2d026679",
   "notes": {
-    "pl": "Mapa: firmy mogą same prowadzić swoje wizytówki. Zobaczysz zdjęcia, usługi, godziny i oferty, a w filtrach możesz pokazać tylko miejsca z ofertą.",
-    "en": "Map: businesses can now keep their own cards. See photos, services, opening hours and offers, and filter for places that have an offer.",
-    "is": "Kort: fyrirtæki geta nú séð um spjöldin sín sjálf. Skoðaðu myndir, þjónustu, opnunartíma og tilboð og síaðu eftir stöðum með tilboð.",
-    "de": "Karte: Betriebe können ihre Einträge jetzt selbst pflegen. Du siehst Fotos, Leistungen, Öffnungszeiten und Angebote und kannst nach Orten mit Angebot filtern.",
-    "fr": "Carte : les entreprises peuvent maintenant gérer leur fiche. Photos, services, horaires et offres, avec un filtre pour les lieux qui ont une offre.",
-    "es": "Mapa: los negocios ya pueden gestionar su propia ficha. Fotos, servicios, horario y ofertas, con un filtro para ver solo sitios con oferta.",
-    "nb": "Kart: bedrifter kan nå holde sin egen oppføring oppdatert. Se bilder, tjenester, åpningstider og tilbud, og vis bare steder med tilbud.",
-    "sv": "Karta: företag kan nu sköta sin egen post. Se bilder, tjänster, öppettider och erbjudanden, och visa bara ställen med erbjudande."
+    "pl": "Jeden własny pies jest za darmo, więcej psów należy do Plusa. Psy udostępnione przez innych się nie liczą, a psy dodane wcześniej zostają.",
+    "en": "One dog of your own is free, more dogs are part of Plus. Dogs shared with you do not count, and dogs you already added stay.",
+    "is": "Einn eigin hundur er ókeypis, fleiri hundar tilheyra Plus. Hundar sem aðrir deila með þér teljast ekki með og hundar sem þú hefur þegar bætt við haldast.",
+    "de": "Ein eigener Hund ist kostenlos, weitere Hunde gehören zu Plus. Mit dir geteilte Hunde zählen nicht, und schon angelegte Hunde bleiben.",
+    "fr": "Un chien à toi est gratuit, les suivants font partie de Plus. Les chiens partagés avec toi ne comptent pas et ceux déjà ajoutés restent.",
+    "es": "Un perro propio es gratis; tener más es parte de Plus. Los perros que comparten contigo no cuentan y los que ya añadiste se quedan.",
+    "nb": "Én egen hund er gratis, flere hunder hører til Plus. Hunder som andre deler med deg, teller ikke, og hunder du alt har lagt til, blir værende.",
+    "sv": "En egen hund är gratis, fler hundar ingår i Plus. Hundar som andra delar med dig räknas inte, och hundar du redan lagt till finns kvar."
   }
 }
