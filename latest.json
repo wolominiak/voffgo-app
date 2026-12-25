@@ -1,17 +1,17 @@
 {
-  "code": 140,
-  "name": "3.26",
-  "file": "VoffGo-3.26.apk",
+  "code": 141,
+  "name": "3.27",
+  "file": "VoffGo-3.27.apk",
   "size": 1907912,
-  "sha256": "327750a2f9f709104e30c1818d5380954ce60640dcfdb48be6e98b5345e60dd0",
+  "sha256": "ddb7dc85d1feabb112d6138a85f86023c501c2e94bea4cc7be6c79a72b3c75e7",
   "notes": {
-    "pl": "Na mapie są też zwykłe kosze uliczne. Podczas spaceru widać je od razu, a na Mapie włączysz je pod ikoną pinezki.",
-    "en": "The map now has ordinary street bins too. You see them during walks, and on the Map tab you switch them on under the pin icon.",
-    "is": "Venjulegar ruslafötur eru nú líka á kortinu. Þær sjást í göngutúrum og á kortaflipanum kveikirðu á þeim undir nálartákninu.",
-    "de": "Die Karte zeigt jetzt auch normale Mülleimer. Beim Spaziergang siehst du sie sofort, auf der Karte schaltest du sie über das Nadelsymbol ein.",
-    "fr": "La carte montre aussi les poubelles de rue. Tu les vois pendant les balades, et sur la Carte tu les actives avec l’icône d’épingle.",
-    "es": "El mapa muestra también las papeleras de la calle. Las ves durante los paseos y en el Mapa las activas con el icono del pin.",
-    "nb": "Kartet viser nå også vanlige søppelbøtter. Du ser dem på tur, og på Kart slår du dem på under nåleikonet.",
-    "sv": "Kartan visar nu också vanliga papperskorgar. Du ser dem på promenaden, och på Karta slår du på dem under nålikonen."
+    "pl": "Pokaż mnie na żywo jest teraz zawsze przed spacerem, gdy masz znajomych, i pamięta Twój ostatni wybór. Ustawienia widoczności są prostsze.",
+    "en": "Show me live is now always there before a walk once you have friends, and it remembers your last choice. Visibility settings are simpler.",
+    "is": "Sýna mig í beinni er nú alltaf til staðar fyrir göngutúr ef þú átt vini og man síðasta val þitt. Stillingar sýnileika eru einfaldari.",
+    "de": "Zeig mich live steht jetzt immer vor der Runde bereit, wenn du Freunde hast, und merkt sich deine letzte Wahl. Die Sichtbarkeit ist einfacher einzustellen.",
+    "fr": "Le partage en direct est toujours proposé avant une balade si tu as des amis, et il retient ton dernier choix. Les réglages de visibilité sont plus simples.",
+    "es": "Mostrarte en directo aparece siempre antes del paseo si tienes amigos y recuerda tu última elección. Los ajustes de visibilidad son más sencillos.",
+    "nb": "Direktevisning er nå alltid tilgjengelig før turen når du har venner, og husker ditt siste valg. Synlighet er enklere å stille inn.",
+    "sv": "Livevisning finns nu alltid före promenaden när du har vänner och minns ditt senaste val. Synligheten är enklare att ställa in."
   }
 }
