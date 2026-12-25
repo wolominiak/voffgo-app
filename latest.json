@@ -1,17 +1,17 @@
 {
-  "code": 130,
-  "name": "3.16",
-  "file": "VoffGo-3.16.apk",
+  "code": 131,
+  "name": "3.17",
+  "file": "VoffGo-3.17.apk",
   "size": 1899656,
-  "sha256": "55e8309bc401c5df61e9004f39fdc3bf5c828d2256edc20fd75ae07c80b4b836",
+  "sha256": "aa6fa0c14faa6f13aeaf44d7525ba4c1eb8aa9af6f66c11e9c87dc5d1faced01",
   "notes": {
-    "pl": "Rok psa na jednym obrazku do udostępnienia: wszystkie trasy obok siebie. W Plus pełny raport miesiąca i roku oraz propozycje tras o wybranej długości.",
-    "en": "Your dog's year in one picture to share: every route side by side. In Plus: the full month and year report and suggested routes of the length you choose.",
-    "is": "Ár hundsins á einni mynd til að deila: allar leiðirnar hlið við hlið. Í Plus: full mánaðar- og ársskýrsla og tillögur að leiðum af þeirri lengd sem þú velur.",
-    "de": "Das Jahr deines Hundes in einem Bild zum Teilen: alle Routen nebeneinander. In Plus: der volle Monats- und Jahresbericht und Routenvorschläge in deiner Wunschlänge.",
-    "fr": "L’année de ton chien en une image à partager : tous les parcours côte à côte. Dans Plus : le bilan complet du mois et de l’année et des parcours proposés de la longueur voulue.",
-    "es": "El año de tu perro en una imagen para compartir: todas las rutas juntas. En Plus: el resumen completo del mes y del año y rutas propuestas de la distancia que elijas.",
-    "nb": "Hundens år i ett bilde å dele: alle rutene side om side. I Plus: full måneds- og årsrapport og ruteforslag med lengden du velger.",
-    "sv": "Hundens år i en bild att dela: alla rutter sida vid sida. I Plus: hela månads- och årsrapporten och ruttförslag med den längd du väljer."
+    "pl": "Propozycje tras: 2, 3, 4, 5, 8 i 10 km albo własna długość od 1 do 20 km. Długie pętle są bardziej okrągłe.",
+    "en": "Suggested routes: 2, 3, 4, 5, 8 and 10 km, or your own length from 1 to 20 km. Long loops are rounder.",
+    "is": "Tillögur að leiðum: 2, 3, 4, 5, 8 og 10 km eða eigin lengd frá 1 til 20 km. Langir hringir eru jafnari.",
+    "de": "Routenvorschläge: 2, 3, 4, 5, 8 und 10 km oder eine eigene Länge von 1 bis 20 km. Lange Runden sind runder.",
+    "fr": "Parcours proposés : 2, 3, 4, 5, 8 et 10 km, ou ta propre longueur de 1 à 20 km. Les longues boucles sont plus rondes.",
+    "es": "Rutas propuestas: 2, 3, 4, 5, 8 y 10 km, o tu propia distancia de 1 a 20 km. Los recorridos largos son más redondos.",
+    "nb": "Ruteforslag: 2, 3, 4, 5, 8 og 10 km, eller egen lengde fra 1 til 20 km. Lange runder er rundere.",
+    "sv": "Ruttförslag: 2, 3, 4, 5, 8 och 10 km, eller egen längd från 1 till 20 km. Långa rundor är rundare."
   }
 }
