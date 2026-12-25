@@ -1,17 +1,17 @@
 {
-  "code": 139,
-  "name": "3.25",
-  "file": "VoffGo-3.25.apk",
+  "code": 140,
+  "name": "3.26",
+  "file": "VoffGo-3.26.apk",
   "size": 1907912,
-  "sha256": "18ce6fcd63e9088ad668c1acdeba3f38005f3c1eee4e03b3c36c8331dc7f0cbd",
+  "sha256": "327750a2f9f709104e30c1818d5380954ce60640dcfdb48be6e98b5345e60dd0",
   "notes": {
-    "pl": "Weterynarze, sklepy i usługi są znowu na mapie. Filtr ofert, który ukrywał prawie wszystko, na razie znika.",
-    "en": "Vets, shops and services are back on the map. The offers filter, which hid almost everything, is gone for now.",
-    "is": "Dýralæknar, búðir og þjónusta eru aftur á kortinu. Tilboðssían, sem faldi næstum allt, er tekin út í bili.",
-    "de": "Tierärzte, Geschäfte und Dienste sind zurück auf der Karte. Der Angebotsfilter, der fast alles verbarg, fällt vorerst weg.",
-    "fr": "Vétérinaires, boutiques et services sont de retour sur la carte. Le filtre des offres, qui masquait presque tout, disparaît pour l’instant.",
-    "es": "Veterinarios, tiendas y servicios vuelven al mapa. El filtro de ofertas, que ocultaba casi todo, desaparece por ahora.",
-    "nb": "Veterinærer, butikker og tjenester er tilbake på kartet. Tilbudsfilteret, som skjulte nesten alt, er borte inntil videre.",
-    "sv": "Veterinärer, butiker och tjänster är tillbaka på kartan. Erbjudandefiltret, som dolde nästan allt, är borta tills vidare."
+    "pl": "Na mapie są też zwykłe kosze uliczne. Podczas spaceru widać je od razu, a na Mapie włączysz je pod ikoną pinezki.",
+    "en": "The map now has ordinary street bins too. You see them during walks, and on the Map tab you switch them on under the pin icon.",
+    "is": "Venjulegar ruslafötur eru nú líka á kortinu. Þær sjást í göngutúrum og á kortaflipanum kveikirðu á þeim undir nálartákninu.",
+    "de": "Die Karte zeigt jetzt auch normale Mülleimer. Beim Spaziergang siehst du sie sofort, auf der Karte schaltest du sie über das Nadelsymbol ein.",
+    "fr": "La carte montre aussi les poubelles de rue. Tu les vois pendant les balades, et sur la Carte tu les actives avec l’icône d’épingle.",
+    "es": "El mapa muestra también las papeleras de la calle. Las ves durante los paseos y en el Mapa las activas con el icono del pin.",
+    "nb": "Kartet viser nå også vanlige søppelbøtter. Du ser dem på tur, og på Kart slår du dem på under nåleikonet.",
+    "sv": "Kartan visar nu också vanliga papperskorgar. Du ser dem på promenaden, och på Karta slår du på dem under nålikonen."
   }
 }
