@@ -1,17 +1,17 @@
 {
-  "code": 137,
-  "name": "3.23",
-  "file": "VoffGo-3.23.apk",
-  "size": 1903816,
-  "sha256": "953e181ca582f3bc6617b8c6e73b483fc42f828c8abef9bb546201bbefb5eea6",
+  "code": 138,
+  "name": "3.24",
+  "file": "VoffGo-3.24.apk",
+  "size": 1907912,
+  "sha256": "ccdc92305240efc52315c4837d88251e99e9c89038806b049af253e00b515837",
   "notes": {
-    "pl": "Na mapie od razu widać weterynarzy, sklepy i usługi. Włączysz je lub wyłączysz pod ikoną pinezki.",
-    "en": "Vets, shops and services now show on the map from the start. Switch them on or off under the pin icon.",
-    "is": "Dýralæknar, búðir og þjónusta sjást nú strax á kortinu. Kveiktu eða slökktu undir nálartákninu.",
-    "de": "Tierärzte, Geschäfte und Dienste sind jetzt gleich auf der Karte. Über das Nadelsymbol schaltest du sie ein oder aus.",
-    "fr": "Vétérinaires, boutiques et services sont visibles d’emblée sur la carte. Active-les ou non avec l’icône d’épingle.",
-    "es": "Veterinarios, tiendas y servicios se ven ya en el mapa desde el principio. Actívalos o desactívalos con el icono del pin.",
-    "nb": "Veterinærer, butikker og tjenester vises nå på kartet fra starten. Slå dem av eller på under nålikonet.",
-    "sv": "Veterinärer, butiker och tjänster syns nu på kartan från början. Slå på eller av dem under nålikonen."
+    "pl": "Weterynarze, sklepy i usługi wracają na mapę. Gdy filtr coś ukrywa, mapa o tym mówi, a jedno dotknięcie pokazuje wszystko.",
+    "en": "Vets, shops and services are back on the map. When a filter hides something, the map tells you and one tap shows it all.",
+    "is": "Dýralæknar, búðir og þjónusta eru aftur á kortinu. Ef sía felur eitthvað segir kortið frá því og ein snerting sýnir allt.",
+    "de": "Tierärzte, Geschäfte und Dienste sind zurück auf der Karte. Verbirgt ein Filter etwas, sagt es die Karte, und ein Tippen zeigt alles.",
+    "fr": "Vétérinaires, boutiques et services sont de retour sur la carte. Si un filtre masque des lieux, la carte le dit et un geste les affiche.",
+    "es": "Veterinarios, tiendas y servicios vuelven al mapa. Si un filtro oculta algo, el mapa lo dice y un toque lo muestra todo.",
+    "nb": "Veterinærer, butikker og tjenester er tilbake på kartet. Skjuler et filter noe, sier kartet fra, og ett trykk viser alt.",
+    "sv": "Veterinärer, butiker och tjänster är tillbaka på kartan. Om ett filter döljer något säger kartan till, och ett tryck visar allt."
   }
 }
