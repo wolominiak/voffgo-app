@@ -1,0 +1,29 @@
+# VoffGo: wgrywa same zwykle kosze uliczne z plikow pobranych juz przez workflow Places, bez ponownego pobierania map.
+# Podaj numer przebiegu Places. Najpierw trzeba uruchomic 034_street_bins.sql w Supabase. Pliki z przebiegu sa trzymane 3 dni.
+name: Bins
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Numer przebiegu Places'
+        required: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: places-*
+          path: out
+          merge-multiple: true
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - run: ls out | head -50
+      - run: python3 places/bins_up.py "gh${{ inputs.run_id }}" out/*.bins.gz
+        env:
+          SUPABASE_URL: https://zlgpkwtfrqgukpwnntjv.supabase.co
+          SUPABASE_SECRET: ${{ secrets.SUPABASE_SECRET }}

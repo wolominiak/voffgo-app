@@ -15,10 +15,11 @@ one() {  # one .osm.pbf url -> out/<name>.jsonl.gz
   local url=$1 name=$2
   echo "== $name $url ($(( $(size "$url") / 1000000 )) MB)"
   get "$url" -o r.pbf
-  osmium tags-filter r.pbf nwr/leisure=dog_park n/waste n/vending=excrement_bags nwr/amenity=watering_place,drinking_water,veterinary,animal_boarding,dog_toilet,animal_training,animal_shelter nwr/shop=pet,pet_grooming nwr/dog r/boundary=national_park,protected_area w/boundary=national_park,protected_area nwr/leisure=nature_reserve -o f.pbf --overwrite
+  osmium tags-filter r.pbf nwr/leisure=dog_park n/waste n/vending=excrement_bags nwr/amenity=watering_place,drinking_water,veterinary,animal_boarding,dog_toilet,animal_training,animal_shelter nwr/shop=pet,pet_grooming nwr/dog n/amenity=waste_basket r/boundary=national_park,protected_area w/boundary=national_park,protected_area nwr/leisure=nature_reserve -o f.pbf --overwrite
   rm -f r.pbf
   osmium export f.pbf -f geojsonseq --add-unique-id=type_id -x print_record_separator=false -o f.geojsonseq --overwrite 2>/dev/null
   python3 "$D/extract.py" < f.geojsonseq | gzip > "$OUT/$name.jsonl.gz"
+  python3 "$D/bins.py" < f.geojsonseq | gzip > "$OUT/$name.bins.gz"
   python3 "$D/areas.py" < f.geojsonseq | gzip > "$OUT/$name.areas.gz"
   echo "$name: $(zcat "$OUT/$name.jsonl.gz" | wc -l) miejsc, $(zcat "$OUT/$name.areas.gz" | wc -l) obszarow"
   rm -f f.pbf f.geojsonseq
