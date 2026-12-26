@@ -1,17 +1,17 @@
 {
-  "code": 148,
-  "name": "3.34",
-  "file": "VoffGo-3.34.apk",
+  "code": 149,
+  "name": "3.35",
+  "file": "VoffGo-3.35.apk",
   "size": 1912008,
-  "sha256": "558e7ff779527b441cb8c444f0b12724190bd20e58684a5b10a8915fa96210ce",
+  "sha256": "2f8e1713856e88bbb1087430a6092c66cd9373ad9ad388af500fe3e7b1325a5d",
   "notes": {
-    "pl": "Wszystkie kosze na mapie wyglądają tak samo i każdego można dotknąć. Podczas spaceru dodasz miejsce jednym dotknięciem.",
-    "en": "All bins on the map look the same and you can tap any of them. During a walk you add a place with one tap.",
-    "is": "Allar ruslafötur á kortinu líta eins út og hægt er að snerta þær allar. Í göngutúr bætirðu við stað með einni snertingu.",
-    "de": "Alle Mülleimer auf der Karte sehen gleich aus und lassen sich antippen. Beim Spaziergang fügst du einen Ort mit einem Tippen hinzu.",
-    "fr": "Toutes les poubelles de la carte se ressemblent et s’ouvrent d’un geste. Pendant une balade, tu ajoutes un lieu en un geste.",
-    "es": "Todas las papeleras del mapa se ven igual y puedes tocar cualquiera. Durante el paseo añades un lugar con un toque.",
-    "nb": "Alle søppelbøtter på kartet ser like ut, og du kan trykke på dem. På tur legger du til et sted med ett trykk.",
-    "sv": "Alla papperskorgar på kartan ser likadana ut och går att trycka på. Under promenaden lägger du till en plats med ett tryck."
+    "pl": "Miejsce dodane przez pomyłkę usuniesz także podczas spaceru: dotknij jego znaczka na mapie. Na Cofnij masz teraz więcej czasu.",
+    "en": "You can now remove a place added by mistake during a walk too: tap its pin on the map. Undo also stays longer.",
+    "is": "Nú geturðu líka eytt stað sem bætt var við fyrir mistök í göngutúr: snertu merkið á kortinu. Afturkalla sést líka lengur.",
+    "de": "Einen versehentlich hinzugefügten Ort löschst du jetzt auch beim Spaziergang: Tippe auf sein Zeichen auf der Karte. Rückgängig bleibt länger sichtbar.",
+    "fr": "Un lieu ajouté par erreur se supprime aussi pendant la balade : touche son repère sur la carte. Le bouton d’annulation reste plus longtemps.",
+    "es": "Un lugar añadido por error se puede quitar también durante el paseo: toca su marca en el mapa. La opción de deshacer dura más.",
+    "nb": "Et sted lagt til ved en feil kan nå fjernes også på tur: trykk på merket på kartet. Angre vises også lenger.",
+    "sv": "En plats som lagts till av misstag kan nu tas bort även under promenaden: tryck på dess märke på kartan. Ångra syns också längre."
   }
 }
