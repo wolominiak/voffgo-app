@@ -1,17 +1,17 @@
 {
-  "code": 150,
-  "name": "3.36",
-  "file": "VoffGo-3.36.apk",
-  "size": 1912008,
-  "sha256": "74f27a563d3bfe5fe71f9b502acbe7865d22af014f19001f8bf1036eb816f4f3",
+  "code": 151,
+  "name": "3.37",
+  "file": "VoffGo-3.37.apk",
+  "size": 1916169,
+  "sha256": "5f33384953ac3d63d9ab083a29149c96e1192258359e5b84281f74c18d91128d",
   "notes": {
-    "pl": "Właściciel przejmie wizytówkę każdej firmy na mapie, a teraz także schroniska: dotknij miejsca i wybierz zarządzanie.",
-    "en": "Owners can now manage the card of any business on the map, and shelters too: tap the place and choose to manage it.",
-    "is": "Eigendur geta nú séð um spjald allra fyrirtækja á kortinu og athvarfa líka: snertu staðinn og veldu að sjá um hann.",
-    "de": "Inhaber können jetzt die Karte jedes Betriebs auf der Karte verwalten, auch Tierheime: Ort antippen und Verwalten wählen.",
-    "fr": "Les propriétaires peuvent gérer la fiche de chaque commerce de la carte, et les refuges aussi : touche le lieu et choisis de le gérer.",
-    "es": "Los propietarios ya pueden gestionar la ficha de cualquier negocio del mapa, también los refugios: toca el lugar y elige gestionarlo.",
-    "nb": "Eiere kan nå styre kortet til alle bedrifter på kartet, også dyrehjem: trykk på stedet og velg å administrere det.",
-    "sv": "Ägare kan nu sköta kortet för alla företag på kartan, även hundhem: tryck på platsen och välj att hantera den."
+    "pl": "Z kontem kopię w chmurze mają teraz także plany biegowe, własne interwały, zaplanowana trasa, przypomnienia i ustawienia. Na nowym telefonie wszystko wraca po zalogowaniu.",
+    "en": "With an account, your running plans, own intervals, planned route, reminders and settings now have a cloud copy too. On a new phone everything comes back when you sign in.",
+    "is": "Með aðgangi eiga hlaupaáætlanir, eigin sprettir, skipulögð leið, áminningar og stillingar nú líka afrit í skýi. Í nýjum síma kemur allt aftur við innskráningu.",
+    "de": "Mit Konto haben jetzt auch Laufpläne, eigene Intervalle, die geplante Route, Erinnerungen und Einstellungen eine Kopie in der Cloud. Auf einem neuen Handy ist nach der Anmeldung alles wieder da.",
+    "fr": "Avec un compte, tes plans de course, intervalles, parcours prévu, rappels et réglages ont aussi une copie en ligne. Sur un nouveau téléphone, tout revient à la connexion.",
+    "es": "Con una cuenta, tus planes de carrera, intervalos, ruta planificada, recordatorios y ajustes también tienen copia en la nube. En un teléfono nuevo todo vuelve al iniciar sesión.",
+    "nb": "Med en konto har løpeplaner, egne intervaller, planlagt rute, påminnelser og innstillinger nå også en kopi i skyen. På en ny telefon er alt tilbake når du logger inn.",
+    "sv": "Med ett konto har löpplaner, egna intervaller, planerad rutt, påminnelser och inställningar nu också en kopia i molnet. På en ny telefon är allt tillbaka när du loggar in."
   }
 }
