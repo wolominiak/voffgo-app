@@ -1,17 +1,17 @@
 {
-  "code": 149,
-  "name": "3.35",
-  "file": "VoffGo-3.35.apk",
+  "code": 150,
+  "name": "3.36",
+  "file": "VoffGo-3.36.apk",
   "size": 1912008,
-  "sha256": "2f8e1713856e88bbb1087430a6092c66cd9373ad9ad388af500fe3e7b1325a5d",
+  "sha256": "74f27a563d3bfe5fe71f9b502acbe7865d22af014f19001f8bf1036eb816f4f3",
   "notes": {
-    "pl": "Miejsce dodane przez pomyłkę usuniesz także podczas spaceru: dotknij jego znaczka na mapie. Na Cofnij masz teraz więcej czasu.",
-    "en": "You can now remove a place added by mistake during a walk too: tap its pin on the map. Undo also stays longer.",
-    "is": "Nú geturðu líka eytt stað sem bætt var við fyrir mistök í göngutúr: snertu merkið á kortinu. Afturkalla sést líka lengur.",
-    "de": "Einen versehentlich hinzugefügten Ort löschst du jetzt auch beim Spaziergang: Tippe auf sein Zeichen auf der Karte. Rückgängig bleibt länger sichtbar.",
-    "fr": "Un lieu ajouté par erreur se supprime aussi pendant la balade : touche son repère sur la carte. Le bouton d’annulation reste plus longtemps.",
-    "es": "Un lugar añadido por error se puede quitar también durante el paseo: toca su marca en el mapa. La opción de deshacer dura más.",
-    "nb": "Et sted lagt til ved en feil kan nå fjernes også på tur: trykk på merket på kartet. Angre vises også lenger.",
-    "sv": "En plats som lagts till av misstag kan nu tas bort även under promenaden: tryck på dess märke på kartan. Ångra syns också längre."
+    "pl": "Właściciel przejmie wizytówkę każdej firmy na mapie, a teraz także schroniska: dotknij miejsca i wybierz zarządzanie.",
+    "en": "Owners can now manage the card of any business on the map, and shelters too: tap the place and choose to manage it.",
+    "is": "Eigendur geta nú séð um spjald allra fyrirtækja á kortinu og athvarfa líka: snertu staðinn og veldu að sjá um hann.",
+    "de": "Inhaber können jetzt die Karte jedes Betriebs auf der Karte verwalten, auch Tierheime: Ort antippen und Verwalten wählen.",
+    "fr": "Les propriétaires peuvent gérer la fiche de chaque commerce de la carte, et les refuges aussi : touche le lieu et choisis de le gérer.",
+    "es": "Los propietarios ya pueden gestionar la ficha de cualquier negocio del mapa, también los refugios: toca el lugar y elige gestionarlo.",
+    "nb": "Eiere kan nå styre kortet til alle bedrifter på kartet, også dyrehjem: trykk på stedet og velg å administrere det.",
+    "sv": "Ägare kan nu sköta kortet för alla företag på kartan, även hundhem: tryck på platsen och välj att hantera den."
   }
 }
