@@ -1,17 +1,17 @@
 {
-  "code": 145,
-  "name": "3.31",
-  "file": "VoffGo-3.31.apk",
+  "code": 146,
+  "name": "3.32",
+  "file": "VoffGo-3.32.apk",
   "size": 1912008,
-  "sha256": "8bc404a98dd97ef5babc948838ab458661f386cfc9a032e45311f29cd57a4102",
+  "sha256": "540831d639adc51e162248e952f6b8e063437ef1d87ad6235be02cc59f0c91a1",
   "notes": {
-    "pl": "Dodając miejsce, wybierasz teraz po prostu Kosz, bez zastanawiania się, jaki to rodzaj.",
-    "en": "When you add a place, you now simply choose Bin, whatever kind it is.",
-    "is": "Þegar þú bætir við stað velurðu nú einfaldlega Ruslafata, sama af hvaða gerð hún er.",
-    "de": "Beim Hinzufügen eines Ortes wählst du jetzt einfach Mülleimer, egal welcher Art.",
-    "fr": "En ajoutant un lieu, tu choisis maintenant simplement Poubelle, quel que soit son type.",
-    "es": "Al añadir un lugar, ahora eliges simplemente Papelera, sea del tipo que sea.",
-    "nb": "Når du legger til et sted, velger du nå bare Søppelbøtte, uansett type.",
-    "sv": "När du lägger till en plats väljer du nu bara Papperskorg, oavsett typ."
+    "pl": "Dodawanie miejsca jest czytelniejsze: rodzaje są w pełnych kolorach, a wybrany wyraźnie zaznaczony.",
+    "en": "Adding a place is clearer: the kinds are in full colour and the chosen one stands out.",
+    "is": "Skýrara er að bæta við stað: tegundirnar eru í fullum lit og sú valda sker sig úr.",
+    "de": "Einen Ort hinzuzufügen ist übersichtlicher: Die Arten haben volle Farben, und die gewählte ist deutlich markiert.",
+    "fr": "Ajouter un lieu est plus clair : les types sont en pleine couleur et celui choisi ressort bien.",
+    "es": "Añadir un lugar es más claro: los tipos tienen todo su color y el elegido destaca.",
+    "nb": "Det er tydeligere å legge til et sted: typene har full farge, og den valgte skiller seg ut.",
+    "sv": "Det är tydligare att lägga till en plats: typerna har full färg och den valda syns tydligt."
   }
 }
