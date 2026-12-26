@@ -1,17 +1,17 @@
 {
-  "code": 147,
-  "name": "3.33",
-  "file": "VoffGo-3.33.apk",
+  "code": 148,
+  "name": "3.34",
+  "file": "VoffGo-3.34.apk",
   "size": 1912008,
-  "sha256": "c23773190c204aace8794338ad72de4ca37e7e1cdbbc38ccc1227f34708ed817",
+  "sha256": "558e7ff779527b441cb8c444f0b12724190bd20e58684a5b10a8915fa96210ce",
   "notes": {
-    "pl": "Podczas spaceru dodasz miejsce jednym dotknięciem: kosz, woreczki, wodę, wybieg albo zagrożenie. Zapisze się tam, gdzie stoisz.",
-    "en": "During a walk you can add a place with one tap: a bin, bags, water, a dog park or a danger. It is saved where you stand.",
-    "is": "Í göngutúr geturðu bætt við stað með einni snertingu: ruslafötu, pokum, vatni, hundagerði eða hættu. Hann vistast þar sem þú stendur.",
-    "de": "Beim Spaziergang fügst du einen Ort mit einem Tippen hinzu: Mülleimer, Beutel, Wasser, Hundewiese oder Gefahr. Gespeichert wird er dort, wo du stehst.",
-    "fr": "Pendant une balade, ajoute un lieu d’un geste : poubelle, sachets, eau, parc à chiens ou danger. Il est enregistré là où tu te trouves.",
-    "es": "Durante el paseo añades un lugar con un toque: papelera, bolsas, agua, parque canino o peligro. Se guarda donde estás.",
-    "nb": "På tur kan du legge til et sted med ett trykk: søppelbøtte, poser, vann, hundepark eller fare. Det lagres der du står.",
-    "sv": "Under promenaden lägger du till en plats med ett tryck: papperskorg, påsar, vatten, hundrastgård eller fara. Den sparas där du står."
+    "pl": "Wszystkie kosze na mapie wyglądają tak samo i każdego można dotknąć. Podczas spaceru dodasz miejsce jednym dotknięciem.",
+    "en": "All bins on the map look the same and you can tap any of them. During a walk you add a place with one tap.",
+    "is": "Allar ruslafötur á kortinu líta eins út og hægt er að snerta þær allar. Í göngutúr bætirðu við stað með einni snertingu.",
+    "de": "Alle Mülleimer auf der Karte sehen gleich aus und lassen sich antippen. Beim Spaziergang fügst du einen Ort mit einem Tippen hinzu.",
+    "fr": "Toutes les poubelles de la carte se ressemblent et s’ouvrent d’un geste. Pendant une balade, tu ajoutes un lieu en un geste.",
+    "es": "Todas las papeleras del mapa se ven igual y puedes tocar cualquiera. Durante el paseo añades un lugar con un toque.",
+    "nb": "Alle søppelbøtter på kartet ser like ut, og du kan trykke på dem. På tur legger du til et sted med ett trykk.",
+    "sv": "Alla papperskorgar på kartan ser likadana ut och går att trycka på. Under promenaden lägger du till en plats med ett tryck."
   }
 }
