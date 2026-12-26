@@ -1,17 +1,17 @@
 {
-  "code": 143,
-  "name": "3.29",
-  "file": "VoffGo-3.29.apk",
-  "size": 1907912,
-  "sha256": "4be265ec2c5e8681cf7a101f31fd6a60723d64f6b1ac93007c53cc4c3ca64ed8",
+  "code": 144,
+  "name": "3.30",
+  "file": "VoffGo-3.30.apk",
+  "size": 1912008,
+  "sha256": "769fce84c6b214bae5e6118186004ddd009c646f142b932cdef652119abf50d5",
   "notes": {
-    "pl": "Kosze to teraz jedna opcja na mapie. Psie kosze widać z daleka, a zwykłe po przybliżeniu.",
-    "en": "Bins are now one option on the map. Dog waste bins show from afar, ordinary ones when you zoom in.",
-    "is": "Ruslafötur eru nú einn valkostur á kortinu. Hundaskítsfötur sjást úr fjarlægð en venjulegar þegar þú þysjar inn.",
-    "de": "Mülleimer sind jetzt eine einzige Option auf der Karte. Hundekot-Behälter siehst du von Weitem, normale beim Hineinzoomen.",
-    "fr": "Les poubelles sont maintenant une seule option sur la carte. Celles pour crottes se voient de loin, les autres en zoomant.",
-    "es": "Las papeleras son ahora una sola opción en el mapa. Las de heces se ven de lejos y las normales al acercar.",
-    "nb": "Søppelbøtter er nå ett valg på kartet. Hundeposekasser vises på avstand, vanlige når du zoomer inn.",
-    "sv": "Papperskorgar är nu ett enda val på kartan. Hundbajskorgar syns på avstånd, vanliga när du zoomar in."
+    "pl": "Kosze widać teraz także z daleka: łączą się w liczby, a dotknięcie przybliża mapę w to miejsce.",
+    "en": "Bins now show from afar too: they join into counts, and a tap zooms in there.",
+    "is": "Ruslafötur sjást nú líka úr fjarlægð: þær sameinast í tölur og snerting þysjar þangað inn.",
+    "de": "Mülleimer siehst du jetzt auch von Weitem: Sie werden zu Zahlen zusammengefasst, und ein Tippen zoomt dorthin.",
+    "fr": "Les poubelles se voient aussi de loin : elles se regroupent en nombres, et un geste zoome à cet endroit.",
+    "es": "Las papeleras se ven ahora también de lejos: se agrupan en números y un toque acerca el mapa a ese lugar.",
+    "nb": "Søppelbøtter vises nå også på avstand: de samles i tall, og et trykk zoomer inn dit.",
+    "sv": "Papperskorgar syns nu även på avstånd: de samlas i siffror, och ett tryck zoomar in dit."
   }
 }
