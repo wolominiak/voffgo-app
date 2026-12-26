@@ -1,17 +1,17 @@
 {
-  "code": 142,
-  "name": "3.28",
-  "file": "VoffGo-3.28.apk",
+  "code": 143,
+  "name": "3.29",
+  "file": "VoffGo-3.29.apk",
   "size": 1907912,
-  "sha256": "a0cb144491bd3da4fad889d2d5ba5afc024895855257df54351ae124827f7819",
+  "sha256": "4be265ec2c5e8681cf7a101f31fd6a60723d64f6b1ac93007c53cc4c3ca64ed8",
   "notes": {
-    "pl": "Pokaż mnie na żywo widać przed spacerem także wtedy, gdy nie masz jeszcze znajomych. Jedno dotknięcie prowadzi do dodania pierwszego.",
-    "en": "Show me live now appears before a walk even if you have no friends yet. One tap takes you to adding the first one.",
-    "is": "Sýna mig í beinni sést nú fyrir göngutúr þótt þú eigir enga vini enn. Ein snerting leiðir þig að því að bæta við þeim fyrsta.",
-    "de": "Die Live-Anzeige erscheint jetzt auch ohne Freunde vor der Runde. Ein Tippen führt dich zum Hinzufügen des ersten.",
-    "fr": "Le partage en direct apparaît avant la balade même sans amis. Un geste suffit pour ajouter le premier.",
-    "es": "La opción de mostrarte en directo aparece antes del paseo aunque aún no tengas amigos. Un toque te lleva a añadir el primero.",
-    "nb": "Direktevisning vises nå før turen selv om du ikke har venner ennå. Ett trykk tar deg til å legge til den første.",
-    "sv": "Livevisning syns nu före promenaden även om du inte har några vänner än. Ett tryck tar dig till att lägga till den första."
+    "pl": "Kosze to teraz jedna opcja na mapie. Psie kosze widać z daleka, a zwykłe po przybliżeniu.",
+    "en": "Bins are now one option on the map. Dog waste bins show from afar, ordinary ones when you zoom in.",
+    "is": "Ruslafötur eru nú einn valkostur á kortinu. Hundaskítsfötur sjást úr fjarlægð en venjulegar þegar þú þysjar inn.",
+    "de": "Mülleimer sind jetzt eine einzige Option auf der Karte. Hundekot-Behälter siehst du von Weitem, normale beim Hineinzoomen.",
+    "fr": "Les poubelles sont maintenant une seule option sur la carte. Celles pour crottes se voient de loin, les autres en zoomant.",
+    "es": "Las papeleras son ahora una sola opción en el mapa. Las de heces se ven de lejos y las normales al acercar.",
+    "nb": "Søppelbøtter er nå ett valg på kartet. Hundeposekasser vises på avstand, vanlige når du zoomer inn.",
+    "sv": "Papperskorgar är nu ett enda val på kartan. Hundbajskorgar syns på avstånd, vanliga när du zoomar in."
   }
 }
