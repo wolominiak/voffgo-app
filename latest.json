@@ -1,17 +1,17 @@
 {
-  "code": 144,
-  "name": "3.30",
-  "file": "VoffGo-3.30.apk",
+  "code": 145,
+  "name": "3.31",
+  "file": "VoffGo-3.31.apk",
   "size": 1912008,
-  "sha256": "769fce84c6b214bae5e6118186004ddd009c646f142b932cdef652119abf50d5",
+  "sha256": "8bc404a98dd97ef5babc948838ab458661f386cfc9a032e45311f29cd57a4102",
   "notes": {
-    "pl": "Kosze widać teraz także z daleka: łączą się w liczby, a dotknięcie przybliża mapę w to miejsce.",
-    "en": "Bins now show from afar too: they join into counts, and a tap zooms in there.",
-    "is": "Ruslafötur sjást nú líka úr fjarlægð: þær sameinast í tölur og snerting þysjar þangað inn.",
-    "de": "Mülleimer siehst du jetzt auch von Weitem: Sie werden zu Zahlen zusammengefasst, und ein Tippen zoomt dorthin.",
-    "fr": "Les poubelles se voient aussi de loin : elles se regroupent en nombres, et un geste zoome à cet endroit.",
-    "es": "Las papeleras se ven ahora también de lejos: se agrupan en números y un toque acerca el mapa a ese lugar.",
-    "nb": "Søppelbøtter vises nå også på avstand: de samles i tall, og et trykk zoomer inn dit.",
-    "sv": "Papperskorgar syns nu även på avstånd: de samlas i siffror, och ett tryck zoomar in dit."
+    "pl": "Dodając miejsce, wybierasz teraz po prostu Kosz, bez zastanawiania się, jaki to rodzaj.",
+    "en": "When you add a place, you now simply choose Bin, whatever kind it is.",
+    "is": "Þegar þú bætir við stað velurðu nú einfaldlega Ruslafata, sama af hvaða gerð hún er.",
+    "de": "Beim Hinzufügen eines Ortes wählst du jetzt einfach Mülleimer, egal welcher Art.",
+    "fr": "En ajoutant un lieu, tu choisis maintenant simplement Poubelle, quel que soit son type.",
+    "es": "Al añadir un lugar, ahora eliges simplemente Papelera, sea del tipo que sea.",
+    "nb": "Når du legger til et sted, velger du nå bare Søppelbøtte, uansett type.",
+    "sv": "När du lägger till en plats väljer du nu bara Papperskorg, oavsett typ."
   }
 }
