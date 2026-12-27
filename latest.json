@@ -1,17 +1,17 @@
 {
-  "code": 154,
-  "name": "3.40",
-  "file": "VoffGo-3.40.apk",
+  "code": 155,
+  "name": "3.41",
+  "file": "VoffGo-3.41.apk",
   "size": 2080009,
-  "sha256": "1772bb9d1719a56f9626ab3b3ac9e5fde4dac6346c2af1df82fda245035d9a66",
+  "sha256": "565b9c0e0d44fa008e2d5550cf73e48c655230a80f0e920f9c117a130b2bf2ce",
   "notes": {
-    "pl": "Zdjęcie, chip i dokumenty psa nie znikają już z chmury, gdy zalogujesz się w starszej wersji aplikacji.",
-    "en": "Your dog’s photo, chip and documents no longer disappear from the cloud when you sign in with an older version of the app.",
-    "is": "Mynd, örmerki og skjöl hundsins hverfa ekki lengur úr skýinu þegar þú skráir þig inn í eldri útgáfu appsins.",
-    "de": "Foto, Chip und Dokumente deines Hundes verschwinden nicht mehr aus der Cloud, wenn du dich in einer älteren Version anmeldest.",
-    "fr": "La photo, la puce et les documents de ton chien ne disparaissent plus du cloud si tu te connectes avec une ancienne version.",
-    "es": "La foto, el chip y los documentos de tu perro ya no desaparecen de la nube al iniciar sesión con una versión anterior.",
-    "nb": "Bildet, chippen og dokumentene til hunden forsvinner ikke lenger fra skyen når du logger inn med en eldre versjon.",
-    "sv": "Hundens foto, chip och dokument försvinner inte längre från molnet när du loggar in med en äldre version."
+    "pl": "Naprawione: zdjęcia psów i spacerów wracają z chmury po zalogowaniu na nowym telefonie.",
+    "en": "Fixed: photos of dogs and walks come back from the cloud when you sign in on a new phone.",
+    "is": "Lagað: myndir af hundum og göngum koma aftur úr skýinu þegar þú skráir þig inn í nýjum síma.",
+    "de": "Behoben: Fotos von Hunden und Runden kommen nach der Anmeldung auf einem neuen Handy aus der Cloud zurück.",
+    "fr": "Corrigé : les photos des chiens et des balades reviennent du cloud quand tu te connectes sur un nouveau téléphone.",
+    "es": "Corregido: las fotos de perros y paseos vuelven de la nube al iniciar sesión en un teléfono nuevo.",
+    "nb": "Rettet: bilder av hunder og turer kommer tilbake fra skyen når du logger inn på en ny telefon.",
+    "sv": "Åtgärdat: foton av hundar och promenader kommer tillbaka från molnet när du loggar in på en ny telefon."
   }
 }
