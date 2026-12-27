@@ -1,17 +1,17 @@
 {
-  "code": 156,
-  "name": "3.42",
-  "file": "VoffGo-3.42.apk",
+  "code": 157,
+  "name": "3.43",
+  "file": "VoffGo-3.43.apk",
   "size": 2080009,
-  "sha256": "b6b326a049efd31d9c643b04502496692c0ad628f3582f407525b5d8679f61df",
+  "sha256": "a43693b6e6073c70b172069cddf7b0e5cc9157bbf7460d1d882839806d560713",
   "notes": {
-    "pl": "Gdy sklep nie odda cen Plusa, aplikacja mówi o tym i pozwala spróbować ponownie.",
-    "en": "When the store does not return the Plus prices, the app says so and lets you try again.",
-    "is": "Ef verslunin skilar ekki verði á Plus lætur appið vita og þú getur reynt aftur.",
-    "de": "Wenn der Store keine Plus-Preise liefert, sagt die App das und du kannst es erneut versuchen.",
-    "fr": "Si le store ne renvoie pas les prix de Plus, l’appli l’indique et tu peux réessayer.",
-    "es": "Si la tienda no devuelve los precios de Plus, la app lo indica y puedes reintentarlo.",
-    "nb": "Når butikken ikke gir prisene på Plus, sier appen fra, og du kan prøve igjen.",
-    "sv": "När butiken inte lämnar priserna för Plus säger appen till och du kan försöka igen."
+    "pl": "Po anulowaniu abonamentu w sklepie aplikacja od razu pokazuje, że już się nie odnowi.",
+    "en": "After you cancel the subscription in the store, the app shows right away that it will not renew.",
+    "is": "Þegar þú segir upp áskriftinni í versluninni sýnir appið strax að hún endurnýjast ekki.",
+    "de": "Wenn du das Abo im Store kündigst, zeigt die App sofort, dass es sich nicht verlängert.",
+    "fr": "Quand tu annules l’abonnement dans le store, l’appli indique aussitôt qu’il ne sera pas renouvelé.",
+    "es": "Al cancelar la suscripción en la tienda, la app muestra enseguida que no se renovará.",
+    "nb": "Når du avslutter abonnementet i butikken, viser appen med en gang at det ikke fornyes.",
+    "sv": "När du säger upp prenumerationen i butiken visar appen direkt att den inte förnyas."
   }
 }
