@@ -1,17 +1,17 @@
 {
-  "code": 151,
-  "name": "3.37",
-  "file": "VoffGo-3.37.apk",
-  "size": 1916169,
-  "sha256": "5f33384953ac3d63d9ab083a29149c96e1192258359e5b84281f74c18d91128d",
+  "code": 152,
+  "name": "3.38",
+  "file": "VoffGo-3.38.apk",
+  "size": 2059529,
+  "sha256": "796eee9d81bfd2c9b47bfe53ca57cc49c9551aae31b02c3fd3e2549ef56919d9",
   "notes": {
-    "pl": "Z kontem kopię w chmurze mają teraz także plany biegowe, własne interwały, zaplanowana trasa, przypomnienia i ustawienia. Na nowym telefonie wszystko wraca po zalogowaniu.",
-    "en": "With an account, your running plans, own intervals, planned route, reminders and settings now have a cloud copy too. On a new phone everything comes back when you sign in.",
-    "is": "Með aðgangi eiga hlaupaáætlanir, eigin sprettir, skipulögð leið, áminningar og stillingar nú líka afrit í skýi. Í nýjum síma kemur allt aftur við innskráningu.",
-    "de": "Mit Konto haben jetzt auch Laufpläne, eigene Intervalle, die geplante Route, Erinnerungen und Einstellungen eine Kopie in der Cloud. Auf einem neuen Handy ist nach der Anmeldung alles wieder da.",
-    "fr": "Avec un compte, tes plans de course, intervalles, parcours prévu, rappels et réglages ont aussi une copie en ligne. Sur un nouveau téléphone, tout revient à la connexion.",
-    "es": "Con una cuenta, tus planes de carrera, intervalos, ruta planificada, recordatorios y ajustes también tienen copia en la nube. En un teléfono nuevo todo vuelve al iniciar sesión.",
-    "nb": "Med en konto har løpeplaner, egne intervaller, planlagt rute, påminnelser og innstillinger nå også en kopi i skyen. På en ny telefon er alt tilbake når du logger inn.",
-    "sv": "Med ett konto har löpplaner, egna intervaller, planerad rutt, påminnelser och inställningar nu också en kopia i molnet. På en ny telefon är allt tillbaka när du loggar in."
+    "pl": "VoffGo Plus: 30 dni za darmo, a potem do wyboru rok albo miesiąc. Jest też miejsce na kod, na przykład ze schroniska.",
+    "en": "VoffGo Plus: 30 days free, then a year or a month, as you like. There is also a place for a code, for example from a shelter.",
+    "is": "VoffGo Plus: 30 dagar frítt, síðan ár eða mánuður eftir vali. Þar er líka reitur fyrir kóða, til dæmis frá athvarfi.",
+    "de": "VoffGo Plus: 30 Tage kostenlos, danach Jahr oder Monat nach Wahl. Dazu ein Feld für einen Code, zum Beispiel vom Tierheim.",
+    "fr": "VoffGo Plus : 30 jours gratuits, puis un an ou un mois au choix. Tu peux aussi saisir un code, par exemple celui d’un refuge.",
+    "es": "VoffGo Plus: 30 días gratis y después un año o un mes, a tu elección. También puedes usar un código, por ejemplo de un refugio.",
+    "nb": "VoffGo Plus: 30 dager gratis, deretter år eller måned etter eget valg. Du kan også bruke en kode, for eksempel fra et dyrehjem.",
+    "sv": "VoffGo Plus: 30 dagar gratis, sedan år eller månad som du vill. Du kan också använda en kod, till exempel från ett hundhem."
   }
 }
