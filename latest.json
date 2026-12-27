@@ -1,17 +1,17 @@
 {
-  "code": 153,
-  "name": "3.39",
-  "file": "VoffGo-3.39.apk",
+  "code": 154,
+  "name": "3.40",
+  "file": "VoffGo-3.40.apk",
   "size": 2080009,
-  "sha256": "0f8d5613dfaac2b71228750023628759e088dfb89d52257a33f367b0513b4ac0",
+  "sha256": "1772bb9d1719a56f9626ab3b3ac9e5fde4dac6346c2af1df82fda245035d9a66",
   "notes": {
-    "pl": "VoffGo Plus: 30 dni za darmo, a potem do wyboru rok albo miesiąc. Jest też miejsce na kod, na przykład ze schroniska.",
-    "en": "VoffGo Plus: 30 days free, then a year or a month, as you like. There is also a place for a code, for example from a shelter.",
-    "is": "VoffGo Plus: 30 dagar frítt, síðan ár eða mánuður eftir vali. Þar er líka reitur fyrir kóða, til dæmis frá athvarfi.",
-    "de": "VoffGo Plus: 30 Tage kostenlos, danach Jahr oder Monat nach Wahl. Dazu ein Feld für einen Code, zum Beispiel vom Tierheim.",
-    "fr": "VoffGo Plus : 30 jours gratuits, puis un an ou un mois au choix. Tu peux aussi saisir un code, par exemple celui d’un refuge.",
-    "es": "VoffGo Plus: 30 días gratis y después un año o un mes, a tu elección. También puedes usar un código, por ejemplo de un refugio.",
-    "nb": "VoffGo Plus: 30 dager gratis, deretter år eller måned etter eget valg. Du kan også bruke en kode, for eksempel fra et dyrehjem.",
-    "sv": "VoffGo Plus: 30 dagar gratis, sedan år eller månad som du vill. Du kan också använda en kod, till exempel från ett hundhem."
+    "pl": "Zdjęcie, chip i dokumenty psa nie znikają już z chmury, gdy zalogujesz się w starszej wersji aplikacji.",
+    "en": "Your dog’s photo, chip and documents no longer disappear from the cloud when you sign in with an older version of the app.",
+    "is": "Mynd, örmerki og skjöl hundsins hverfa ekki lengur úr skýinu þegar þú skráir þig inn í eldri útgáfu appsins.",
+    "de": "Foto, Chip und Dokumente deines Hundes verschwinden nicht mehr aus der Cloud, wenn du dich in einer älteren Version anmeldest.",
+    "fr": "La photo, la puce et les documents de ton chien ne disparaissent plus du cloud si tu te connectes avec une ancienne version.",
+    "es": "La foto, el chip y los documentos de tu perro ya no desaparecen de la nube al iniciar sesión con una versión anterior.",
+    "nb": "Bildet, chippen og dokumentene til hunden forsvinner ikke lenger fra skyen når du logger inn med en eldre versjon.",
+    "sv": "Hundens foto, chip och dokument försvinner inte längre från molnet när du loggar in med en äldre version."
   }
 }
