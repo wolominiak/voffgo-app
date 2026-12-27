@@ -1,17 +1,17 @@
 {
-  "code": 155,
-  "name": "3.41",
-  "file": "VoffGo-3.41.apk",
+  "code": 156,
+  "name": "3.42",
+  "file": "VoffGo-3.42.apk",
   "size": 2080009,
-  "sha256": "565b9c0e0d44fa008e2d5550cf73e48c655230a80f0e920f9c117a130b2bf2ce",
+  "sha256": "b6b326a049efd31d9c643b04502496692c0ad628f3582f407525b5d8679f61df",
   "notes": {
-    "pl": "Naprawione: zdjęcia psów i spacerów wracają z chmury po zalogowaniu na nowym telefonie.",
-    "en": "Fixed: photos of dogs and walks come back from the cloud when you sign in on a new phone.",
-    "is": "Lagað: myndir af hundum og göngum koma aftur úr skýinu þegar þú skráir þig inn í nýjum síma.",
-    "de": "Behoben: Fotos von Hunden und Runden kommen nach der Anmeldung auf einem neuen Handy aus der Cloud zurück.",
-    "fr": "Corrigé : les photos des chiens et des balades reviennent du cloud quand tu te connectes sur un nouveau téléphone.",
-    "es": "Corregido: las fotos de perros y paseos vuelven de la nube al iniciar sesión en un teléfono nuevo.",
-    "nb": "Rettet: bilder av hunder og turer kommer tilbake fra skyen når du logger inn på en ny telefon.",
-    "sv": "Åtgärdat: foton av hundar och promenader kommer tillbaka från molnet när du loggar in på en ny telefon."
+    "pl": "Gdy sklep nie odda cen Plusa, aplikacja mówi o tym i pozwala spróbować ponownie.",
+    "en": "When the store does not return the Plus prices, the app says so and lets you try again.",
+    "is": "Ef verslunin skilar ekki verði á Plus lætur appið vita og þú getur reynt aftur.",
+    "de": "Wenn der Store keine Plus-Preise liefert, sagt die App das und du kannst es erneut versuchen.",
+    "fr": "Si le store ne renvoie pas les prix de Plus, l’appli l’indique et tu peux réessayer.",
+    "es": "Si la tienda no devuelve los precios de Plus, la app lo indica y puedes reintentarlo.",
+    "nb": "Når butikken ikke gir prisene på Plus, sier appen fra, og du kan prøve igjen.",
+    "sv": "När butiken inte lämnar priserna för Plus säger appen till och du kan försöka igen."
   }
 }
